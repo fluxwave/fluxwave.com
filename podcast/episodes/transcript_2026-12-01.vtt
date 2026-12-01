@@ -1,0 +1,485 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:01.760
+Welcome to the daily rundown.
+
+2
+00:00:01.760 --> 00:00:09.440
+Today, agents building a company, taxes on inherited assets, and the economics of a shrinking population.
+
+3
+00:00:09.440 --> 00:00:13.440
+Source credits and links are in the chapters and show notes.
+
+4
+00:00:13.440 --> 00:00:20.160
+Plus, making your subject line carry the message, not just announce it.
+
+5
+00:00:20.160 --> 00:00:24.640
+What happens when AI agents help build both the product and the company behind it?
+
+6
+00:00:24.640 --> 00:00:33.920
+This discussion explores feedback to deployment loops and how tightly that evolving system depends on its underlying models.
+
+7
+00:00:41.120 --> 00:00:43.520
+How does that then fit in with the models?
+
+8
+00:00:43.520 --> 00:00:45.440
+Because are these very tied to the models?
+
+9
+00:00:45.440 --> 00:00:46.560
+Are they separate?
+
+10
+00:00:46.560 --> 00:00:50.160
+How are you thinking about sort of the code they write?
+
+11
+00:00:50.160 --> 00:01:00.400
+Yeah, so the models that build the company and Savi and the product, they're all really one organism that's evolving on its own, and then we're gardening it and steering it.
+
+12
+00:01:00.400 --> 00:01:09.120
+So when we're working with Savi here throughout the course of building this, on average, about every hour she'll report a bug or some rough edge in the engine or a feature idea.
+
+13
+00:01:09.120 --> 00:01:12.480
+And these all get given to the agents that run spawn.
+
+14
+00:01:12.480 --> 00:01:17.280
+And so they'll take these feature requests, these bug reports, and they will implement them.
+
+15
+00:01:17.280 --> 00:01:20.320
+So some feature requests they don't follow our product principles at all.
+
+16
+00:01:20.320 --> 00:01:22.400
+Add a code editor and would not follow that.
+
+17
+00:01:22.400 --> 00:01:28.800
+So if they fit our product principles and what we want to make spawn into, then they'll implement it and ship it within an hour.
+
+18
+00:01:28.800 --> 00:01:31.360
+Same thing with bug fixes and similar things.
+
+19
+00:01:31.360 --> 00:01:32.560
+Wow, that's really interesting.
+
+20
+00:01:32.560 --> 00:01:37.920
+So, okay, so you've got these always listening for feedback, agents writing code.
+
+21
+00:01:37.920 --> 00:01:39.600
+Then you start talking about product principles.
+
+22
+00:01:39.600 --> 00:01:47.280
+Now I actually want to like drill in on that because I think that's actually if we live in this world of lots of agents and they could do anything, how do you actually guide them to do what you want?
+
+23
+00:01:47.280 --> 00:01:48.480
+And how do you think about these?
+
+24
+00:01:48.480 --> 00:01:49.360
+Are they rules?
+
+25
+00:01:49.360 --> 00:01:51.120
+Are they a constitution?
+
+26
+00:01:51.120 --> 00:01:52.720
+Are they flexible?
+
+27
+00:01:53.520 --> 00:01:58.160
+So, in general, we have a constitution that basically lists everything we want spawn to be.
+
+28
+00:01:58.160 --> 00:02:00.760
+And then these are much higher level goals.
+
+29
+00:01:59.840 --> 00:02:06.840
+They're a lot about how we see the role of all being, a lot about how we want creators and players and what their relationship to spawn is.
+
+30
+00:02:07.080 --> 00:02:10.360
+And then tactically, like how do we make that happen?
+
+31
+00:02:10.360 --> 00:02:14.520
+This is where all of these recorded decisions and their outcomes basically come into play.
+
+32
+00:02:14.520 --> 00:02:18.040
+So the agents are looking at here's all of the things that we want to bring into the world.
+
+33
+00:02:18.040 --> 00:02:23.080
+And then as they're trying things and we're asking them to go and do things or trying different experiments.
+
+34
+00:02:23.080 --> 00:02:26.200
+This context gets saved alongside the code.
+
+35
+00:02:26.200 --> 00:02:31.560
+And so they basically have this huge repository of every product decision that we've made, every experiment we've run, what was the outcome?
+
+36
+00:02:31.560 --> 00:02:35.960
+How did it make people feel that it lifts the metrics that we were thinking about it might?
+
+37
+00:02:35.960 --> 00:02:48.040
+And then all of this context together basically are the two halves of the like what do we build, how do we build it, and why taxing inherited assets raises a specific question.
+
+38
+00:02:48.040 --> 00:02:51.480
+What happens to gains accumulated before someone dies?
+
+39
+00:02:51.480 --> 00:03:01.000
+This discussion considers eliminating stepped up basis, a change that could reshape capital gains taxes on inherited wealth.
+
+40
+00:03:03.960 --> 00:03:07.560
+Many people have a belief that making money itself is evil.
+
+41
+00:03:07.720 --> 00:03:10.280
+Sure, we've all heard that money is the root of all evil.
+
+42
+00:03:10.280 --> 00:03:15.320
+We have so many problems to burn through before we ever get to tax policy.
+
+43
+00:03:15.320 --> 00:03:16.040
+It's crazy.
+
+44
+00:03:16.040 --> 00:03:22.040
+And so that I don't get uh misunderstood, we are going to have to tax the wealthy more.
+
+45
+00:03:22.040 --> 00:03:33.000
+First of all, I put up in the first whatever two minutes of this uh reacts that the one thing that actually is causing people to not get taxed is that step up and basis of death.
+
+46
+00:03:33.000 --> 00:03:34.120
+Eliminate it.
+
+47
+00:03:34.120 --> 00:03:37.000
+That's a massive amount of taxing the wealthy right there.
+
+48
+00:03:37.000 --> 00:03:37.560
+I'm all for it.
+
+49
+00:03:37.560 --> 00:03:38.680
+I love it the most.
+
+50
+00:03:38.680 --> 00:03:43.800
+We just have to get to the point where the stuff makes sense instead of just feeling right.
+
+51
+00:03:43.800 --> 00:03:56.480
+So I like the idea of going after assets in the sense that you, if you borrow against the common strategy of the wealthy, you buy stocks, you never sell, you borrow against them to find your lifestyle, you die.
+
+52
+00:03:56.480 --> 00:03:57.280
+It's not true.
+
+53
+00:03:57.280 --> 00:03:58.000
+It's not true.
+
+54
+00:03:58.000 --> 00:03:59.200
+And we covered that.
+
+55
+00:03:59.200 --> 00:04:00.960
+Some people do it, it's very rare.
+
+56
+00:04:00.960 --> 00:04:01.760
+They pay them back.
+
+57
+00:04:01.760 --> 00:04:03.600
+It's not that they don't take the loans, they pay them back.
+
+58
+00:04:03.760 --> 00:04:06.400
+Step up and basis, they're never taxed.
+
+59
+00:04:06.400 --> 00:04:08.640
+What about the idea of taxing?
+
+60
+00:04:08.640 --> 00:04:16.160
+You it triggers a capital gain event in your tax when you borrow against your assets.
+
+61
+00:04:16.160 --> 00:04:21.680
+Um it feels to me a little bit technically messy.
+
+62
+00:04:21.680 --> 00:04:23.760
+I think you would be.
+
+63
+00:04:23.760 --> 00:04:25.920
+I mean, I'm not necessarily against it.
+
+64
+00:04:25.920 --> 00:04:30.720
+I think the most the more obvious and graceful solution is to just stop, step up at death.
+
+65
+00:04:30.720 --> 00:04:30.960
+Yes.
+
+66
+00:04:31.200 --> 00:04:39.360
+Which seems I don't see for those who don't know, this is the idea is, you know, you you pay your capital gains tax when you sell.
+
+67
+00:04:39.360 --> 00:04:42.000
+Um press, Gary, because that is the right answer.
+
+68
+00:04:42.000 --> 00:04:45.600
+Um, and rich people can solve that by never selling.
+
+69
+00:04:45.600 --> 00:04:55.680
+And every time they die and give their assets to their kids, the the purchase price gets reupdated to the the price when they inherited it, which basically means capital gains tax never gets paid by the rich.
+
+70
+00:04:55.680 --> 00:05:02.000
+Um the reason again, this doesn't actually solve your Bezosk Musk problem.
+
+71
+00:05:02.000 --> 00:05:07.600
+And I think, you know, I know I know business of Musk are only two people, but what they stand for.
+
+72
+00:05:07.680 --> 00:05:11.280
+A shrinking population raises a practical funding question.
+
+73
+00:05:11.280 --> 00:05:14.240
+Who supports retirees when there are fewer workers?
+
+74
+00:05:14.240 --> 00:05:24.240
+This commentary connects population decline with social security financing and considers where productivity fits into that pressure.
+
+75
+00:05:24.240 --> 00:05:31.320
+But declining population is bad for a country or a civilization because historically, when your population declines, you're reaching the end.
+
+76
+00:05:29.840 --> 00:05:35.160
+That was true in ancient Rome.
+
+77
+00:05:31.320 --> 00:05:33.800
+You are nearing the end of your country or empire.
+
+78
+00:05:35.240 --> 00:05:40.040
+It was true in the Spanish Empire, it is true in the British Empire, and today it is true in Europe as a whole.
+
+79
+00:05:40.040 --> 00:05:48.200
+It becomes particularly true when you stack a gigantic welfare state on top of your system, because it turns out you need taxpayers to pay for the welfare.
+
+80
+00:05:48.200 --> 00:06:00.680
+So, for example, this is a chart of the covered workers per Social Security beneficiary, 1955 to 2025, meaning how many people are paying for each Social Security beneficiary.
+
+81
+00:06:00.680 --> 00:06:06.040
+In 1955, there are about 8.6 workers for every beneficiary.
+
+82
+00:06:06.040 --> 00:06:08.520
+By 1965, it had declined to four.
+
+83
+00:06:08.520 --> 00:06:12.760
+Today it is 2.6, and it is declining fast.
+
+84
+00:06:12.760 --> 00:06:22.520
+So let's put aside the moral perspective for just a hot second, since today apparently no one cares about the moral perspective on why you should and actually do have a societal duty to have babies and get married.
+
+85
+00:06:22.520 --> 00:06:23.240
+You do.
+
+86
+00:06:23.240 --> 00:06:24.680
+But we'll put that aside.
+
+87
+00:06:24.680 --> 00:06:27.320
+Let's take it from the economic perspective.
+
+88
+00:06:27.320 --> 00:06:28.440
+Here is the deal.
+
+89
+00:06:31.960 --> 00:06:40.280
+One, a rapidly expanding welfare state, two, a declining population, and three, no increase in productivity.
+
+90
+00:06:50.200 --> 00:06:52.120
+Because, again, look at those three factors.
+
+91
+00:06:52.120 --> 00:06:55.960
+A rapidly expanding welfare state, both parties are now in favor of it.
+
+92
+00:06:55.960 --> 00:07:00.840
+There are a lot of idiots out there who talk about a uniparty on foreign policy, which does not exist.
+
+93
+00:07:00.840 --> 00:07:17.680
+But there is an actual uniparty in the United States, and that is the entire political class because they are scared to death of saying to the American population that the welfare state is going to eat our future, that the national debt is bad, and we need to fundamentally restructure all of our welfare programs in order to avoid a debt catastrophe.
+
+94
+00:07:17.680 --> 00:07:23.840
+No one will say that, Republican or Democrat, is one of the things President Trump signally changed in 2016.
+
+95
+00:07:23.840 --> 00:07:32.080
+I'm old enough to remember when Paul Ryan used to talk about this, and then we decided to run him out of the party because, hey, we're not supposed to talk about fiscal responsibility anymore.
+
+96
+00:07:32.080 --> 00:07:38.640
+So instead, we've decided to focus on your email subject line may be all someone reads.
+
+97
+00:07:38.640 --> 00:07:50.240
+Drawing on David Ogilvie's headline advice, this discussion looks at making subject lines actionable and putting meaningful changes first before readers move on.
+
+98
+00:07:50.720 --> 00:07:56.080
+Ogilvie said, on average, five times as many people read the headlines as read the body copy.
+
+99
+00:07:56.080 --> 00:07:59.840
+Body copy is everything underneath the headline.
+
+100
+00:07:59.840 --> 00:08:04.000
+His point was that the headline reached a much larger audience.
+
+101
+00:08:04.000 --> 00:08:07.680
+For many people, it was the entire advertisement.
+
+102
+00:08:07.680 --> 00:08:14.800
+If your best reason to buy is buried three paragraphs down, many of the people who you're trying to persuade will never encounter it.
+
+103
+00:08:14.800 --> 00:08:22.400
+Outside of advertising, your headline might be an email subject line, the title of a presentation, or the first sentence of a pitch.
+
+104
+00:08:22.400 --> 00:08:24.560
+Think of that as your hook.
+
+105
+00:08:24.560 --> 00:08:28.960
+It's where people decide whether or not they're going to keep listening.
+
+106
+00:08:37.440 --> 00:08:41.840
+And then I have to keep earning their attention every 15 or 20 seconds.
+
+107
+00:08:41.840 --> 00:08:47.200
+The most common mistake that people make in winning the first line is taking too long to get to the point.
+
+108
+00:08:47.200 --> 00:08:56.800
+How many times have you opened an email that starts with background information, an explanation of how the person got involved, how much work they've done, etc.?
+
+109
+00:08:56.800 --> 00:09:01.400
+Eventually, if you're still reading on paragraph eight, they get to the point that matters.
+
+110
+00:09:01.640 --> 00:09:08.200
+When you do this, you're asking people to spend their attention before you've explained what they're going to get for it.
+
+111
+00:09:08.200 --> 00:09:15.880
+Ogilvie advertised putting the benefit in the headline: a wider wash, more miles per gallon, fewer cavities.
+
+112
+00:09:15.880 --> 00:09:20.840
+Once you know what people want, make it easier for them to recognize it.
+
+113
+00:09:20.840 --> 00:09:24.200
+Not all first lines need to be benefits, though.
+
+114
+00:09:24.200 --> 00:09:28.120
+Ogilvie argued that if you have news that matters to them, lead with it.
+
+115
+00:09:28.120 --> 00:09:37.000
+Ogilvie said, if you are lucky enough to have some news to tell, don't bury it in your body copy, which nine out of ten people will not read.
+
+116
+00:09:37.000 --> 00:09:39.560
+And the same thing applies to email.
+
+117
+00:09:39.560 --> 00:09:41.800
+Launch update tells me the category.
+
+118
+00:09:41.800 --> 00:09:46.040
+Acme launch move to June 12th tells me what changed.
+
+119
+00:09:46.040 --> 00:09:49.400
+Before I've even opened the message, I know something useful.
+
+120
+00:09:49.400 --> 00:09:54.360
+If that change affects my work, I also have a reason to read the details.
+
+121
+00:09:54.360 --> 00:10:04.360
+The second major mistake that people make when trying to win the first line is making people decipher what you mean.

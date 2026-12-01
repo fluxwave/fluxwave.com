@@ -1,0 +1,121 @@
+Welcome to the daily rundown.
+Today, agents building a company, taxes on inherited assets, and the economics of a shrinking population.
+Source credits and links are in the chapters and show notes.
+Plus, making your subject line carry the message, not just announce it.
+What happens when AI agents help build both the product and the company behind it?
+This discussion explores feedback to deployment loops and how tightly that evolving system depends on its underlying models.
+How does that then fit in with the models?
+Because are these very tied to the models?
+Are they separate?
+How are you thinking about sort of the code they write?
+Yeah, so the models that build the company and Savi and the product, they're all really one organism that's evolving on its own, and then we're gardening it and steering it.
+So when we're working with Savi here throughout the course of building this, on average, about every hour she'll report a bug or some rough edge in the engine or a feature idea.
+And these all get given to the agents that run spawn.
+And so they'll take these feature requests, these bug reports, and they will implement them.
+So some feature requests they don't follow our product principles at all.
+Add a code editor and would not follow that.
+So if they fit our product principles and what we want to make spawn into, then they'll implement it and ship it within an hour.
+Same thing with bug fixes and similar things.
+Wow, that's really interesting.
+So, okay, so you've got these always listening for feedback, agents writing code.
+Then you start talking about product principles.
+Now I actually want to like drill in on that because I think that's actually if we live in this world of lots of agents and they could do anything, how do you actually guide them to do what you want?
+And how do you think about these?
+Are they rules?
+Are they a constitution?
+Are they flexible?
+So, in general, we have a constitution that basically lists everything we want spawn to be.
+And then these are much higher level goals.
+They're a lot about how we see the role of all being, a lot about how we want creators and players and what their relationship to spawn is.
+And then tactically, like how do we make that happen?
+This is where all of these recorded decisions and their outcomes basically come into play.
+So the agents are looking at here's all of the things that we want to bring into the world.
+And then as they're trying things and we're asking them to go and do things or trying different experiments.
+This context gets saved alongside the code.
+And so they basically have this huge repository of every product decision that we've made, every experiment we've run, what was the outcome?
+How did it make people feel that it lifts the metrics that we were thinking about it might?
+And then all of this context together basically are the two halves of the like what do we build, how do we build it, and why taxing inherited assets raises a specific question.
+What happens to gains accumulated before someone dies?
+This discussion considers eliminating stepped up basis, a change that could reshape capital gains taxes on inherited wealth.
+Many people have a belief that making money itself is evil.
+Sure, we've all heard that money is the root of all evil.
+We have so many problems to burn through before we ever get to tax policy.
+It's crazy.
+And so that I don't get uh misunderstood, we are going to have to tax the wealthy more.
+First of all, I put up in the first whatever two minutes of this uh reacts that the one thing that actually is causing people to not get taxed is that step up and basis of death.
+Eliminate it.
+That's a massive amount of taxing the wealthy right there.
+I'm all for it.
+I love it the most.
+We just have to get to the point where the stuff makes sense instead of just feeling right.
+So I like the idea of going after assets in the sense that you, if you borrow against the common strategy of the wealthy, you buy stocks, you never sell, you borrow against them to find your lifestyle, you die.
+It's not true.
+It's not true.
+And we covered that.
+Some people do it, it's very rare.
+They pay them back.
+It's not that they don't take the loans, they pay them back.
+Step up and basis, they're never taxed.
+What about the idea of taxing?
+You it triggers a capital gain event in your tax when you borrow against your assets.
+Um it feels to me a little bit technically messy.
+I think you would be.
+I mean, I'm not necessarily against it.
+I think the most the more obvious and graceful solution is to just stop, step up at death.
+Yes.
+Which seems I don't see for those who don't know, this is the idea is, you know, you you pay your capital gains tax when you sell.
+Um press, Gary, because that is the right answer.
+Um, and rich people can solve that by never selling.
+And every time they die and give their assets to their kids, the the purchase price gets reupdated to the the price when they inherited it, which basically means capital gains tax never gets paid by the rich.
+Um the reason again, this doesn't actually solve your Bezosk Musk problem.
+And I think, you know, I know I know business of Musk are only two people, but what they stand for.
+A shrinking population raises a practical funding question.
+Who supports retirees when there are fewer workers?
+This commentary connects population decline with social security financing and considers where productivity fits into that pressure.
+But declining population is bad for a country or a civilization because historically, when your population declines, you're reaching the end.
+That was true in ancient Rome.
+You are nearing the end of your country or empire.
+It was true in the Spanish Empire, it is true in the British Empire, and today it is true in Europe as a whole.
+It becomes particularly true when you stack a gigantic welfare state on top of your system, because it turns out you need taxpayers to pay for the welfare.
+So, for example, this is a chart of the covered workers per Social Security beneficiary, 1955 to 2025, meaning how many people are paying for each Social Security beneficiary.
+In 1955, there are about 8.6 workers for every beneficiary.
+By 1965, it had declined to four.
+Today it is 2.6, and it is declining fast.
+So let's put aside the moral perspective for just a hot second, since today apparently no one cares about the moral perspective on why you should and actually do have a societal duty to have babies and get married.
+You do.
+But we'll put that aside.
+Let's take it from the economic perspective.
+Here is the deal.
+One, a rapidly expanding welfare state, two, a declining population, and three, no increase in productivity.
+Because, again, look at those three factors.
+A rapidly expanding welfare state, both parties are now in favor of it.
+There are a lot of idiots out there who talk about a uniparty on foreign policy, which does not exist.
+But there is an actual uniparty in the United States, and that is the entire political class because they are scared to death of saying to the American population that the welfare state is going to eat our future, that the national debt is bad, and we need to fundamentally restructure all of our welfare programs in order to avoid a debt catastrophe.
+No one will say that, Republican or Democrat, is one of the things President Trump signally changed in 2016.
+I'm old enough to remember when Paul Ryan used to talk about this, and then we decided to run him out of the party because, hey, we're not supposed to talk about fiscal responsibility anymore.
+So instead, we've decided to focus on your email subject line may be all someone reads.
+Drawing on David Ogilvie's headline advice, this discussion looks at making subject lines actionable and putting meaningful changes first before readers move on.
+Ogilvie said, on average, five times as many people read the headlines as read the body copy.
+Body copy is everything underneath the headline.
+His point was that the headline reached a much larger audience.
+For many people, it was the entire advertisement.
+If your best reason to buy is buried three paragraphs down, many of the people who you're trying to persuade will never encounter it.
+Outside of advertising, your headline might be an email subject line, the title of a presentation, or the first sentence of a pitch.
+Think of that as your hook.
+It's where people decide whether or not they're going to keep listening.
+And then I have to keep earning their attention every 15 or 20 seconds.
+The most common mistake that people make in winning the first line is taking too long to get to the point.
+How many times have you opened an email that starts with background information, an explanation of how the person got involved, how much work they've done, etc.?
+Eventually, if you're still reading on paragraph eight, they get to the point that matters.
+When you do this, you're asking people to spend their attention before you've explained what they're going to get for it.
+Ogilvie advertised putting the benefit in the headline: a wider wash, more miles per gallon, fewer cavities.
+Once you know what people want, make it easier for them to recognize it.
+Not all first lines need to be benefits, though.
+Ogilvie argued that if you have news that matters to them, lead with it.
+Ogilvie said, if you are lucky enough to have some news to tell, don't bury it in your body copy, which nine out of ten people will not read.
+And the same thing applies to email.
+Launch update tells me the category.
+Acme launch move to June 12th tells me what changed.
+Before I've even opened the message, I know something useful.
+If that change affects my work, I also have a reason to read the details.
+The second major mistake that people make when trying to win the first line is making people decipher what you mean.
