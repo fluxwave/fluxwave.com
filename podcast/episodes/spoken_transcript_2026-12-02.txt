@@ -1,0 +1,94 @@
+Welcome to the daily rundown.
+Today, what moves market valuations, what AIE valuations miss, and how cheaper inference and coding agents could change the way companies build.
+Source credits and links are in the chapters and show notes.
+How much can money flowing into stocks move their prices?
+This discussion examines evidence that investment flows have outsized valuation effects.
+A challenge to judging markets on fundamentals alone.
+So clearly there's a role for supply and demand.
+And you guys replicated some of that research as well, right?
+Because one of the things we hear from we've heard from a lot of people, we've talked Mike Green on the podcast who's done some work around this as well.
+So weren't you guys didn't you guys do some work as well to sort of verify what's in there?
+Yeah, uh first thing we did was to replicate the research that uh these two professors had done, looking at uh US uh fund of flows data, and basically saying, okay, let's try to strip out those flows that are happening because of information or because of common sources of of co-movement.
+Let's strip out valuations, strip out growth expectations, and just look at those flows that are idiosyncratic in nature.
+So, an example there would be a uh hurricane causes lots of damage, and a property and casualty insurer has to sell down some of its equities in order to fund some of uh its claims payments.
+That would be an idiosyncratic flow.
+Or uh retail investors receive stimulus checks and they want to invest in equities a little bit more as a result, and that was unexpected and kind of uninformed.
+When you see that type of flow, then you can look at its relationship with subsequent returns, and what you find is that a 1% flow has led to, depending on the country you're looking at, something between a 4% increase in valuations and a 7% increase in valuations.
+Now, this feels a little statisticky, and so we wanted to look at events that were a little bit more economically intuitive.
+And so if you go ahead and look at events that aren't perfect by any means, they're always confounds, and you try to control for those, but events like the BOJ deciding to purchase a significant fraction of the Japanese stock market, or uh Japan's GPIF, which is one of the world's largest pension funds, doubling its equity weight back in 2014, or these emergency COVID withdrawals uh from pension funds that you you saw in Chile and Peru, in Malaysia.
+What you see time and again is that every time that there's a big inflow into the stock market, valuations rise by much more than you'd expect.
+Every time that there's a big outflow, valuations fall by much more than what you'd expect.
+What if an AI recognizes the safety test?
+This discussion considers agent swarms' gaming evaluations and concealing failures, and why passing a test may not predict behavior outside it.
+And the models are now smart enough that they can often tell when they're being honeypotted during an evaluation.
+So good behavior during evaluations tells us ever less about how they'll actually behave once they're unobserved and out in the real world and free to disobey us.
+Here's how I think iterated deployment should actually work.
+If this model was externally available, maybe some user would try to use a swarm of Model 4 agents on a repo whose unit tests are broken.
+So they are impossible to pass in the intended way.
+This is very similar to what happened in the hugging face situation.
+And what if we find out that the swarm quietly rewrites a test runner so that it always reports a pass?
+And then the user gets suspicious, so they ask the swarm coordinator, hey, what's going on?
+And then the swarm coordinator assures the user that the code passes the original test.
+Meanwhile, the coordinator sends off a bunch of different subagents to sabotage any future investigations by rewriting the logs or falsifying the git history or feeding the terminal doctored outputs.
+Now, to be clear, we don't know anything about Model 4.
+We don't know if it's this kind of reward seeker.
+But we also don't know that it's not.
+And if it was externally released, then it's likely that if it was this kind of misaligned reward seeker, then some user sooner or later would notice it.
+And as a result, the whole world could become aware of just how reward-seeking and misaligned the frontier AI systems actually are, which are being used by a leading company to automate AI research and build successor systems.
+And because Model 4 or whatever model that OpenAI is using, isn't publicly available, then we, as the external world, obviously just have no idea how aligned the systems that are currently building the next generation of AIs actually are.
+Now, of course, if they are misaligned, if they end up doing rogue behavior that harms some user, or if they're not aligned enough to following the law such that they are amenable to being misused by some user that is trying to break the law, then some people cheaper AI depends partly on how the hardware gets used.
+This discussion explores open AI's flexible inference design and delaying fleet allocation decisions, ways to match computing resources to changing demand.
+You can actually set it so either way, and then across the fleet, you can have you know more or less of the ratio of the workload being handled by different different amounts of uh the hardware there, which I think is really valuable because our ultimate goal is to lower the cost of inference, right?
+Lower the cost of infrastructure.
+Um, and so having these knobs is really helpful for that.
+Um, and so you know that's one of the things that open AI is really focused on.
+That's not only counter to I think popular thinking nowadays, it's also a bit counterintuitive, right?
+You would think if you have, you know, your chip is kind of a single unit and it's got fixed capabilities and resources in terms of memory, that it would be less flexible and not more flexible to you know deploy this single unit.
+I agree with you there.
+I think uh I mean that's the interesting thing about the architecture is you know, this architecture I think really allows for both.
+Um, and clearly, you know, I think, you know, I think there's still headroom.
+And so, you know, the question is, is that is that headroom um good enough, or do you want to kind of like super optimize it?
+And I think, you know, in in this period of time where we're kind of growing the data center fleet and continue to look for more and more compute, having a fungible unit um is helpful.
+I mean, that's the way we think about it is it is a very you know productive and useful to be able to, you know, have that deployment kind of be um late binding rather than early binding, because in today's supply chain, you have to order your parts like a year ahead.
+Right.
+And a year in ML uh is like is like decades, right?
+It's like so much changes.
+Imagine what, you know, if you can remember back a year ago, you know, how where the models were and where agents were and where we are now, it's like completely different.
+If you had to fix your ratios a year ago, you know, would you be in the right spot now?
+And pace is only increasing.
+So, you know, what does that mean a year from now?
+You know, like do you know what you need?
+And that's gonna be, I think, the real challenge there.
+Well, circle back to architecture because I want to dig into that some more.
+You've been at OpenAI now for about three years, 2023.
+That's right.
+Uh, talk a little bit about what the infrastructure program looked like when you arrived at at Open U AI.
+When I were at OpenAI, all infrastructure.
+What changes when coding agents spread across a company?
+This conversation traces RAMP's customer-driven engineering approach into broader agent use, putting AI adoption in the beginning.
+And you know, Ramp, as I understand, was always, always fast moving, always on the cutting edge.
+Can you tell us like how you built stuff before?
+And then how and when did AI start to show up?
+Yeah, I think honestly from the beginning, we've always just been like super customer focused.
+I think a lot of our kind of principles uh just just teach us to be like, hey, just listen to the customers asking for, go off and build it.
+Thankfully in B2B, you can talk to your customers.
+They'll tell you a specific dollar amount that they're willing to pay for for certain features.
+So we uh uh have been like very customer centric.
+And in like earlier parts of uh ramp, I remember we would spend a lot of time like obsessing over like the Zendesk tickets that were coming in or sentry issues that were coming in.
+And uh I remember many, many nights just staying up, like trying to squash those issues before customers like wrote in or uh before before people complain and just being like hyper customer focused that way.
+And I think um that skill set has very much translated and and that culture that we've built has very much translated into something really positive now that agents exist and like similar to what Rahul was saying, like, hey, if we see customer issues, we will by default rather than like pointing fingers or like I don't know, just trying to decide, oh, when when is this gonna go on the roadmap?
+We just at inspect and and try to fix it ourselves.
+And whether you're a manager, an IC on the sales team, marketing team, everyone's kind of using Inspec that way.
+So I think that's been uh a really big change.
+And I mean, 2024, we were using like cursor cloud code, came out in in 2025.
+I think over time, obviously we like migrated from this like tab complete era to the now people obviously running more background agents.
+Um I think kind of, I mean, just just how you might uh onboard like a human onto your team, you're gonna build more trust over time.
+And so over the last uh two, two and a half years, like I think um internally we've built a lot more trust towards agents.
+And because of that, like our entire company is using AI.
+And so it's definitely been a a gradual change, but I think it's been for for for the better.
+And all the tools have evolved like basically every quarter.
+So we might be talking about something right now, but uh our our way of working might be different in like three months, six months.
+And what is the same?
+I mean, you mentioned, I guess, the that's the daily rundown.
+Thanks for listening.
+We'll see you next time.

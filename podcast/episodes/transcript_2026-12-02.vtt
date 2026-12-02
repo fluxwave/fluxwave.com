@@ -1,0 +1,377 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.760
+Welcome to the daily rundown.
+
+2
+00:00:01.760 --> 00:00:11.120
+Today, what moves market valuations, what AIE valuations miss, and how cheaper inference and coding agents could change the way companies build.
+
+3
+00:00:11.120 --> 00:00:16.480
+Source credits and links are in the chapters and show notes.
+
+4
+00:00:16.480 --> 00:00:19.920
+How much can money flowing into stocks move their prices?
+
+5
+00:00:19.920 --> 00:00:25.120
+This discussion examines evidence that investment flows have outsized valuation effects.
+
+6
+00:00:25.120 --> 00:00:30.880
+A challenge to judging markets on fundamentals alone.
+
+7
+00:00:44.720 --> 00:00:50.160
+So clearly there's a role for supply and demand.
+
+8
+00:00:50.160 --> 00:00:52.320
+And you guys replicated some of that research as well, right?
+
+9
+00:00:52.320 --> 00:00:57.040
+Because one of the things we hear from we've heard from a lot of people, we've talked Mike Green on the podcast who's done some work around this as well.
+
+10
+00:01:02.240 --> 00:01:05.840
+So weren't you guys didn't you guys do some work as well to sort of verify what's in there?
+
+11
+00:01:05.840 --> 00:01:31.520
+Yeah, uh first thing we did was to replicate the research that uh these two professors had done, looking at uh US uh fund of flows data, and basically saying, okay, let's try to strip out those flows that are happening because of information or because of common sources of of co-movement.
+
+12
+00:01:31.520 --> 00:01:38.640
+Let's strip out valuations, strip out growth expectations, and just look at those flows that are idiosyncratic in nature.
+
+13
+00:01:38.640 --> 00:01:54.160
+So, an example there would be a uh hurricane causes lots of damage, and a property and casualty insurer has to sell down some of its equities in order to fund some of uh its claims payments.
+
+14
+00:01:54.160 --> 00:01:56.240
+That would be an idiosyncratic flow.
+
+15
+00:01:56.240 --> 00:02:08.600
+Or uh retail investors receive stimulus checks and they want to invest in equities a little bit more as a result, and that was unexpected and kind of uninformed.
+
+16
+00:02:08.600 --> 00:02:28.520
+When you see that type of flow, then you can look at its relationship with subsequent returns, and what you find is that a 1% flow has led to, depending on the country you're looking at, something between a 4% increase in valuations and a 7% increase in valuations.
+
+17
+00:02:28.520 --> 00:02:40.280
+Now, this feels a little statisticky, and so we wanted to look at events that were a little bit more economically intuitive.
+
+18
+00:02:40.280 --> 00:03:17.320
+And so if you go ahead and look at events that aren't perfect by any means, they're always confounds, and you try to control for those, but events like the BOJ deciding to purchase a significant fraction of the Japanese stock market, or uh Japan's GPIF, which is one of the world's largest pension funds, doubling its equity weight back in 2014, or these emergency COVID withdrawals uh from pension funds that you you saw in Chile and Peru, in Malaysia.
+
+19
+00:03:17.320 --> 00:03:27.320
+What you see time and again is that every time that there's a big inflow into the stock market, valuations rise by much more than you'd expect.
+
+20
+00:03:27.320 --> 00:03:34.040
+Every time that there's a big outflow, valuations fall by much more than what you'd expect.
+
+21
+00:03:34.120 --> 00:03:37.080
+What if an AI recognizes the safety test?
+
+22
+00:03:37.080 --> 00:03:45.760
+This discussion considers agent swarms' gaming evaluations and concealing failures, and why passing a test may not predict behavior outside it.
+
+23
+00:03:48.480 --> 00:03:53.280
+And the models are now smart enough that they can often tell when they're being honeypotted during an evaluation.
+
+24
+00:03:53.280 --> 00:04:02.560
+So good behavior during evaluations tells us ever less about how they'll actually behave once they're unobserved and out in the real world and free to disobey us.
+
+25
+00:04:02.560 --> 00:04:05.600
+Here's how I think iterated deployment should actually work.
+
+26
+00:04:13.120 --> 00:04:20.960
+If this model was externally available, maybe some user would try to use a swarm of Model 4 agents on a repo whose unit tests are broken.
+
+27
+00:04:20.960 --> 00:04:23.600
+So they are impossible to pass in the intended way.
+
+28
+00:04:23.600 --> 00:04:27.040
+This is very similar to what happened in the hugging face situation.
+
+29
+00:04:27.040 --> 00:04:34.000
+And what if we find out that the swarm quietly rewrites a test runner so that it always reports a pass?
+
+30
+00:04:34.000 --> 00:04:39.040
+And then the user gets suspicious, so they ask the swarm coordinator, hey, what's going on?
+
+31
+00:04:39.040 --> 00:04:43.840
+And then the swarm coordinator assures the user that the code passes the original test.
+
+32
+00:04:43.840 --> 00:04:54.160
+Meanwhile, the coordinator sends off a bunch of different subagents to sabotage any future investigations by rewriting the logs or falsifying the git history or feeding the terminal doctored outputs.
+
+33
+00:04:54.160 --> 00:04:57.120
+Now, to be clear, we don't know anything about Model 4.
+
+34
+00:04:57.120 --> 00:04:59.760
+We don't know if it's this kind of reward seeker.
+
+35
+00:04:59.760 --> 00:05:02.320
+But we also don't know that it's not.
+
+36
+00:05:02.320 --> 00:05:11.840
+And if it was externally released, then it's likely that if it was this kind of misaligned reward seeker, then some user sooner or later would notice it.
+
+37
+00:05:11.840 --> 00:05:25.840
+And as a result, the whole world could become aware of just how reward-seeking and misaligned the frontier AI systems actually are, which are being used by a leading company to automate AI research and build successor systems.
+
+38
+00:05:25.840 --> 00:05:40.920
+And because Model 4 or whatever model that OpenAI is using, isn't publicly available, then we, as the external world, obviously just have no idea how aligned the systems that are currently building the next generation of AIs actually are.
+
+39
+00:05:40.920 --> 00:06:02.120
+Now, of course, if they are misaligned, if they end up doing rogue behavior that harms some user, or if they're not aligned enough to following the law such that they are amenable to being misused by some user that is trying to break the law, then some people cheaper AI depends partly on how the hardware gets used.
+
+40
+00:06:02.120 --> 00:06:13.320
+This discussion explores open AI's flexible inference design and delaying fleet allocation decisions, ways to match computing resources to changing demand.
+
+41
+00:06:13.400 --> 00:06:29.800
+You can actually set it so either way, and then across the fleet, you can have you know more or less of the ratio of the workload being handled by different different amounts of uh the hardware there, which I think is really valuable because our ultimate goal is to lower the cost of inference, right?
+
+42
+00:06:29.800 --> 00:06:31.880
+Lower the cost of infrastructure.
+
+43
+00:06:31.880 --> 00:06:34.920
+Um, and so having these knobs is really helpful for that.
+
+44
+00:06:34.920 --> 00:06:38.680
+Um, and so you know that's one of the things that open AI is really focused on.
+
+45
+00:06:38.680 --> 00:06:43.880
+That's not only counter to I think popular thinking nowadays, it's also a bit counterintuitive, right?
+
+46
+00:06:43.880 --> 00:06:59.640
+You would think if you have, you know, your chip is kind of a single unit and it's got fixed capabilities and resources in terms of memory, that it would be less flexible and not more flexible to you know deploy this single unit.
+
+47
+00:06:59.640 --> 00:07:00.680
+I agree with you there.
+
+48
+00:07:00.680 --> 00:07:08.120
+I think uh I mean that's the interesting thing about the architecture is you know, this architecture I think really allows for both.
+
+49
+00:07:08.120 --> 00:07:13.000
+Um, and clearly, you know, I think, you know, I think there's still headroom.
+
+50
+00:07:13.000 --> 00:07:20.480
+And so, you know, the question is, is that is that headroom um good enough, or do you want to kind of like super optimize it?
+
+51
+00:07:20.480 --> 00:07:30.480
+And I think, you know, in in this period of time where we're kind of growing the data center fleet and continue to look for more and more compute, having a fungible unit um is helpful.
+
+52
+00:07:30.480 --> 00:07:44.560
+I mean, that's the way we think about it is it is a very you know productive and useful to be able to, you know, have that deployment kind of be um late binding rather than early binding, because in today's supply chain, you have to order your parts like a year ahead.
+
+53
+00:07:44.560 --> 00:07:45.120
+Right.
+
+54
+00:07:45.120 --> 00:07:49.280
+And a year in ML uh is like is like decades, right?
+
+55
+00:07:49.280 --> 00:07:50.960
+It's like so much changes.
+
+56
+00:07:50.960 --> 00:07:58.480
+Imagine what, you know, if you can remember back a year ago, you know, how where the models were and where agents were and where we are now, it's like completely different.
+
+57
+00:07:58.480 --> 00:08:02.640
+If you had to fix your ratios a year ago, you know, would you be in the right spot now?
+
+58
+00:08:02.640 --> 00:08:05.120
+And pace is only increasing.
+
+59
+00:08:05.120 --> 00:08:07.520
+So, you know, what does that mean a year from now?
+
+60
+00:08:07.520 --> 00:08:09.120
+You know, like do you know what you need?
+
+61
+00:08:09.120 --> 00:08:11.120
+And that's gonna be, I think, the real challenge there.
+
+62
+00:08:11.120 --> 00:08:14.960
+Well, circle back to architecture because I want to dig into that some more.
+
+63
+00:08:14.960 --> 00:08:19.120
+You've been at OpenAI now for about three years, 2023.
+
+64
+00:08:19.120 --> 00:08:19.680
+That's right.
+
+65
+00:08:19.680 --> 00:08:27.680
+Uh, talk a little bit about what the infrastructure program looked like when you arrived at at Open U AI.
+
+66
+00:08:27.680 --> 00:08:30.880
+When I were at OpenAI, all infrastructure.
+
+67
+00:08:31.040 --> 00:08:34.400
+What changes when coding agents spread across a company?
+
+68
+00:08:34.400 --> 00:08:47.640
+This conversation traces RAMP's customer-driven engineering approach into broader agent use, putting AI adoption in the beginning.
+
+69
+00:08:45.280 --> 00:08:52.440
+And you know, Ramp, as I understand, was always, always fast moving, always on the cutting edge.
+
+70
+00:08:52.600 --> 00:08:55.880
+Can you tell us like how you built stuff before?
+
+71
+00:08:55.880 --> 00:08:58.600
+And then how and when did AI start to show up?
+
+72
+00:08:58.560 --> 00:09:02.440
+Yeah, I think honestly from the beginning, we've always just been like super customer focused.
+
+73
+00:09:02.600 --> 00:09:09.480
+I think a lot of our kind of principles uh just just teach us to be like, hey, just listen to the customers asking for, go off and build it.
+
+74
+00:09:09.480 --> 00:09:11.880
+Thankfully in B2B, you can talk to your customers.
+
+75
+00:09:11.880 --> 00:09:15.560
+They'll tell you a specific dollar amount that they're willing to pay for for certain features.
+
+76
+00:09:15.560 --> 00:09:18.920
+So we uh uh have been like very customer centric.
+
+77
+00:09:18.920 --> 00:09:27.080
+And in like earlier parts of uh ramp, I remember we would spend a lot of time like obsessing over like the Zendesk tickets that were coming in or sentry issues that were coming in.
+
+78
+00:09:27.080 --> 00:09:38.120
+And uh I remember many, many nights just staying up, like trying to squash those issues before customers like wrote in or uh before before people complain and just being like hyper customer focused that way.
+
+79
+00:09:38.120 --> 00:09:58.600
+And I think um that skill set has very much translated and and that culture that we've built has very much translated into something really positive now that agents exist and like similar to what Rahul was saying, like, hey, if we see customer issues, we will by default rather than like pointing fingers or like I don't know, just trying to decide, oh, when when is this gonna go on the roadmap?
+
+80
+00:09:58.600 --> 00:10:01.720
+We just at inspect and and try to fix it ourselves.
+
+81
+00:10:01.720 --> 00:10:09.080
+And whether you're a manager, an IC on the sales team, marketing team, everyone's kind of using Inspec that way.
+
+82
+00:10:09.080 --> 00:10:11.800
+So I think that's been uh a really big change.
+
+83
+00:10:11.800 --> 00:10:17.800
+And I mean, 2024, we were using like cursor cloud code, came out in in 2025.
+
+84
+00:10:17.800 --> 00:10:24.920
+I think over time, obviously we like migrated from this like tab complete era to the now people obviously running more background agents.
+
+85
+00:10:24.920 --> 00:10:32.680
+Um I think kind of, I mean, just just how you might uh onboard like a human onto your team, you're gonna build more trust over time.
+
+86
+00:10:32.680 --> 00:10:39.480
+And so over the last uh two, two and a half years, like I think um internally we've built a lot more trust towards agents.
+
+87
+00:10:39.480 --> 00:10:42.360
+And because of that, like our entire company is using AI.
+
+88
+00:10:42.360 --> 00:10:47.040
+And so it's definitely been a a gradual change, but I think it's been for for for the better.
+
+89
+00:10:44.680 --> 00:10:49.760
+And all the tools have evolved like basically every quarter.
+
+90
+00:10:49.840 --> 00:10:54.880
+So we might be talking about something right now, but uh our our way of working might be different in like three months, six months.
+
+91
+00:10:55.120 --> 00:10:56.240
+And what is the same?
+
+92
+00:10:56.240 --> 00:11:02.560
+I mean, you mentioned, I guess, the that's the daily rundown.
+
+93
+00:11:02.560 --> 00:11:03.760
+Thanks for listening.
+
+94
+00:11:03.760 --> 00:11:05.840
+We'll see you next time.
