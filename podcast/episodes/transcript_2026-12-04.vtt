@@ -1,0 +1,369 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:01.760
+Welcome to the Daily Rundown.
+
+2
+00:00:01.760 --> 00:00:09.680
+Today, the economics behind AI spending, the hidden cost of stock compensation, and decisions made under stress.
+
+3
+00:00:09.680 --> 00:00:14.880
+Plus, why modern warfare is forcing a rethink of how hardware gets built?
+
+4
+00:00:14.880 --> 00:00:20.240
+Source credits and links are in the chapters and show notes.
+
+5
+00:00:40.720 --> 00:00:43.760
+And you know, so all the numbers are kind of make believe.
+
+6
+00:00:43.760 --> 00:00:46.160
+So you have to look at this holistically, really.
+
+7
+00:00:46.160 --> 00:00:48.960
+We're gonna spend almost a trillion dollars this year.
+
+8
+00:00:48.960 --> 00:00:52.080
+We s gonna spend next year, they say more than a trillion.
+
+9
+00:00:52.080 --> 00:00:54.720
+They're saying five trillion by the end of this decade.
+
+10
+00:00:54.720 --> 00:00:58.560
+Let's let's just assume five trillion goes into the inferno.
+
+11
+00:00:58.560 --> 00:01:00.800
+Like, I don't know, like what why would I doubt them?
+
+12
+00:01:00.800 --> 00:01:03.840
+Uh I've been doubting them for three years now, it'd have been wrong.
+
+13
+00:01:03.840 --> 00:01:06.400
+Um, so five trillion goes in.
+
+14
+00:01:06.400 --> 00:01:08.080
+What's the depreciation on that?
+
+15
+00:01:08.080 --> 00:01:11.760
+I mean, i i it's uh five-year depreciate depreciation curve.
+
+16
+00:01:12.080 --> 00:01:12.800
+Maybe.
+
+17
+00:01:12.800 --> 00:01:15.680
+So you have a trillion a year of depreciation.
+
+18
+00:01:15.680 --> 00:01:29.280
+We're at less than 200 billion of ARR at year end, and maybe you want to be super generous and assume like uh for internal use, you know, Google and Meta, they use it internally.
+
+19
+00:01:29.280 --> 00:01:41.440
+Maybe you're with 300 billion of ARR, but you have a trillion of uh depreciation, and that's before you've spent money on you know electricity and all these other things that go into a data center.
+
+20
+00:01:41.440 --> 00:01:42.480
+Um, I don't know.
+
+21
+00:01:42.480 --> 00:01:49.520
+I mean, maybe you need two or maybe three trillion of revenue for this thing to kind of make a little bit of money.
+
+22
+00:01:49.520 --> 00:01:55.840
+Maybe it's two trillion is the break even, and three trillion, you you make a single digit return on your investment.
+
+23
+00:01:55.840 --> 00:02:05.320
+Um, I don't know, that's something like uh six, seven, and ten percent of uh GDP, which is like a crazy number, right?
+
+24
+00:02:05.320 --> 00:02:06.680
+It's just like insane.
+
+25
+00:02:06.680 --> 00:02:15.560
+Um, you know, software, which is really, really ubiquitous and sort of maturing, it's like somewhere in the one to two percent of uh GDP.
+
+26
+00:02:15.560 --> 00:02:20.040
+And so if this is gonna be six to ten percent of GDP, it just kind of sounds crazy to me.
+
+27
+00:02:20.040 --> 00:02:23.960
+Um, especially because you know, technology is highly deflationary.
+
+28
+00:02:23.960 --> 00:02:30.280
+And usually when technologies come, you mean they they come at a much lower cost, and they there's just cost pressure nonstop.
+
+29
+00:02:30.280 --> 00:02:31.960
+We see this with token prices, right?
+
+30
+00:02:31.960 --> 00:02:33.960
+Like the there's just nonstop pressure.
+
+31
+00:02:33.960 --> 00:02:41.960
+So yeah, everyone stock compensation can dilute your ownership, but measuring it takes more than a stock screener.
+
+32
+00:02:41.960 --> 00:02:53.560
+This discussion traces quarterly equity award filings across more than 140 companies, asking how dilution changes as software businesses mature.
+
+33
+00:02:53.640 --> 00:02:54.680
+Because it's really difficult.
+
+34
+00:02:54.680 --> 00:02:57.400
+This isn't, it's not a metric that's in Bloomberg.
+
+35
+00:02:57.400 --> 00:03:00.280
+It's not a metric that you can easily back into.
+
+36
+00:03:00.360 --> 00:03:12.040
+You have to go into every single filing and look at every single like RSU table every single quarter, model it out, do it for 140 plus companies to get a holistic picture of the entire landscape.
+
+37
+00:03:12.040 --> 00:03:17.000
+Any general dots, takeaways from examining you know, a hundred of these big tech companies?
+
+38
+00:03:17.000 --> 00:03:29.160
+Yeah, I I think that if you go through, I mean, one interesting, and it's it's very obvious, but like it's good to put a chart on it, is this mindset that the longer a company has been in the public markets, the lower its dilution tends to be.
+
+39
+00:03:29.160 --> 00:03:33.080
+And so there is this maturity curve that businesses go through.
+
+40
+00:03:33.080 --> 00:03:47.760
+Unfortunately, I think some of the lessons of 2022 and 23 and and just generally how software businesses have run their or management teams have run their business, either the lesson was delayed or has never really been learned.
+
+41
+00:03:47.840 --> 00:04:06.320
+And so definitely I would think if we go back to 2024, 25, coming out of the kind of great reckoning of multiples in software, there was this mindset when I would talk to companies uh who were fast growing, growing 25, 30% top line, that dilution doesn't matter because we can grow out of it.
+
+42
+00:04:06.320 --> 00:04:09.440
+Because we have such great aspirations for our business.
+
+43
+00:04:09.440 --> 00:04:17.280
+And because we can still we believe that we can compound and have a premium multiple that dilution is a problem for the future.
+
+44
+00:04:17.280 --> 00:04:22.480
+And when we are five or 10x bigger in a decade, like it's not going to be an issue.
+
+45
+00:04:22.480 --> 00:04:34.160
+And many of those companies that I that I heard from, most of those within the software space, most of those smaller caps, a lot of those companies that pushed back saw their stock prices decline.
+
+46
+00:04:34.160 --> 00:04:41.040
+There was, especially in the age of AI, there's this belief that the terminal value of these businesses is permanently lower.
+
+47
+00:04:41.040 --> 00:04:56.080
+With a lower stock price, those management teams tend to just issue more stock in terms of RSUs or options or PSUs to offset the decline in stock price because employees and managements expect a dollar value in their grants.
+
+48
+00:04:56.080 --> 00:05:19.280
+And so if you are an employee that in 2022 was making a $250,000 salary and you expected a hundred thousand dollars a year of RSUs and the stock was at a hundred dollars, and now the stock is at $50, you're not going to accept it when the company comes to you and says, Well, I'm sorry you're getting the same number of RSUs because we're paying attention.
+
+49
+00:05:19.280 --> 00:05:22.880
+A common vesting plan can look very different during a sell-off.
+
+50
+00:05:22.880 --> 00:05:32.280
+This segment introduces the hot cold empathy gap, why we struggle to anticipate our decisions under emotional pressure, and how that connects to panic selling.
+
+51
+00:05:34.680 --> 00:05:43.000
+In 1989, Lowenstein co-authored with Richard Thaler an influential paper called Anomalies, Intertemporal Choice.
+
+52
+00:05:43.000 --> 00:05:50.280
+It cataloged the many ways in which the decisions we make as individuals go against standard economic theory.
+
+53
+00:05:50.280 --> 00:05:53.720
+Lohenstein would go on to write many influential papers.
+
+54
+00:05:53.720 --> 00:05:57.560
+One was about what he called the hot cold empathy gap.
+
+55
+00:05:57.560 --> 00:06:08.360
+When you're in a cold state, like when you're not in traffic and somebody's honking their horn at you, and I ask you, how do you think you'll behave next time that happens to you?
+
+56
+00:06:08.360 --> 00:06:13.080
+Oh, I'm gonna be calm, I'm just gonna start up and drive off.
+
+57
+00:06:13.080 --> 00:06:18.200
+But you're in a cold state imagining how you'll feel and behave when you're in a hot state.
+
+58
+00:06:18.200 --> 00:06:24.920
+That's what I call a cold to hot empathy gap when you're not emotional, trying to imagine being emotional.
+
+59
+00:06:24.920 --> 00:06:28.280
+But there's also hot to cold empathy gaps.
+
+60
+00:06:28.280 --> 00:06:36.040
+When you're in an emotional state, it feels like you always have been in the emotional state and that you always will be in the emotional state.
+
+61
+00:06:36.040 --> 00:06:41.880
+That means that these emotional states can have a really huge impact on you.
+
+62
+00:06:41.880 --> 00:06:51.720
+Loinstein also explored ideas like the identifiable victim effect, where we tend to be more generous toward one person in need than a group.
+
+63
+00:06:51.720 --> 00:06:53.320
+Why would that be?
+
+64
+00:06:53.320 --> 00:06:59.400
+He sensed it had to do with something that economists traditionally left out of their calculations.
+
+65
+00:06:59.400 --> 00:07:00.920
+Human emotion.
+
+66
+00:07:00.960 --> 00:07:07.760
+It's very difficult to demonstrate that emotions influence economic behavior.
+
+67
+00:07:07.760 --> 00:07:15.600
+I've been on a bit of a one-man campaign to try to introduce emotions into economics.
+
+68
+00:07:15.600 --> 00:07:23.200
+Let's say that there's a market downturn and people panic sell and they end up selling at the bottom of the market.
+
+69
+00:07:23.200 --> 00:07:30.000
+Just the term panic sell suggests that we tend to think that emotions are involved.
+
+70
+00:07:30.000 --> 00:07:33.040
+But how do you actually demonstrate that?
+
+71
+00:07:33.040 --> 00:07:48.480
+Okay, so what I don't understand is why, with a body of research as compelling as yours, why the book you finally decided to write is organized around a weapons design has to work on the production line, too.
+
+72
+00:07:48.480 --> 00:08:00.480
+Drawing on Russia's war in Ukraine, this discussion examines why prolonged conflict demands deeper stockpiles and hardware designed for mass production from day one.
+
+73
+00:08:00.560 --> 00:08:01.520
+Thousands.
+
+74
+00:08:01.520 --> 00:08:08.160
+But what conflict looks like today is demanding a scale that has never been needed before.
+
+75
+00:08:08.160 --> 00:08:14.080
+And we look, unfortunately, at the conflict between Russia and Ukraine, and it's been years.
+
+76
+00:08:14.080 --> 00:08:30.800
+And so the kind of magazine depth that is required to sustain long conflict and to show adversaries that the conflict is going to be too painful to endure, that requires a different level of stockpiling than ever.
+
+77
+00:08:31.040 --> 00:08:39.840
+We've talked a couple of times about producing thousands of these, and I'm curious from a production point of view, what do you have to do?
+
+78
+00:08:39.840 --> 00:08:43.280
+What's in what's involved in just building that out?
+
+79
+00:08:43.600 --> 00:08:47.840
+First, you have to design the system with thousands in mind.
+
+80
+00:08:47.840 --> 00:08:58.640
+And design for producibility is a phrase that you hear more and more in the zeitgeist today, but it's really, it has real impact and meaning for a system like Anthem.
+
+81
+00:08:58.640 --> 00:09:04.200
+If you look at some of the legacy systems, they were designed to be produced in the dozens.
+
+82
+00:09:04.440 --> 00:09:11.480
+And you can't just flick a switch and have a supply chain be ready to produce thousands.
+
+83
+00:09:11.480 --> 00:09:30.200
+There is a lot of rework that goes back into engineering and designing to think through production rate and how to simplify it and how to drive down the number of items in your bill of material and how to have X number of different types of screws versus Y.
+
+84
+00:09:30.200 --> 00:09:36.840
+And we designed Anthem with the target of producing tens of thousands a year across the globe.
+
+85
+00:09:36.840 --> 00:09:52.840
+And that means that every engineering design decision we made was not just how do we carry a very heavy payload very far, but also how can we produce thousands of these a year, which means producing anthems, you know, hundreds a month and you know, dozens a day.
+
+86
+00:09:52.840 --> 00:09:54.440
+And that's a very different calculus.
+
+87
+00:09:54.440 --> 00:09:58.040
+And it has to start from the beginning on day one in the design of the system.
+
+88
+00:09:58.040 --> 00:10:03.560
+You and the entire team have spent time in inside some really big defense companies.
+
+89
+00:10:03.560 --> 00:10:08.520
+So can you talk about some of those?
+
+90
+00:10:08.520 --> 00:10:10.280
+That's the daily rundown.
+
+91
+00:10:10.280 --> 00:10:11.480
+Thanks for listening.
+
+92
+00:10:11.480 --> 00:10:13.800
+We'll see you next time.

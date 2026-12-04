@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-04_20261204T212947Z_11686/clip_sources/bf0b8e87f1c26e1a/01_Falling_token_prices_versus_growing_AI_usage.mp3",
+      "source": "The Bubble No One Can Let Pop | Harris Kupperman on What AI Spending Is Hiding in the Economy",
+      "start_time": 371,
+      "end_time": 491,
+      "topic": "Falling token prices versus growing AI usage"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-04_20261204T212947Z_11686/clip_sources/14a87716e4c00fea/01_AI_disruption_falling_software_valuations_and_acce.mp3",
+      "source": "Altimeter\u2019s Thomas Reiner: The Stock Comp Problem Wall Street Ignores. PLUS: The Future of Autonomous Vehicles & Travel  | #659",
+      "start_time": 399,
+      "end_time": 532,
+      "topic": "AI disruption, falling software valuations, and accelerating dilution"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-04_20261204T212947Z_11686/clip_sources/06749ee9daca9319/01_Production_architecture_startup_risk_tolerance_and.mp3",
+      "source": "The Missile Gap: Building the Arsenal for Modern Warfare",
+      "start_time": 584,
+      "end_time": 707,
+      "topic": "Production architecture, startup risk tolerance, and financing inventory"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "3ebbf204e33210a2be625b33a418b0bde00cf84a59ce52d62db2ecda02ddf79d",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "bf0b8e87f1c26e1a445e6b7655a0b601ff2037f776381ed27b1c44296bc48d02",
+      "selector_episode_key": "|The Bubble No One Can Let Pop | Harris Kupperman on What AI Spending Is Hiding in the Economy|2026-12-03T16:53:05+00:00",
+      "credit": {
+        "title": "The Bubble No One Can Let Pop | Harris Kupperman on What AI Spending Is Hiding in the Economy",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/The-Bubble-No-One-Can-Let-Pop--Harris-Kupperman-on-What-AI-Spending-Is-Hiding-in-the-Economy-e3tgei7",
+        "audio_url": "https://traffic.megaphone.fm/APO6028033387.mp3",
+        "transcript_url": "",
+        "published": "2026-12-03T16:53:05+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/bf0b8e87f1c26e1a/metadata.json",
+        "sha256": "1c8e5c9fec3ea1d7f0e3ac41c8b3c4cdf76fa41cba7b4ca12957cbab23d01fda"
+      },
+      "original_clip": {
+        "path": "clip_sources/bf0b8e87f1c26e1a/00_AI_infrastructure_spending_depreciation_and_break-.mp3",
+        "sha256": "8e0cd4f51b9da524d5d1625e7b69a9d261c86d3bb0a371337348e612015ca91a"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 1,
+      "source_id": "14a87716e4c00feafe825ecb430f297e7f7ca26ab5418b00227b860a8d424736",
+      "selector_episode_key": "|Altimeter\u2019s Thomas Reiner: The Stock Comp Problem Wall Street Ignores. PLUS: The Future of Autonomous Vehicles & Travel  | #659|2026-12-04T09:30:00+00:00",
+      "credit": {
+        "title": "Altimeter\u2019s Thomas Reiner: The Stock Comp Problem Wall Street Ignores. PLUS: The Future of Autonomous Vehicles & Travel  | #659",
+        "podcast": "The Meb Faber Show - Better Investing",
+        "link": "",
+        "audio_url": "https://traffic.megaphone.fm/TIFM7367607042.mp3",
+        "transcript_url": "",
+        "published": "2026-12-04T09:30:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/14a87716e4c00fea/metadata.json",
+        "sha256": "f769f4d52843b753a94ec673fec6d1e52d83572123bb7ddbe45e9c3e8d0fa90b"
+      },
+      "original_clip": {
+        "path": "clip_sources/14a87716e4c00fea/00_Dilution_data_engineering_and_the_software-company.mp3",
+        "sha256": "08473abaa3962c750b70e00d4e26247ee23a13a4c0d0797779aabd3648942a45"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 3,
+      "source_id": "1a21845b68a7449f1e992b401c45c02b1cd57bdf583259ec7b5338ace187b1e8",
+      "selector_episode_key": "|698. Is Happiness the Wrong Goal?|2026-12-04T11:00:00+00:00",
+      "credit": {
+        "title": "698. Is Happiness the Wrong Goal?",
+        "podcast": "Freakonomics Radio",
+        "link": "https://freakonomics.com",
+        "audio_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/7ebb1ea6-cccc-4d1b-9c46-624e8e60334a/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=7ebb1ea6-cccc-4d1b-9c46-624e8e60334a&feed=Y8lFbOT4",
+        "transcript_url": "",
+        "published": "2026-12-04T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/1a21845b68a7449f/metadata.json",
+        "sha256": "524e3c58fdeb9d9a464102b1ad7a421b18bb60a7050d476d97200836bba6dcc9"
+      },
+      "original_clip": {
+        "path": "clip_sources/1a21845b68a7449f/00_Emotional_decision-making_empathy_gaps_and_panic_s.mp3",
+        "sha256": "cf766816ffb7144676263feff3d63bec3ca61bee5c5cbbd63944b5ed5e5151e2"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 2,
+      "source_id": "06749ee9daca93199db967d6fd72ab5255759f7e6ca3e1d85309048cf1480d63",
+      "selector_episode_key": "|The Missile Gap: Building the Arsenal for Modern Warfare|2026-12-04T15:30:00+00:00",
+      "credit": {
+        "title": "The Missile Gap: Building the Arsenal for Modern Warfare",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/537d7485-c220-49b6-82cb-9e05a8629cc4/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=537d7485-c220-49b6-82cb-9e05a8629cc4&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-04T15:30:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/06749ee9daca9319/metadata.json",
+        "sha256": "987dabb12e4ef599710204415ba4f107246fd20d1d97f6a1a6cb0cd04da43e70"
+      },
+      "original_clip": {
+        "path": "clip_sources/06749ee9daca9319/00_Designing_hardware_for_mass_production_from_day_on.mp3",
+        "sha256": "836193a3e54fc88da08de74ef781fa8cf3e729c127b517b64568dd3640d46d09"
+      }
+    }
+  ]
+}
