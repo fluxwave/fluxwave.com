@@ -1,0 +1,545 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.760
+Welcome to the daily rundown.
+
+2
+00:00:01.760 --> 00:00:09.280
+Today, AIS financing pressures, how models get ranked, and where Hollywood's AI workflow hits friction.
+
+3
+00:00:09.280 --> 00:00:14.880
+Plus, a political discussion about turnout and sensitivity to living costs.
+
+4
+00:00:14.880 --> 00:00:20.320
+Source credits and links are in the chapters and show notes.
+
+5
+00:00:20.320 --> 00:00:27.920
+AI infrastructure spending sits against a bigger financial backdrop, inflation, interest rates, and asset prices.
+
+6
+00:00:27.920 --> 00:00:37.840
+This discussion starts with whether falling oil could produce a negative monthly headline CPI reading and what that backdrop means for markets.
+
+7
+00:00:50.480 --> 00:00:59.280
+Which could be the first time we've seen that in a while, and that's because oil prices are down quite a bit and headline has a lot is is driven by oil.
+
+8
+00:00:59.280 --> 00:01:01.040
+So we're gonna see that.
+
+9
+00:01:01.040 --> 00:01:04.800
+And so the the so that's the backdrop.
+
+10
+00:01:04.800 --> 00:01:08.000
+And so that's been the backdrop for a long time now.
+
+11
+00:01:08.000 --> 00:01:21.920
+And that's led to higher real interest rates that have persisted at higher levels, unlike some times where we've had a V top in rates after some sort of stress.
+
+12
+00:01:21.920 --> 00:01:25.360
+Um rates have persisted at high levels.
+
+13
+00:01:25.360 --> 00:01:26.960
+Financing is getting done.
+
+14
+00:01:26.960 --> 00:01:42.960
+Uh we had since we've last talked, we had the anthropic deal, it went through, it traded briefly below its issuance during the turmoil of the last month, but is now solidly above issuance price, and that's really the first one of the issue many issues that have come.
+
+15
+00:01:42.960 --> 00:01:47.360
+Um that uh remains um above its issue price.
+
+16
+00:01:47.360 --> 00:01:57.680
+So we still have this digestion phase where there's a tremendous amount of issuance needed to finance the ongoing AI build out.
+
+17
+00:01:57.680 --> 00:02:00.120
+And that's weighing on asset prices.
+
+18
+00:01:59.840 --> 00:02:04.120
+Bond yields remain high.
+
+19
+00:02:00.120 --> 00:02:02.440
+Equities had three down months in a row.
+
+20
+00:02:04.840 --> 00:02:09.080
+Corporate bond spreads are wide relative to where they've been.
+
+21
+00:02:09.080 --> 00:02:12.040
+So all of those things are weighing on asset prices.
+
+22
+00:02:12.040 --> 00:02:16.360
+Gold is even down, which is just another asset, but hasn't been doing well.
+
+23
+00:02:16.360 --> 00:02:19.320
+Crypto obviously is has other issues.
+
+24
+00:02:20.360 --> 00:02:24.920
+So when you add all those things up, issuance is very much needed.
+
+25
+00:02:24.920 --> 00:02:31.080
+There's still a trillion dollars per year plan for um capex.
+
+26
+00:02:31.080 --> 00:02:39.000
+And at the same time, um it's also necessary to achieve the earnings growth that's priced into markets.
+
+27
+00:02:39.000 --> 00:02:45.640
+And that's earnings growth on uh obviously for the the major play.
+
+28
+00:02:45.640 --> 00:02:50.680
+How do you choose a coding model when the standard test stops separating the contenders?
+
+29
+00:02:50.680 --> 00:03:04.440
+This discussion examines why fixed question sets saturate, and how blind coding agent comparisons offer another way to judge performance on very narrow benchmark tasks, and it's basically a set of questions.
+
+30
+00:03:04.440 --> 00:03:09.240
+You have maybe like a hundred questions, and then you take a model and then you run it on all those hundred questions.
+
+31
+00:03:09.240 --> 00:03:16.920
+It'll give you spit out answers, and then you take the answer, and then you take, you know, like the gold truth, like the ground truth answer, and then you basically rank models based on that.
+
+32
+00:03:16.920 --> 00:03:20.200
+But the problem is with a lot of benchmarks is it get statuated really fast.
+
+33
+00:03:20.200 --> 00:03:22.520
+You the questions get outdated.
+
+34
+00:03:22.680 --> 00:03:23.240
+Actually, yeah.
+
+35
+00:03:23.240 --> 00:03:30.200
+You need something like arena because it's a constant stream of like questions and prompts and use cases coming out, you know, every single day.
+
+36
+00:03:30.200 --> 00:03:32.080
+Can we check to see whether our building is?
+
+37
+00:03:32.240 --> 00:03:32.600
+So yeah?
+
+38
+00:03:32.600 --> 00:03:33.400
+This is option A.
+
+39
+00:03:33.400 --> 00:03:33.640
+Okay.
+
+40
+00:03:33.640 --> 00:03:35.040
+Option A, yeah.
+
+41
+00:03:35.960 --> 00:03:37.400
+Sort of got the elements, you know.
+
+42
+00:03:37.200 --> 00:03:41.040
+You know, you you got, you know, you got like the main palace, and then you have the lagoon.
+
+43
+00:03:41.440 --> 00:03:42.680
+That's how it has been.
+
+44
+00:03:42.680 --> 00:03:44.200
+It looks kind of like it.
+
+45
+00:03:44.200 --> 00:03:46.800
+You can even like change daytime.
+
+46
+00:03:46.960 --> 00:03:53.360
+I will say overall impressed because 3D models, you would not be able to generate this with models back in the day.
+
+47
+00:03:53.360 --> 00:03:54.480
+Um but let's check and look.
+
+48
+00:03:56.960 --> 00:03:58.080
+Okay, that's insane.
+
+49
+00:03:58.400 --> 00:03:59.600
+That's incredible.
+
+50
+00:03:59.680 --> 00:04:00.240
+Yeah.
+
+51
+00:04:00.240 --> 00:04:00.560
+Yeah.
+
+52
+00:04:00.560 --> 00:04:02.880
+You can see like the architecture is so much better.
+
+53
+00:04:02.880 --> 00:04:06.480
+You actually have swans in the lagoon swimming around.
+
+54
+00:04:06.480 --> 00:04:08.240
+Um so I I like this a lot more.
+
+55
+00:04:08.240 --> 00:04:09.040
+We can just go.
+
+56
+00:04:09.120 --> 00:04:10.160
+Okay, so this is a clear one.
+
+57
+00:04:10.160 --> 00:04:11.040
+So B is better here.
+
+58
+00:04:11.200 --> 00:04:11.680
+B is better.
+
+59
+00:04:11.840 --> 00:04:12.960
+So then you vote.
+
+60
+00:04:12.960 --> 00:04:16.720
+And a really important piece here is you can actually this is all free.
+
+61
+00:04:16.720 --> 00:04:19.040
+So you can test out different models for free.
+
+62
+00:04:19.040 --> 00:04:21.040
+Yes, everything is is free on the platform.
+
+63
+00:04:21.040 --> 00:04:21.600
+Yeah.
+
+64
+00:04:21.600 --> 00:04:23.120
+Economically, how's that possible?
+
+65
+00:04:23.120 --> 00:04:24.560
+Like do you guys pay for it?
+
+66
+00:04:24.880 --> 00:04:27.520
+Yeah, so we we actually we pay for all the inference.
+
+67
+00:04:27.520 --> 00:04:30.480
+But the beautiful thing is like the economics of the business.
+
+68
+00:04:30.480 --> 00:04:30.800
+Right.
+
+69
+00:04:30.800 --> 00:04:32.320
+We it's like a marketplace, right?
+
+70
+00:04:32.320 --> 00:04:38.000
+You know, we have we have our users come in and test and use AI, but we also sell evaluations to the labs.
+
+71
+00:04:38.000 --> 00:04:45.040
+You know, the next uh big model release before they actually give it out to the public, they're testing out the these models on Arena.
+
+72
+00:04:45.040 --> 00:04:45.440
+Wow.
+
+73
+00:04:45.440 --> 00:04:55.520
+So they're landing on the platform and people have the experience to exp to go and see the future and test out these models before they're in the hands of everyone in the world.
+
+74
+00:04:58.080 --> 00:05:00.000
+You had 30-ish people.
+
+75
+00:05:00.320 --> 00:05:00.960
+That's right.
+
+76
+00:05:00.960 --> 00:05:01.440
+Yeah.
+
+77
+00:05:01.440 --> 00:05:04.000
+We we had about less than that for sure.
+
+78
+00:05:04.160 --> 00:05:05.040
+Yeah, maybe 20.
+
+79
+00:05:05.040 --> 00:05:06.240
+Now we're 85.
+
+80
+00:05:06.240 --> 00:05:07.680
+But hiring is very hard.
+
+81
+00:05:08.400 --> 00:05:15.040
+Because faster idea generation doesn't necessarily mean faster filmmaking.
+
+82
+00:05:15.040 --> 00:05:26.160
+This Hollywood discussion considers how AI shifts workflow bottlenecks, starting with two prerequisites clean training data and the legal rights to use it.
+
+83
+00:05:26.480 --> 00:05:34.680
+A software company that uh was doing uh a lot of training data at work, I would be sure that it was authorized that I had the right to do it.
+
+84
+00:05:34.680 --> 00:05:38.120
+Uh it's a I'm sure the studios appreciate that opinion.
+
+85
+00:05:38.120 --> 00:05:38.600
+Yeah.
+
+86
+00:05:38.600 --> 00:05:51.720
+So, you know, the the reality is that if your data is clean and you have the right, you've acquired the right, you know, legally from an uh intellectual property perspective to use that data as a training base.
+
+87
+00:05:51.720 --> 00:05:54.840
+And the result is a quality issue.
+
+88
+00:05:54.840 --> 00:06:12.440
+Uh because it's kind of like, you know, if you if you think about how precise the traditional visual effects artists is and all the layering, all the specialty little work, and then you look at how you know AI sort of spits out very quickly uh a look, but it's not as precise.
+
+89
+00:06:12.440 --> 00:06:18.680
+Oftentimes it doesn't have uh, you know, the the level of accuracy, the the frame rate is different.
+
+90
+00:06:18.680 --> 00:06:19.000
+Yeah.
+
+91
+00:06:19.000 --> 00:06:21.640
+I mean that's what people are responding to in Cliff Booth.
+
+92
+00:06:21.640 --> 00:06:26.760
+There are scenes where you look in the background and a face doesn't look right, or they that's a mistake.
+
+93
+00:06:26.760 --> 00:06:33.640
+That's a mistake because what you it's almost as if you went in and you discovered pre-visualization and said, hey, that's almost like CG.
+
+94
+00:06:33.640 --> 00:06:34.920
+Let's just do that instead.
+
+95
+00:06:35.880 --> 00:06:36.440
+Right?
+
+96
+00:06:36.440 --> 00:06:38.200
+It really is, if you think about it.
+
+97
+00:06:38.200 --> 00:06:44.120
+And so, you know, it's it's taking something which I think is very valuable and using it the wrong way.
+
+98
+00:06:44.120 --> 00:06:45.560
+What how is it valuable?
+
+99
+00:06:45.560 --> 00:06:54.440
+Well, it's valuable if you want to expand your set of choices at the early days, for example, of setting art look and direction.
+
+100
+00:06:54.440 --> 00:07:00.120
+You know, I've had directors say to me, you know, I used to get three or four looks in a month.
+
+101
+00:07:00.120 --> 00:07:06.440
+Now I get 20 looks in a week, but they don't actually make the movie with that look.
+
+102
+00:07:06.440 --> 00:07:10.520
+That is an inspirational kind of ex exercise that they go through.
+
+103
+00:07:10.520 --> 00:07:17.840
+You still have to use the best technique for the best circumstance, which oftentimes uh is not necessarily AI.
+
+104
+00:07:14.600 --> 00:07:20.960
+AI looks great when you're doing landscapes and scenic.
+
+105
+00:07:20.960 --> 00:07:24.080
+It doesn't look as good right now on people.
+
+106
+00:07:24.080 --> 00:07:26.080
+It generates a lot of choices.
+
+107
+00:07:26.080 --> 00:07:26.960
+But you know what?
+
+108
+00:07:26.960 --> 00:07:30.560
+The traditional workflows of films, sometimes you have too many choices.
+
+109
+00:07:30.560 --> 00:07:32.320
+And you write the bottlenecks.
+
+110
+00:07:32.320 --> 00:07:48.720
+You know, if you got a if you've got an editor who's used to dealing with, you know, 10 items a day of import, and all of a sudden you start flooding this person with 200 takes off of AI because you can, because that's how fast it is, that's not helping anybody.
+
+111
+00:07:48.720 --> 00:07:50.160
+That's not making a better movie.
+
+112
+00:07:50.160 --> 00:07:55.440
+And in fact, too many choices, sloppy work, not sloppy, but sloppy looking.
+
+113
+00:07:55.440 --> 00:08:02.960
+It's actually when election results shift, how much is persuasion, and how much is who shows up?
+
+114
+00:08:02.960 --> 00:08:13.760
+This discussion examines an unusually large turnout gap between Harris and Trump voters, alongside the political stakes of everyday living costs.
+
+115
+00:08:13.760 --> 00:08:25.360
+And you know, of that eight-point difference, I would say probably six percent of that was Kamala Kamala Harris voters voting at a much higher rate than uh than Trump voters.
+
+116
+00:08:25.360 --> 00:08:30.400
+Uh it's the largest turnout differential that we've seen in as far back as we have data.
+
+117
+00:08:30.400 --> 00:08:40.480
+Back after 2024, in your analysis, I remember you saying that when he even if more people had turned out 2024, Trump would have won by more.
+
+118
+00:08:40.480 --> 00:08:46.720
+That the lesser engaged voters who ended up not deciding not to vote for whatever reason were more likely to support Trump.
+
+119
+00:08:46.720 --> 00:08:53.120
+Is it still the case that these lesser engaged voters are skew more Republican than Democrat?
+
+120
+00:08:53.440 --> 00:08:55.440
+You know, it's it's a little early to stay.
+
+121
+00:08:55.440 --> 00:09:00.600
+We're still waiting for all the data to come back, but I think the answer really still is yes.
+
+122
+00:09:00.760 --> 00:09:13.880
+Uh, you know, one of the the big story uh from uh 2020 to you know 2024 was this big swing in terms of political disengagement that like highly uh people who care a lot about politics actually became more democratic.
+
+123
+00:09:13.880 --> 00:09:17.320
+You know, there were a lot of like older Republicans mad about January 6th.
+
+124
+00:09:17.320 --> 00:09:21.880
+Uh while people who don't pay attention to politics at all really swung more Republican.
+
+125
+00:09:21.880 --> 00:09:26.200
+Uh and so that paid enormous dividends for Democrats in 2026.
+
+126
+00:09:26.200 --> 00:09:29.160
+But, you know, uh in 2028 turnout's gonna be much higher.
+
+127
+00:09:29.160 --> 00:09:32.920
+But you know, that said, Democrats have made a lot of progress.
+
+128
+00:09:32.920 --> 00:09:46.120
+Um, you know, I think one of the important things for understanding politically disengaged voters is that relative to people who, you know, uh listen to Pod Save America, uh, they they care a lot more about costs.
+
+129
+00:09:46.120 --> 00:09:51.160
+You know, it's something I love to say is, you know, if you like look and you ask voters what's their top issue?
+
+130
+00:09:51.160 --> 00:09:58.200
+Uh almost every subgroup you can imagine says the cost of living, you know, young voters, old voters, you know, uh Latino voters, whatever.
+
+131
+00:09:58.200 --> 00:10:03.880
+Uh, and the one exception is the 0.7% of the population that is donated to a democratic campaign in the last year.
+
+132
+00:10:03.880 --> 00:10:08.040
+For them, climate change is number one, and I think cost of living is like number 11.
+
+133
+00:10:08.040 --> 00:10:22.760
+Uh, and so what that means is it's these politically disengaged voters who are the most sensitive to uh costs, and they were the ones who I think were the maddest about Trump's inability to focus on it or bring it down.
+
+134
+00:10:22.760 --> 00:10:24.440
+That's the daily rundown.
+
+135
+00:10:24.440 --> 00:10:26.280
+Thanks for listening.
+
+136
+00:10:26.280 --> 00:10:28.120
+Catch you next time.
