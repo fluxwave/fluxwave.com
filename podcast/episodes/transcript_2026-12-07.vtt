@@ -1,0 +1,481 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:01.760
+Welcome to the daily rundown.
+
+2
+00:00:01.760 --> 00:00:10.400
+Today, AI cost savings, VR privacy, alternatives to industrial meat, and the downturn that pushed Lego toward toys.
+
+3
+00:00:10.400 --> 00:00:15.680
+Source credits and links are in the chapters and show notes.
+
+4
+00:00:15.680 --> 00:00:18.320
+Can AI find savings inside a business?
+
+5
+00:00:18.320 --> 00:00:29.600
+Databricks CEO Ali Godzi describes how asking about costs sparked an engineering effort and reports router savings of up to 60% for some groups.
+
+6
+00:00:39.440 --> 00:00:40.880
+That now we're running in engineering.
+
+7
+00:00:40.880 --> 00:00:48.800
+And I saw today that our smart router can save up to 60% costs now for some of these groups, some of these groups that it's running on.
+
+8
+00:00:48.800 --> 00:00:51.360
+That came from a very high-level question that I just asked it.
+
+9
+00:00:51.360 --> 00:00:53.440
+I was like, hey, what do we do about our costs?
+
+10
+00:00:53.440 --> 00:00:54.160
+Can you cut them down?
+
+11
+00:00:54.160 --> 00:00:55.280
+Give me some ideas.
+
+12
+00:00:55.280 --> 00:01:00.960
+So you should ask as high level as possible, but then it'll come back with options and you can steer it a little bit.
+
+13
+00:01:00.960 --> 00:01:02.240
+But it's it's amazing.
+
+14
+00:01:02.240 --> 00:01:03.520
+I mean it's it's phenomenal.
+
+15
+00:01:03.520 --> 00:01:04.240
+Yeah, okay.
+
+16
+00:01:04.240 --> 00:01:12.160
+So um that's uh a good example of something that is only useful because it is hooked up to all of your data and information.
+
+17
+00:01:12.160 --> 00:01:12.640
+That's the problem.
+
+18
+00:01:12.960 --> 00:01:14.080
+This is the ontology, right?
+
+19
+00:01:14.080 --> 00:01:15.440
+And this is the problem in the enterprise.
+
+20
+00:01:15.440 --> 00:01:20.560
+So yeah, you're pretty far advanced in this with your own um implementation.
+
+21
+00:01:20.560 --> 00:01:24.560
+Um so if you want to talk more about that, I'm sure folks would love to hear about it.
+
+22
+00:01:24.560 --> 00:01:32.160
+But also I want your take on like what is the state of the diffusion of this kind of uh capability in the enterprise.
+
+23
+00:01:32.160 --> 00:01:34.720
+Because you're selling to like the fortune five, the biggest companies in the world.
+
+24
+00:01:34.720 --> 00:01:39.040
+Yeah, I I do think that for a company like our scale, 12,000 employees.
+
+25
+00:01:39.280 --> 00:01:40.880
+I think a lot of startups are running maybe this.
+
+26
+00:01:41.120 --> 00:01:46.320
+What I'm saying is probably not interesting to like a 50% startup that's like completely AI pill that was started in the last 12 months.
+
+27
+00:01:46.320 --> 00:01:48.640
+They probably run this like this or a lot like this.
+
+28
+00:01:48.640 --> 00:01:50.720
+They will say, I didn't learn anything from what he was saying.
+
+29
+00:01:50.720 --> 00:01:53.680
+It's applying it to our in our case, it's 12,000 people.
+
+30
+00:01:53.680 --> 00:01:55.840
+Uh we're, you know, 12,000 people is so many people.
+
+31
+00:01:55.840 --> 00:01:57.280
+I don't know most of the people in Databricks.
+
+32
+00:01:57.280 --> 00:01:58.000
+I don't know what they're doing.
+
+33
+00:01:58.000 --> 00:02:00.920
+I don't know what the Japan team of 200 people are up to right now.
+
+34
+00:01:59.840 --> 00:02:04.680
+I don't know.
+
+35
+00:02:00.920 --> 00:02:03.160
+I don't even speak Japanese, and most of them don't speak English.
+
+36
+00:02:03.160 --> 00:02:04.120
+So what's going on there?
+
+37
+00:02:04.760 --> 00:02:05.720
+How do I manage that?
+
+38
+00:02:05.720 --> 00:02:14.360
+So, you know, there's just so many layers of management that you have to manage through uh that uh creates just inertia in these organizations larger organizations.
+
+39
+00:02:14.360 --> 00:02:19.800
+So I do think Databricks is kind of at the frontier of that of how we run the company uh on Genie.
+
+40
+00:02:19.800 --> 00:02:24.120
+Uh in the rest of the enterprises, I think the diffusion is slow.
+
+41
+00:02:24.120 --> 00:02:30.360
+Uh maybe I should start by just saying the rest of our customers, you could classify them into two camps.
+
+42
+00:02:30.360 --> 00:02:33.080
+There's a 20% that are the DNBs, digital natives.
+
+43
+00:02:33.080 --> 00:02:35.880
+These are companies that were created in the last 10, 15 years.
+
+44
+00:02:37.400 --> 00:02:40.280
+Your movements can reveal more than what you're doing.
+
+45
+00:02:40.280 --> 00:02:52.440
+This discussion of identifying VR users through motion telemetry starts with older phone sensor research, a useful foundation for understanding headset privacy risks.
+
+46
+00:02:52.680 --> 00:03:01.000
+Understanding how to keep those things separate and make sure that we get the functionalities we want, but in the right ways, is one part of that problem kind of expanding as it goes through one platform.
+
+47
+00:03:01.000 --> 00:03:04.200
+It's really plugged into you and your brain and your thought process.
+
+48
+00:03:04.200 --> 00:03:06.680
+Well, there's a famous machine learning data set.
+
+49
+00:03:06.680 --> 00:03:10.840
+I guess it's kind of ancient at this point, but it was called the human activity data set.
+
+50
+00:03:10.840 --> 00:03:22.200
+And it was right around the dawn of the cell phone ubiquity, where of course we have gyroscopes and sensors in there, and they would capture all of the data from the sensors and have people do things like sit or stand or walk.
+
+51
+00:03:22.200 --> 00:03:28.280
+And surprisingly well, the raw data or slightly processed data from those sensors could classify that activity.
+
+52
+00:03:28.280 --> 00:03:33.800
+No, I was walking upstairs or whatnot, but it couldn't necessarily know my gender or my height.
+
+53
+00:03:33.800 --> 00:03:36.360
+You know, there were limits to what could be predicted there.
+
+54
+00:03:36.360 --> 00:03:41.560
+What are some of the things that can be predicted with the sensors in VR and AR devices?
+
+55
+00:03:41.560 --> 00:03:42.360
+Yeah, absolutely.
+
+56
+00:03:42.320 --> 00:03:46.800
+And this is where I think the conversation gets interesting, is there's there's a lot of thought process here.
+
+57
+00:03:44.840 --> 00:03:52.000
+We have some bigger ones.
+
+58
+00:03:46.800 --> 00:03:51.120
+And so some of the bigger data sets that we have in our community are less on the eye tracking side.
+
+59
+00:03:52.080 --> 00:03:53.920
+But there's this really interesting data set.
+
+60
+00:03:53.920 --> 00:03:54.880
+It's about beat saber.
+
+61
+00:03:54.880 --> 00:03:59.040
+So if you're familiar with the VR game, Beatsaber, it tracks where your head is looking, where your hands are moving.
+
+62
+00:03:59.040 --> 00:04:01.520
+So again, that's more virtual reality than augmented reality.
+
+63
+00:04:01.520 --> 00:04:15.120
+But I think the argument's still the same that these devices have to track where the head's oriented, where your hands are for interaction, and they have 50,000 plus people, and they can essentially say, Hey, within like one song of Beatsaber, I can pull you out of a hat of those 50,000 people with 94% accuracy.
+
+64
+00:04:15.120 --> 00:04:18.480
+Because it's not just, well, yes, there is the idea of height is kind of interesting.
+
+65
+00:04:18.480 --> 00:04:19.680
+You can fine-tune on people.
+
+66
+00:04:19.680 --> 00:04:23.840
+But if you have a big enough data set, you know, there's enough people at the same height, maybe it's really hard to whittle you down.
+
+67
+00:04:23.840 --> 00:04:28.560
+But the actual dynamics of how you coordinate your head and your hand, particularly in this gaming context, right?
+
+68
+00:04:28.560 --> 00:04:39.280
+And you know, the context and behavior changes the calculus a little bit, but that could cone in on you within like second, you know, 30 seconds to you know, a minute and a half of data in a pretty controlled, interesting machine learning way.
+
+69
+00:04:39.280 --> 00:04:43.840
+So I think the sensors that really capture behavioral dynamics and they kind of give you a fingerprint.
+
+70
+00:04:43.840 --> 00:04:50.400
+Biometrics here are not the same as like a you know face ID or my fingerprint, but those are very specific kind of like static biometrics, I would argue.
+
+71
+00:04:50.400 --> 00:04:52.160
+The behavioral biometrics are really good.
+
+72
+00:04:52.160 --> 00:04:57.040
+You know, they might cheat meat comes with costs that aren't all on the label.
+
+73
+00:04:57.040 --> 00:05:08.320
+This discussion weighs crowded poultry farming and antibiotic use against plant-based and cultivated meat, including the expense of changing how chickens are raised.
+
+74
+00:05:08.400 --> 00:05:21.440
+If you're gonna have 50,000 chickens in a shed, it's probably better for the chickens that they are, you know, that they are given antibiotics, their lives would probably be significantly worse if they retain, you know, stayed in those conditions but didn't have the drugs.
+
+75
+00:05:21.440 --> 00:05:29.440
+Uh but the solution um is either extensive agriculture, don't cram 50,000 genetically similar birds in a shed.
+
+76
+00:05:29.800 --> 00:05:40.920
+But plant-based and cultivated meat can also be a solution, and it doesn't have the same um massive skyrocketing costs of taking chickens out of sheds.
+
+77
+00:05:41.000 --> 00:05:59.080
+And before we will turn to the arguments and the state of the art right now for for um alternatives, but I I want to challenge a little bit the the inefficiency of of uh animal raising animals with farm feed.
+
+78
+00:05:59.080 --> 00:06:08.760
+Of course, as you point out correctly, um it takes more calories to from plant sources to grow a chicken.
+
+79
+00:06:08.760 --> 00:06:11.000
+It's an input into the chicken.
+
+80
+00:06:11.000 --> 00:06:15.240
+So normally you would say, well, that's if it's that inefficient, it wouldn't survive.
+
+81
+00:06:15.480 --> 00:06:17.400
+It wouldn't pass the market test.
+
+82
+00:06:17.400 --> 00:06:27.000
+The reason it works passes the market test, as you are more than aware of, is that people prefer chickens to soybeans as a source of protein, right?
+
+83
+00:06:27.320 --> 00:06:34.040
+So uh it reminds me there was a study done when I was an undergraduate of what's the most efficient diet.
+
+84
+00:06:34.040 --> 00:06:35.800
+And I don't remember the details.
+
+85
+00:06:35.800 --> 00:06:37.560
+I don't even remember if it was a good study.
+
+86
+00:06:37.560 --> 00:06:41.320
+I do remember it was very uh banana intensive.
+
+87
+00:06:41.320 --> 00:06:44.760
+Uh bananas have a lot of uh good vitamins in them.
+
+88
+00:06:44.760 --> 00:06:47.560
+And I love bananas, but there is a chance.
+
+89
+00:06:47.560 --> 00:06:53.800
+I mean, there's a point where you know you want a chicken nugget or a maybe even a piece of broccoli.
+
+90
+00:06:53.800 --> 00:07:07.400
+So, you know, I think the to make the public policy case that you're going to make later in the book, we'll come to it, that the government should be more involved in this choice between traditional meat and alternative meat.
+
+91
+00:07:07.400 --> 00:07:11.640
+Uh, you want to show that there's you know what economists call extra.
+
+92
+00:07:12.120 --> 00:07:16.080
+Before Lego made bricks, its founder built houses and furniture.
+
+93
+00:07:14.760 --> 00:07:26.800
+This history follows the carpentry business into the Great Depression, when a construction downturn pushed it toward toys, a very different kind of building.
+
+94
+00:07:27.680 --> 00:07:29.920
+That's Olegirk's trade.
+
+95
+00:07:29.920 --> 00:07:34.000
+And that's exactly what you're doing when you're building Lego bricks today.
+
+96
+00:07:34.000 --> 00:07:39.520
+So for the first 15 years or so, carpentry and joinery really is all that this is.
+
+97
+00:07:39.520 --> 00:07:44.080
+It's Ulikirk, and then he's eventually joined by his four sons in the business.
+
+98
+00:07:44.240 --> 00:07:48.960
+He's building houses and other buildings around town, he's doing repair jobs, he's making furniture.
+
+99
+00:07:48.960 --> 00:07:50.080
+And this all goes fine.
+
+100
+00:07:50.080 --> 00:07:52.400
+Like there's up years, there's down years.
+
+101
+00:07:52.400 --> 00:08:01.440
+In 1924, two of Olegirk's sons, one of whom Gottfried would end up taking over the business, and uh we'll hear much more about him in a minute.
+
+102
+00:08:01.440 --> 00:08:05.520
+They sneak into the workshop and they accidentally set it on fire.
+
+103
+00:08:05.520 --> 00:08:09.120
+It burns to the ground famously, they rebuild it.
+
+104
+00:08:09.120 --> 00:08:16.400
+And then in the early 1930s, the depression hits, it's this horrible global macro event.
+
+105
+00:08:16.400 --> 00:08:25.280
+People, even in this small town in Billund no longer have enough money to construct buildings or buy furniture or use Ole Kirk and his son's services.
+
+106
+00:08:25.280 --> 00:08:25.840
+Yep.
+
+107
+00:08:25.840 --> 00:08:39.120
+So in a desperate attempt to sell something, anything, in 1931, they start making small wooden items that they hope they can sell as Christmas gifts for the holiday season.
+
+108
+00:08:39.120 --> 00:08:47.600
+You know, everybody in town is broke, but the hope is that at least for Christmas time, families will scrape together something to buy something small for each other.
+
+109
+00:08:47.600 --> 00:08:48.560
+Q4, baby.
+
+110
+00:08:48.560 --> 00:08:50.160
+Q4 always comes.
+
+111
+00:08:50.720 --> 00:08:54.080
+And especially for children.
+
+112
+00:08:54.080 --> 00:09:03.640
+So Olegirk and his sons, they start making stepladders, ironing boards, Christmas tree bases, and small toy wooden cars for kids.
+
+113
+00:09:03.640 --> 00:09:15.320
+And uh the first merchant who comes to visit him the next year to buy these toy cars for his shops around the countryside, as he put it, these may be trying times, but children shouldn't be the ones to pay the price.
+
+114
+00:09:15.320 --> 00:09:28.520
+And through all this, Olegirk finds that not only are the kids' toys, these little wooden cars, selling the best out of all these items, he genuinely loves making them.
+
+115
+00:09:28.520 --> 00:09:37.240
+Part of it is that his younger boys are still quite young, and so he can see their joy in playing with the products that he's making with his hands in the wood shop here.
+
+116
+00:09:37.240 --> 00:09:43.640
+So the next year in 1932, he decides that he's no longer going to make furniture, no longer gonna work on buildings.
+
+117
+00:09:43.640 --> 00:09:50.920
+He's gonna focus on toy production, and he renames the business.
+
+118
+00:09:50.920 --> 00:09:52.520
+That's the daily rundown.
+
+119
+00:09:52.520 --> 00:09:53.720
+Thanks for listening.
+
+120
+00:09:53.720 --> 00:09:55.720
+We'll see you next time.

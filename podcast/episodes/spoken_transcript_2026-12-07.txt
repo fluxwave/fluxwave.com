@@ -1,0 +1,120 @@
+Welcome to the daily rundown.
+Today, AI cost savings, VR privacy, alternatives to industrial meat, and the downturn that pushed Lego toward toys.
+Source credits and links are in the chapters and show notes.
+Can AI find savings inside a business?
+Databricks CEO Ali Godzi describes how asking about costs sparked an engineering effort and reports router savings of up to 60% for some groups.
+That now we're running in engineering.
+And I saw today that our smart router can save up to 60% costs now for some of these groups, some of these groups that it's running on.
+That came from a very high-level question that I just asked it.
+I was like, hey, what do we do about our costs?
+Can you cut them down?
+Give me some ideas.
+So you should ask as high level as possible, but then it'll come back with options and you can steer it a little bit.
+But it's it's amazing.
+I mean it's it's phenomenal.
+Yeah, okay.
+So um that's uh a good example of something that is only useful because it is hooked up to all of your data and information.
+That's the problem.
+This is the ontology, right?
+And this is the problem in the enterprise.
+So yeah, you're pretty far advanced in this with your own um implementation.
+Um so if you want to talk more about that, I'm sure folks would love to hear about it.
+But also I want your take on like what is the state of the diffusion of this kind of uh capability in the enterprise.
+Because you're selling to like the fortune five, the biggest companies in the world.
+Yeah, I I do think that for a company like our scale, 12,000 employees.
+I think a lot of startups are running maybe this.
+What I'm saying is probably not interesting to like a 50% startup that's like completely AI pill that was started in the last 12 months.
+They probably run this like this or a lot like this.
+They will say, I didn't learn anything from what he was saying.
+It's applying it to our in our case, it's 12,000 people.
+Uh we're, you know, 12,000 people is so many people.
+I don't know most of the people in Databricks.
+I don't know what they're doing.
+I don't know what the Japan team of 200 people are up to right now.
+I don't know.
+I don't even speak Japanese, and most of them don't speak English.
+So what's going on there?
+How do I manage that?
+So, you know, there's just so many layers of management that you have to manage through uh that uh creates just inertia in these organizations larger organizations.
+So I do think Databricks is kind of at the frontier of that of how we run the company uh on Genie.
+Uh in the rest of the enterprises, I think the diffusion is slow.
+Uh maybe I should start by just saying the rest of our customers, you could classify them into two camps.
+There's a 20% that are the DNBs, digital natives.
+These are companies that were created in the last 10, 15 years.
+Your movements can reveal more than what you're doing.
+This discussion of identifying VR users through motion telemetry starts with older phone sensor research, a useful foundation for understanding headset privacy risks.
+Understanding how to keep those things separate and make sure that we get the functionalities we want, but in the right ways, is one part of that problem kind of expanding as it goes through one platform.
+It's really plugged into you and your brain and your thought process.
+Well, there's a famous machine learning data set.
+I guess it's kind of ancient at this point, but it was called the human activity data set.
+And it was right around the dawn of the cell phone ubiquity, where of course we have gyroscopes and sensors in there, and they would capture all of the data from the sensors and have people do things like sit or stand or walk.
+And surprisingly well, the raw data or slightly processed data from those sensors could classify that activity.
+No, I was walking upstairs or whatnot, but it couldn't necessarily know my gender or my height.
+You know, there were limits to what could be predicted there.
+What are some of the things that can be predicted with the sensors in VR and AR devices?
+Yeah, absolutely.
+And this is where I think the conversation gets interesting, is there's there's a lot of thought process here.
+We have some bigger ones.
+And so some of the bigger data sets that we have in our community are less on the eye tracking side.
+But there's this really interesting data set.
+It's about beat saber.
+So if you're familiar with the VR game, Beatsaber, it tracks where your head is looking, where your hands are moving.
+So again, that's more virtual reality than augmented reality.
+But I think the argument's still the same that these devices have to track where the head's oriented, where your hands are for interaction, and they have 50,000 plus people, and they can essentially say, Hey, within like one song of Beatsaber, I can pull you out of a hat of those 50,000 people with 94% accuracy.
+Because it's not just, well, yes, there is the idea of height is kind of interesting.
+You can fine-tune on people.
+But if you have a big enough data set, you know, there's enough people at the same height, maybe it's really hard to whittle you down.
+But the actual dynamics of how you coordinate your head and your hand, particularly in this gaming context, right?
+And you know, the context and behavior changes the calculus a little bit, but that could cone in on you within like second, you know, 30 seconds to you know, a minute and a half of data in a pretty controlled, interesting machine learning way.
+So I think the sensors that really capture behavioral dynamics and they kind of give you a fingerprint.
+Biometrics here are not the same as like a you know face ID or my fingerprint, but those are very specific kind of like static biometrics, I would argue.
+The behavioral biometrics are really good.
+You know, they might cheat meat comes with costs that aren't all on the label.
+This discussion weighs crowded poultry farming and antibiotic use against plant-based and cultivated meat, including the expense of changing how chickens are raised.
+If you're gonna have 50,000 chickens in a shed, it's probably better for the chickens that they are, you know, that they are given antibiotics, their lives would probably be significantly worse if they retain, you know, stayed in those conditions but didn't have the drugs.
+Uh but the solution um is either extensive agriculture, don't cram 50,000 genetically similar birds in a shed.
+But plant-based and cultivated meat can also be a solution, and it doesn't have the same um massive skyrocketing costs of taking chickens out of sheds.
+And before we will turn to the arguments and the state of the art right now for for um alternatives, but I I want to challenge a little bit the the inefficiency of of uh animal raising animals with farm feed.
+Of course, as you point out correctly, um it takes more calories to from plant sources to grow a chicken.
+It's an input into the chicken.
+So normally you would say, well, that's if it's that inefficient, it wouldn't survive.
+It wouldn't pass the market test.
+The reason it works passes the market test, as you are more than aware of, is that people prefer chickens to soybeans as a source of protein, right?
+So uh it reminds me there was a study done when I was an undergraduate of what's the most efficient diet.
+And I don't remember the details.
+I don't even remember if it was a good study.
+I do remember it was very uh banana intensive.
+Uh bananas have a lot of uh good vitamins in them.
+And I love bananas, but there is a chance.
+I mean, there's a point where you know you want a chicken nugget or a maybe even a piece of broccoli.
+So, you know, I think the to make the public policy case that you're going to make later in the book, we'll come to it, that the government should be more involved in this choice between traditional meat and alternative meat.
+Uh, you want to show that there's you know what economists call extra.
+Before Lego made bricks, its founder built houses and furniture.
+This history follows the carpentry business into the Great Depression, when a construction downturn pushed it toward toys, a very different kind of building.
+That's Olegirk's trade.
+And that's exactly what you're doing when you're building Lego bricks today.
+So for the first 15 years or so, carpentry and joinery really is all that this is.
+It's Ulikirk, and then he's eventually joined by his four sons in the business.
+He's building houses and other buildings around town, he's doing repair jobs, he's making furniture.
+And this all goes fine.
+Like there's up years, there's down years.
+In 1924, two of Olegirk's sons, one of whom Gottfried would end up taking over the business, and uh we'll hear much more about him in a minute.
+They sneak into the workshop and they accidentally set it on fire.
+It burns to the ground famously, they rebuild it.
+And then in the early 1930s, the depression hits, it's this horrible global macro event.
+People, even in this small town in Billund no longer have enough money to construct buildings or buy furniture or use Ole Kirk and his son's services.
+Yep.
+So in a desperate attempt to sell something, anything, in 1931, they start making small wooden items that they hope they can sell as Christmas gifts for the holiday season.
+You know, everybody in town is broke, but the hope is that at least for Christmas time, families will scrape together something to buy something small for each other.
+Q4, baby.
+Q4 always comes.
+And especially for children.
+So Olegirk and his sons, they start making stepladders, ironing boards, Christmas tree bases, and small toy wooden cars for kids.
+And uh the first merchant who comes to visit him the next year to buy these toy cars for his shops around the countryside, as he put it, these may be trying times, but children shouldn't be the ones to pay the price.
+And through all this, Olegirk finds that not only are the kids' toys, these little wooden cars, selling the best out of all these items, he genuinely loves making them.
+Part of it is that his younger boys are still quite young, and so he can see their joy in playing with the products that he's making with his hands in the wood shop here.
+So the next year in 1932, he decides that he's no longer going to make furniture, no longer gonna work on buildings.
+He's gonna focus on toy production, and he renames the business.
+That's the daily rundown.
+Thanks for listening.
+We'll see you next time.
