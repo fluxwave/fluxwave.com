@@ -1,0 +1,107 @@
+Welcome to the daily rundown.
+Today, the cost of funding AI, the pool of Frontier Labs, and the engineering trade-offs behind shipping software and building hardware.
+Source credits and links are in the chapters and show notes.
+Higher interest rates don't necessarily mean monetary policy is restrictive.
+This discussion examines why policy could remain accommodative and how markets might react to changes in central bank messaging.
+That matters for financing capital hungry AI projects.
+Go away where the other.
+So is is it just more volatility now?
+That that could certainly be one of the outcomes.
+So they would adjust off of, you know, very fine-tuned changes to the wording in the past.
+You know, maybe it's going to be a little more um, you know, based on on what the they're saying in the meetings.
+Uh but yeah, I I I could certainly see a scenario where this leads to more volatility in the rates market.
+And just briefly, in terms of where the Fed is right now, I think you think they're still accommodative, right?
+Um despite the fact that they're gonna hike here, and people maybe expect them to hike a little bit more, but you still think they're still accommodated.
+We do.
+We do.
+Um, you know, the level of the Fed funds rate is really one tool that the Fed has.
+Um, you know, the balance sheet is certainly another tool.
+Um, you know, we're still uh substantially higher in the size of the Fed balance sheet than we were before COVID.
+Um, so that's that's still um providing a good amount of liquidity into the marketplace.
+Um so yeah, I think that it seems that you know they're they're kind of ramping up their fight against inflation.
+You know, they they kind of thought that um, you know, inflation was on a one-way train after the peaking.
+Um, and now they're waking up to the fact that they may have to be a little more aggressive in fighting inflation.
+So, you know, they're they're gonna continue, you know, depending on who's your uh favorite economist of the time, but we'll probably get, you know, two or three hikes uh between now and March.
+Um so that will bring them a little more towards restrictive.
+Um but you know there's lots of ways that you can look at it.
+You know, there's tremendous amounts of liquidity in the market.
+You know, you can point to lots of data points in the equity market that would show how much liquidity is out there.
+Um but yeah we we we think that they've been accommodative probably getting a little less accommodative what makes working inside a Frontier AI lab appealing as coding agents advance this conversation connects that appeal with loud rivalries and personal ambition including the suggestion that grudges can be powerful business motivators.
+So I think it's maybe more pronounced in these areas but I suspect that if you talk to the you know the people who run I don't know airlines or pharmaceutical companies, they also are fueled by some sort of personal grudge.
+A lot of venture capitalists will tell you they're looking for a person's grudge, right?
+Before investing in them.
+Spite as a powerful motivator.
+Now this line toward the end of your book when Andy Jones of Anthropic tells you well in part we did it because it was so much fun.
+How do you think of what that fun consists of to this day, right?
+I mean I think this is a sort of version of the technical sweetness that Oppenheimer and other Manhattan project scientists felt.
+The fun is taking an inert language model, a statistical model, and jamming enough compute into it that it starts producing human-like outputs.
+The fun is solving the Millennium Prize problems.
+The fun is watching the agents go off and write code better than you can as someone who's been doing this their whole life.
+But say day to day, obviously the big event.
+You know, a new model comes out, everyone's impressed, O3 came out, whatever.
+But what's the thing in a typical day that people are finding fun?
+Like some people say, oh, I love reading the anthropic slack.
+That's a lot of fun.
+What what do you think are the things on a daily basis they're finding especially fun?
+I think it's it's the slack, it's the internal culture, it's the feeling of we are in on a secret.
+It's fun to be in on a secret.
+And the I think for a number of years now, the people at the AI labs have had the experience of really living in the future, of seeing how the world will look, of using the unreleased internal models that the rest of the world has not yet seen, of being the first people to really encounter every new capabilities threshold.
+There's something very thrilling about that.
+And then, you know, there just is the thrill, and this was more pronounced maybe in the early days when stuff was just starting to work.
+But you you talk to these people, you know, what I would ask them, I would always ask them, well, you know, what was the emotional highlight of your time at OpenAI or Anthropic or Google Deep Mind.
+How much engineering rigor helps a team shift?
+And when does it slow things down?
+Drawing on different teams at Uber.
+This discussion weighs engineering standards against delivery speed, alongside the choice to reuse internal tools or build your own.
+Here we had uh tools like Cadence, which ended up becoming uh temporal.
+But yeah, I think there's a bunch of like really, really great tools that kind of ultimately ended up coming out of there.
+So we used uh some some stuff uh that that was there for sure.
+Um and then we ended up building uh, you know, obviously some stuff ourselves to go into model this up.
+And I actually like I have this this memory from Uber of a culture collage between different, like I guess, orgs because I was on rides and we were pretty mature business.
+We unitested everything.
+We had like uh, you know, it it was stability was really important.
+And then some jump folks came in into our code base, and they just deleted our tests and they just pushed, they just put put their stuff, and we got into real standoff with them saying, like WTF, like what are you doing?
+And they're kind of telling us like, dude, like we just need to move fast and like and we were kind of like talking by each other, and I only understood them six months later when Uber shut down jump that this was life and death for for those guys.
+Yeah, yeah, yeah.
+Um it was very it was a very interesting time over there because like I think you had the group of the the core folks uh who were in as part of that acquisition.
+Uh and so their entire code base was like all Ruby on Rails, right?
+Uh and so they were like, hey, we've got to move like really, really, really quickly, right?
+And then you had the folks like myself and a few others uh who kind of came in like shortly after, right?
+Um, and that's like that's how that's how I ended up with the with the gig was like at a friend who was like, Hey, listen, we just got uh got acquired by Uber and we got to scale at this thing.
+Like, do you want to work on interesting back end stuff?
+I was like, absolutely, that sounds sick.
+Um, and so you know, there was this dichotomy between the folks who were like writing Ruby essentially on that on that team, and we were like, we just gotta move like really, really quickly.
+And then, like, I think like us almost in the middle where we were like, well, we're gonna write go and we're gonna try and do things like pretty well.
+And then I think there is the folks over on the ride side who are like seasoned.
+I think you had all kind of been through like the the almost like Python Mageddon of like, hey, listen, this thing proliferated, and then it was really difficult to scale.
+And then Twan was like, hey, listen, we need it, we need like some standards, and uh we gotta have be able to like have thousands of microservices, you know, and and those things ended up getting built out with like I would say reasonably solid engineering acumen.
+Like I still like have a lot of really, really good, I think, tools in my engineering tool belt from from fixing manufacturing bottlenecks takes more than software.
+This discussion considers technology assisted training and a decade-long horizon for aerospace and defense demand, the workforce and production challenges behind getting physical parts out the door.
+Like, what is the injection that needs to happen?
+And part of me is like, okay, we know it's not just software alone, it's more than that.
+Yes.
+But again, lead me to this like, we'll get into what is AMCA and a sec, but what is important of defining what the conditions of this market are?
+Is it just aging?
+Is it that products have been built the same way for the last 40 years?
+I mean, you told me this about what was it?
+I think like the aerospace industry, which is there's it's not Honeywell's fault, but it's like if you have five vendors who've built one actuator or one switch the same way for the last 40 years, there's little or no incentive for them to go spend a bunch of RE to develop the new thing.
+Yeah, I mean, that's an opportunity here, right?
+Yes.
+I would say that there are two structural reasons why this opportunity exists beyond just aging today.
+The first is, and this is not new, the gap between where the country is in terms of demand and where we are in terms of supply is the largest it has been in over generation.
+And I think when you have such such a clear demand signal across many platforms, whether you look at commercial aerospace, where you have decades-long backlogs, or you look at defense, and in particular, you look at our munitions platforms where we're looking at demand that will stretch beyond a decade.
+This is a generational time to be building for these platforms.
+And yet we've had a really hard time as a country and as a supply base keeping up with that.
+So that's one.
+And the second thing is, and this is really important.
+Yes, with new technology, you can train people to work on a shop floor, and you can train people to become engineers with far less training, with far less experience, then allow them to essentially recover a lot of that expertise that we have lost to be able to solve this problem.
+And I think that's what Amca is really situated upon.
+It's not just the idea that the supply base is aging, it's the fact that customers need more and that technology allows us to do more.
+And so this is the right time to go build systems.
+Yeah, I'll add one additional layer just from the investors' perspective, which is you defined a lot of the why and the incentives.
+I think there's this other kind of impetus, which is you have this new age of what I define as systems companies.
+I mean, these are the Android's Astronomics, the Castillions, the Covenants.
+I mean, a lot of folks that we know and are investors in, they are pushing the kind of bounds of what a new system looks like.
+That's the daily rundown.
+Thanks for listening.
+See you next time.

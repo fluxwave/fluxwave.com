@@ -1,0 +1,429 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:01.760
+Welcome to the daily rundown.
+
+2
+00:00:01.760 --> 00:00:10.480
+Today, the cost of funding AI, the pool of Frontier Labs, and the engineering trade-offs behind shipping software and building hardware.
+
+3
+00:00:10.480 --> 00:00:15.840
+Source credits and links are in the chapters and show notes.
+
+4
+00:00:15.840 --> 00:00:20.640
+Higher interest rates don't necessarily mean monetary policy is restrictive.
+
+5
+00:00:20.640 --> 00:00:28.080
+This discussion examines why policy could remain accommodative and how markets might react to changes in central bank messaging.
+
+6
+00:00:28.080 --> 00:00:33.600
+That matters for financing capital hungry AI projects.
+
+7
+00:00:33.840 --> 00:00:34.880
+Go away where the other.
+
+8
+00:00:34.880 --> 00:00:37.120
+So is is it just more volatility now?
+
+9
+00:00:37.360 --> 00:00:40.240
+That that could certainly be one of the outcomes.
+
+10
+00:00:43.600 --> 00:00:50.960
+So they would adjust off of, you know, very fine-tuned changes to the wording in the past.
+
+11
+00:00:50.960 --> 00:00:59.280
+You know, maybe it's going to be a little more um, you know, based on on what the they're saying in the meetings.
+
+12
+00:00:59.280 --> 00:01:04.800
+Uh but yeah, I I I could certainly see a scenario where this leads to more volatility in the rates market.
+
+13
+00:01:04.880 --> 00:01:09.600
+And just briefly, in terms of where the Fed is right now, I think you think they're still accommodative, right?
+
+14
+00:01:09.600 --> 00:01:15.520
+Um despite the fact that they're gonna hike here, and people maybe expect them to hike a little bit more, but you still think they're still accommodated.
+
+15
+00:01:15.920 --> 00:01:16.480
+We do.
+
+16
+00:01:16.480 --> 00:01:17.120
+We do.
+
+17
+00:01:17.120 --> 00:01:24.720
+Um, you know, the level of the Fed funds rate is really one tool that the Fed has.
+
+18
+00:01:24.720 --> 00:01:28.320
+Um, you know, the balance sheet is certainly another tool.
+
+19
+00:01:28.320 --> 00:01:35.840
+Um, you know, we're still uh substantially higher in the size of the Fed balance sheet than we were before COVID.
+
+20
+00:01:35.840 --> 00:01:42.240
+Um, so that's that's still um providing a good amount of liquidity into the marketplace.
+
+21
+00:01:42.240 --> 00:01:49.520
+Um so yeah, I think that it seems that you know they're they're kind of ramping up their fight against inflation.
+
+22
+00:01:49.520 --> 00:01:56.400
+You know, they they kind of thought that um, you know, inflation was on a one-way train after the peaking.
+
+23
+00:01:56.400 --> 00:02:01.160
+Um, and now they're waking up to the fact that they may have to be a little more aggressive in fighting inflation.
+
+24
+00:02:01.320 --> 00:02:12.440
+So, you know, they're they're gonna continue, you know, depending on who's your uh favorite economist of the time, but we'll probably get, you know, two or three hikes uh between now and March.
+
+25
+00:02:12.440 --> 00:02:16.680
+Um so that will bring them a little more towards restrictive.
+
+26
+00:02:16.680 --> 00:02:20.520
+Um but you know there's lots of ways that you can look at it.
+
+27
+00:02:20.520 --> 00:02:23.400
+You know, there's tremendous amounts of liquidity in the market.
+
+28
+00:02:23.400 --> 00:02:29.720
+You know, you can point to lots of data points in the equity market that would show how much liquidity is out there.
+
+29
+00:02:29.720 --> 00:02:52.600
+Um but yeah we we we think that they've been accommodative probably getting a little less accommodative what makes working inside a Frontier AI lab appealing as coding agents advance this conversation connects that appeal with loud rivalries and personal ambition including the suggestion that grudges can be powerful business motivators.
+
+30
+00:02:53.720 --> 00:03:06.040
+So I think it's maybe more pronounced in these areas but I suspect that if you talk to the you know the people who run I don't know airlines or pharmaceutical companies, they also are fueled by some sort of personal grudge.
+
+31
+00:03:06.040 --> 00:03:10.200
+A lot of venture capitalists will tell you they're looking for a person's grudge, right?
+
+32
+00:03:10.200 --> 00:03:11.240
+Before investing in them.
+
+33
+00:03:11.560 --> 00:03:13.320
+Spite as a powerful motivator.
+
+34
+00:03:13.320 --> 00:03:20.760
+Now this line toward the end of your book when Andy Jones of Anthropic tells you well in part we did it because it was so much fun.
+
+35
+00:03:20.760 --> 00:03:25.160
+How do you think of what that fun consists of to this day, right?
+
+36
+00:03:25.160 --> 00:03:34.960
+I mean I think this is a sort of version of the technical sweetness that Oppenheimer and other Manhattan project scientists felt.
+
+37
+00:03:34.960 --> 00:03:49.200
+The fun is taking an inert language model, a statistical model, and jamming enough compute into it that it starts producing human-like outputs.
+
+38
+00:03:49.200 --> 00:03:52.960
+The fun is solving the Millennium Prize problems.
+
+39
+00:03:52.960 --> 00:04:01.760
+The fun is watching the agents go off and write code better than you can as someone who's been doing this their whole life.
+
+40
+00:04:02.000 --> 00:04:05.120
+But say day to day, obviously the big event.
+
+41
+00:04:05.120 --> 00:04:09.760
+You know, a new model comes out, everyone's impressed, O3 came out, whatever.
+
+42
+00:04:09.760 --> 00:04:13.440
+But what's the thing in a typical day that people are finding fun?
+
+43
+00:04:13.440 --> 00:04:16.800
+Like some people say, oh, I love reading the anthropic slack.
+
+44
+00:04:16.800 --> 00:04:18.160
+That's a lot of fun.
+
+45
+00:04:18.160 --> 00:04:22.800
+What what do you think are the things on a daily basis they're finding especially fun?
+
+46
+00:04:22.800 --> 00:04:28.080
+I think it's it's the slack, it's the internal culture, it's the feeling of we are in on a secret.
+
+47
+00:04:28.080 --> 00:04:30.480
+It's fun to be in on a secret.
+
+48
+00:04:30.480 --> 00:04:50.320
+And the I think for a number of years now, the people at the AI labs have had the experience of really living in the future, of seeing how the world will look, of using the unreleased internal models that the rest of the world has not yet seen, of being the first people to really encounter every new capabilities threshold.
+
+49
+00:04:50.320 --> 00:04:53.600
+There's something very thrilling about that.
+
+50
+00:04:53.600 --> 00:05:00.560
+And then, you know, there just is the thrill, and this was more pronounced maybe in the early days when stuff was just starting to work.
+
+51
+00:05:00.560 --> 00:05:11.680
+But you you talk to these people, you know, what I would ask them, I would always ask them, well, you know, what was the emotional highlight of your time at OpenAI or Anthropic or Google Deep Mind.
+
+52
+00:05:11.760 --> 00:05:14.400
+How much engineering rigor helps a team shift?
+
+53
+00:05:14.400 --> 00:05:16.320
+And when does it slow things down?
+
+54
+00:05:16.320 --> 00:05:18.320
+Drawing on different teams at Uber.
+
+55
+00:05:18.320 --> 00:05:27.720
+This discussion weighs engineering standards against delivery speed, alongside the choice to reuse internal tools or build your own.
+
+56
+00:05:27.360 --> 00:05:31.240
+Here we had uh tools like Cadence, which ended up becoming uh temporal.
+
+57
+00:05:31.400 --> 00:05:35.400
+But yeah, I think there's a bunch of like really, really great tools that kind of ultimately ended up coming out of there.
+
+58
+00:05:35.400 --> 00:05:39.240
+So we used uh some some stuff uh that that was there for sure.
+
+59
+00:05:39.240 --> 00:05:43.560
+Um and then we ended up building uh, you know, obviously some stuff ourselves to go into model this up.
+
+60
+00:05:43.560 --> 00:05:51.320
+And I actually like I have this this memory from Uber of a culture collage between different, like I guess, orgs because I was on rides and we were pretty mature business.
+
+61
+00:05:51.320 --> 00:05:52.760
+We unitested everything.
+
+62
+00:05:52.760 --> 00:05:56.840
+We had like uh, you know, it it was stability was really important.
+
+63
+00:05:56.840 --> 00:06:08.680
+And then some jump folks came in into our code base, and they just deleted our tests and they just pushed, they just put put their stuff, and we got into real standoff with them saying, like WTF, like what are you doing?
+
+64
+00:06:08.680 --> 00:06:21.800
+And they're kind of telling us like, dude, like we just need to move fast and like and we were kind of like talking by each other, and I only understood them six months later when Uber shut down jump that this was life and death for for those guys.
+
+65
+00:06:21.800 --> 00:06:22.840
+Yeah, yeah, yeah.
+
+66
+00:06:22.840 --> 00:06:31.240
+Um it was very it was a very interesting time over there because like I think you had the group of the the core folks uh who were in as part of that acquisition.
+
+67
+00:06:31.240 --> 00:06:34.680
+Uh and so their entire code base was like all Ruby on Rails, right?
+
+68
+00:06:34.680 --> 00:06:37.800
+Uh and so they were like, hey, we've got to move like really, really, really quickly, right?
+
+69
+00:06:37.800 --> 00:06:43.240
+And then you had the folks like myself and a few others uh who kind of came in like shortly after, right?
+
+70
+00:06:43.240 --> 00:06:49.720
+Um, and that's like that's how that's how I ended up with the with the gig was like at a friend who was like, Hey, listen, we just got uh got acquired by Uber and we got to scale at this thing.
+
+71
+00:06:49.720 --> 00:06:51.400
+Like, do you want to work on interesting back end stuff?
+
+72
+00:06:51.400 --> 00:06:53.480
+I was like, absolutely, that sounds sick.
+
+73
+00:06:53.480 --> 00:07:00.680
+Um, and so you know, there was this dichotomy between the folks who were like writing Ruby essentially on that on that team, and we were like, we just gotta move like really, really quickly.
+
+74
+00:07:00.680 --> 00:07:07.000
+And then, like, I think like us almost in the middle where we were like, well, we're gonna write go and we're gonna try and do things like pretty well.
+
+75
+00:07:07.000 --> 00:07:10.360
+And then I think there is the folks over on the ride side who are like seasoned.
+
+76
+00:07:10.360 --> 00:07:17.520
+I think you had all kind of been through like the the almost like Python Mageddon of like, hey, listen, this thing proliferated, and then it was really difficult to scale.
+
+77
+00:07:17.600 --> 00:07:28.720
+And then Twan was like, hey, listen, we need it, we need like some standards, and uh we gotta have be able to like have thousands of microservices, you know, and and those things ended up getting built out with like I would say reasonably solid engineering acumen.
+
+78
+00:07:28.720 --> 00:07:38.160
+Like I still like have a lot of really, really good, I think, tools in my engineering tool belt from from fixing manufacturing bottlenecks takes more than software.
+
+79
+00:07:38.160 --> 00:07:51.040
+This discussion considers technology assisted training and a decade-long horizon for aerospace and defense demand, the workforce and production challenges behind getting physical parts out the door.
+
+80
+00:07:51.440 --> 00:07:53.760
+Like, what is the injection that needs to happen?
+
+81
+00:07:53.760 --> 00:07:57.760
+And part of me is like, okay, we know it's not just software alone, it's more than that.
+
+82
+00:07:57.760 --> 00:07:58.160
+Yes.
+
+83
+00:07:58.160 --> 00:08:05.680
+But again, lead me to this like, we'll get into what is AMCA and a sec, but what is important of defining what the conditions of this market are?
+
+84
+00:08:05.680 --> 00:08:06.960
+Is it just aging?
+
+85
+00:08:06.960 --> 00:08:10.000
+Is it that products have been built the same way for the last 40 years?
+
+86
+00:08:10.000 --> 00:08:11.920
+I mean, you told me this about what was it?
+
+87
+00:08:11.920 --> 00:08:25.760
+I think like the aerospace industry, which is there's it's not Honeywell's fault, but it's like if you have five vendors who've built one actuator or one switch the same way for the last 40 years, there's little or no incentive for them to go spend a bunch of RE to develop the new thing.
+
+88
+00:08:25.760 --> 00:08:28.080
+Yeah, I mean, that's an opportunity here, right?
+
+89
+00:08:28.080 --> 00:08:28.720
+Yes.
+
+90
+00:08:28.720 --> 00:08:35.280
+I would say that there are two structural reasons why this opportunity exists beyond just aging today.
+
+91
+00:08:35.760 --> 00:08:47.280
+The first is, and this is not new, the gap between where the country is in terms of demand and where we are in terms of supply is the largest it has been in over generation.
+
+92
+00:08:47.760 --> 00:09:04.760
+And I think when you have such such a clear demand signal across many platforms, whether you look at commercial aerospace, where you have decades-long backlogs, or you look at defense, and in particular, you look at our munitions platforms where we're looking at demand that will stretch beyond a decade.
+
+93
+00:09:04.920 --> 00:09:08.040
+This is a generational time to be building for these platforms.
+
+94
+00:09:08.040 --> 00:09:12.200
+And yet we've had a really hard time as a country and as a supply base keeping up with that.
+
+95
+00:09:12.200 --> 00:09:13.160
+So that's one.
+
+96
+00:09:13.160 --> 00:09:16.040
+And the second thing is, and this is really important.
+
+97
+00:09:16.040 --> 00:09:32.440
+Yes, with new technology, you can train people to work on a shop floor, and you can train people to become engineers with far less training, with far less experience, then allow them to essentially recover a lot of that expertise that we have lost to be able to solve this problem.
+
+98
+00:09:32.680 --> 00:09:35.320
+And I think that's what Amca is really situated upon.
+
+99
+00:09:35.320 --> 00:09:43.880
+It's not just the idea that the supply base is aging, it's the fact that customers need more and that technology allows us to do more.
+
+100
+00:09:44.120 --> 00:09:45.640
+And so this is the right time to go build systems.
+
+101
+00:09:45.800 --> 00:09:51.720
+Yeah, I'll add one additional layer just from the investors' perspective, which is you defined a lot of the why and the incentives.
+
+102
+00:09:51.720 --> 00:09:57.960
+I think there's this other kind of impetus, which is you have this new age of what I define as systems companies.
+
+103
+00:09:57.960 --> 00:10:01.320
+I mean, these are the Android's Astronomics, the Castillions, the Covenants.
+
+104
+00:10:01.320 --> 00:10:10.200
+I mean, a lot of folks that we know and are investors in, they are pushing the kind of bounds of what a new system looks like.
+
+105
+00:10:10.200 --> 00:10:11.880
+That's the daily rundown.
+
+106
+00:10:11.880 --> 00:10:13.800
+Thanks for listening.
+
+107
+00:10:13.800 --> 00:10:15.960
+See you next time.

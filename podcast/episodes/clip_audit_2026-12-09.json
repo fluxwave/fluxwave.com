@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-09",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-09_20261209T211103Z_13103/clip_sources/394599c4e5c7d1fd/01_Fed_regime_change_less_forward_guidance_and_more_i.mp3",
+      "source": "Has the Bond Market Hit Its AI Limit? | Why a $5B Bond Manager Owns No AI Debt",
+      "start_time": 326,
+      "end_time": 452,
+      "topic": "Fed regime change: less forward guidance and more independent committee voting"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-09_20261209T211103Z_13103/clip_sources/0374dbcdb0a62098/01_OpenAI_recruiting_and_the_personal_origins_of_riva.mp3",
+      "source": "Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work",
+      "start_time": 315,
+      "end_time": 438,
+      "topic": "OpenAI recruiting and the personal origins of rival AI labs"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "eeadaacb06fdb14172a1990fb515085fadae7ea9bc20df5e5688d2ac13c9ddf1",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 1,
+      "source_id": "394599c4e5c7d1fdee78548cc655595cd688ca76b50619ed6af12336f3d283e3",
+      "selector_episode_key": "|Has the Bond Market Hit Its AI Limit? | Why a $5B Bond Manager Owns No AI Debt|2026-12-09T15:58:08+00:00",
+      "credit": {
+        "title": "Has the Bond Market Hit Its AI Limit? | Why a $5B Bond Manager Owns No AI Debt",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Has-the-Bond-Market-Hit-Its-AI-Limit---Why-a-5B-Bond-Manager-Owns-No-AI-Debt-e3tsumr",
+        "audio_url": "https://traffic.megaphone.fm/APO2582852757.mp3",
+        "transcript_url": "",
+        "published": "2026-12-09T15:58:08+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/394599c4e5c7d1fd/metadata.json",
+        "sha256": "68f93c6b6ab6a65bdcfc3ca02739651804ffc7cd31d45ef5a0d027e6899afb21"
+      },
+      "original_clip": {
+        "path": "clip_sources/394599c4e5c7d1fd/00_Why_monetary_policy_may_remain_accommodative_despi.mp3",
+        "sha256": "299951e9dcdad2024d595bd7318326df80728c2adf80e26cf8372e4b4c2e6476"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 4,
+      "source_id": "0374dbcdb0a62098283065069b35df1d855d7a0636ddf18d49cb682a9789e8d7",
+      "selector_episode_key": "|Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work|2026-12-09T11:58:00+00:00",
+      "credit": {
+        "title": "Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work",
+        "podcast": "Conversations with Tyler",
+        "link": "https://cowenconvos.libsyn.com/kevin-roose-on-ai-lab-rivalries-the-doomers-and-the-future-of-work",
+        "audio_url": "https://traffic.libsyn.com/secure/cowenconvos/CWT-308-KevinRoose-podcast-v1.mp3?dest-id=850607",
+        "transcript_url": "",
+        "published": "2026-12-09T11:58:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/0374dbcdb0a62098/metadata.json",
+        "sha256": "11ccd5c8fbb735722bf7e9b42bdba388be4b04240f6be9eb67f5389f53bef1d3"
+      },
+      "original_clip": {
+        "path": "clip_sources/0374dbcdb0a62098/00_Coding_agents_and_the_appeal_of_working_inside_fro.mp3",
+        "sha256": "4d1c39401d5e6679416541e47cb328f6996c3e942fecf1b40fdf185bc59d973f"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 0,
+      "source_id": "393b50e7854263d478125576d120f5b325d5ae31e7f0757fb4b5f3aaed1ff477",
+      "selector_episode_key": "|Building a bare-metal cloud provider with 48 people: Railway|2026-12-09T16:27:02+00:00",
+      "credit": {
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "podcast": "The Pragmatic Engineer",
+        "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "audio_url": "https://api.substack.com/feed/podcast/228357006/e2baba9783001fc349af741743425200.mp3",
+        "transcript_url": "",
+        "published": "2026-12-09T16:27:02+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/393b50e7854263d4/metadata.json",
+        "sha256": "ffab236a96e2d879b946165ee3ae7f517a848745b2b7f10e769700a2fc365757"
+      },
+      "original_clip": {
+        "path": "clip_sources/393b50e7854263d4/00_Engineering_standards_versus_shipping_speed_across.mp3",
+        "sha256": "a2fc23d6653c15ab903f1fcda3b37dd0823a661ab82980ce2e80991fa72382e6"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "bfe0c721a711fbfd760c5c8dd48e3f6c62a1d6b7aec711e669642cec2367683c",
+      "selector_episode_key": "|The Parts Bottlenecking American Manufacturing | Amca|2026-12-09T16:00:00+00:00",
+      "credit": {
+        "title": "The Parts Bottlenecking American Manufacturing | Amca",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/the-parts-bottlenecking-american-manufacturing-amca-R74YhN8Y",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/5cab5751-c9d8-481b-b34f-5a256cc9a0f0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=5cab5751-c9d8-481b-b34f-5a256cc9a0f0&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-09T16:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/bfe0c721a711fbfd/metadata.json",
+        "sha256": "8450740c378fa4eaded26d609f2ca65cb42e02d51c10131dc383423be8c9a26b"
+      },
+      "original_clip": {
+        "path": "clip_sources/bfe0c721a711fbfd/00_Technology-assisted_training_and_decade-long_aeros.mp3",
+        "sha256": "05e0aa92ff5673db8147092fa487e7c027d29edec60843ef06b7c8a9c7dc266e"
+      }
+    }
+  ]
+}
