@@ -1,0 +1,425 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:08.800
+AI progress depends on more than bigger models, how long they work on a problem, what work they tackle, and whether the revenue arrives in time.
+
+2
+00:00:08.800 --> 00:00:12.720
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:12.720 --> 00:00:18.400
+Then the early engineering choices behind making calendarly work across calendars.
+
+4
+00:00:20.080 --> 00:00:24.320
+Can AI improve by spending more compute on a problem before answering?
+
+5
+00:00:24.320 --> 00:00:30.080
+This discussion connects reasoning tokens with training through repeated attempts at tasks like fixing code.
+
+6
+00:00:30.080 --> 00:00:34.880
+Two distinct ways to push model performance.
+
+7
+00:00:39.200 --> 00:00:41.520
+And you let the model try over and over again.
+
+8
+00:00:41.520 --> 00:00:50.880
+And then whenever the model does well, you try to get it to do more of that, whenever it does badly, you try to get it to do less of that, and you sort of gradually climb the model up the ability to do this.
+
+9
+00:00:50.880 --> 00:01:08.800
+Many of the most recent superhuman results we've seen from models, for example, all of OpenAI's work on math come from very, very large amounts of this reinforcement learning being applied to mathematics where the model's getting extremely good at math, precisely because it's able to, you know, spend so much time playing against these uh these evaluations.
+
+10
+00:01:08.800 --> 00:01:14.480
+I would say people are kind of these days constantly on the hunt for what are new scaling axes for these models.
+
+11
+00:01:14.480 --> 00:01:16.800
+So we could scale pre-training, now we can scale post-training.
+
+12
+00:01:16.800 --> 00:01:19.120
+Are there other things that we can scale about the models?
+
+13
+00:01:19.120 --> 00:01:20.480
+These are open questions about it.
+
+14
+00:01:20.480 --> 00:01:24.000
+How does reasoning models fit into this like axes of scaling laws?
+
+15
+00:01:24.160 --> 00:01:29.360
+I think I think reasoning is the most important new access that's been found over the past like five or six years.
+
+16
+00:01:29.360 --> 00:01:36.960
+It is mostly accurate to say that over the last six years, a lot of the progress in the field has been made just by scaling, by more computing more data.
+
+17
+00:01:36.960 --> 00:01:49.040
+I think the biggest exception to that, which is incredibly important, is that we found that not just scaling compute and data and training, but scaling compute and inference is also a really important lever to increase the intelligence of the model.
+
+18
+00:01:49.040 --> 00:01:54.080
+So reasoning is just the ability of the model to use many, many tokens to think about the answer before it actually gives you the answer.
+
+19
+00:01:54.320 --> 00:01:54.560
+Right.
+
+20
+00:01:54.560 --> 00:01:57.600
+And I I should say I actually I would treat that as an instance of scale.
+
+21
+00:01:57.600 --> 00:02:13.800
+There's you know some trends now that are uh emerging around, for example, like looping models that we know that many of the big labs do, uh, where you know, by virtue of you could sort of train the model in one way and then actually just internally run the model sort of a couple of times on the same token, and it continues to get better at that as well.
+
+22
+00:02:13.800 --> 00:02:17.720
+And so that's another way to sort of scale the amount of compute that's being done at test time.
+
+23
+00:02:17.960 --> 00:02:19.080
+What are the limits here?
+
+24
+00:02:19.080 --> 00:02:21.000
+Like what what are we coming up against?
+
+25
+00:02:21.000 --> 00:02:23.880
+Play play the movie forward for us as if you guys didn't exist.
+
+26
+00:02:23.880 --> 00:02:26.200
+Like how is the sort of industry progressing?
+
+27
+00:02:26.200 --> 00:02:30.920
+One of the reasons that scaling laws are useful is that you can use them to measure algorithmic uh algorithmic progress.
+
+28
+00:02:30.920 --> 00:02:37.160
+And so different algorithms can sort of uncover more of the fractally nature of the world with less data and less compute.
+
+29
+00:02:37.160 --> 00:02:39.560
+You know, new options.
+
+30
+00:02:39.640 --> 00:02:42.280
+Building AI for science raises a choice.
+
+31
+00:02:42.280 --> 00:02:46.200
+Model biology itself or model the work scientists do.
+
+32
+00:02:46.200 --> 00:02:55.480
+This discussion examines Tacit's approach and why better understood scaling laws could shape which research tasks get automated.
+
+33
+00:02:55.480 --> 00:03:02.120
+So in particular, modeling the scientists and what they're doing, because we have much better understanding the scaling laws there.
+
+34
+00:03:02.120 --> 00:03:12.440
+So I just want to give you an opportunity to kind of talk about that, how you thought about the trajectory of Tacit in both creating the benchmarks with open AI and how you're kind of thinking about the work now that you're focused on.
+
+35
+00:03:12.440 --> 00:03:12.920
+Right.
+
+36
+00:03:12.920 --> 00:03:16.440
+So science kind of has these two layers of abstraction that we work with.
+
+37
+00:03:16.440 --> 00:03:27.240
+So one is, as you said, there's our ability to measure and predict against and generate in the space of the underlying biology or the underlying chemistry.
+
+38
+00:03:27.240 --> 00:03:31.720
+So the real sort of like physical phenomena that we care about modeling or understanding.
+
+39
+00:03:31.720 --> 00:03:32.040
+Yeah.
+
+40
+00:03:32.040 --> 00:03:46.800
+And then there's the sort of like meta process on top, like the scientific process, the scientific method, which is the work that is executed by individual scientists as a one particular unit, or biotech companies or academic labs is like a sort of larger unit.
+
+41
+00:03:44.760 --> 00:03:56.800
+I think traditionally a lot of work on scientific capabilities driven by machine learning has focused on modeling the biology.
+
+42
+00:03:56.800 --> 00:03:58.480
+So do we understand how a protein folds?
+
+43
+00:03:58.480 --> 00:04:00.000
+Do we understand how proteins interact?
+
+44
+00:04:00.000 --> 00:04:04.400
+Do we understand what happens in this living system as we begin to intervene on it?
+
+45
+00:04:04.400 --> 00:04:10.560
+Can we image cells or tissue and model dynamics inside those systems?
+
+46
+00:04:10.560 --> 00:04:18.720
+There's almost like a whole wave of first, like a whole first wave of AI bio that took place in this domain to varying degrees of success.
+
+47
+00:04:18.720 --> 00:04:27.200
+And I think there have been there's been like very interesting progress, especially even over the last couple of years in protein modeling, virtual cell modeling, and so on.
+
+48
+00:04:27.200 --> 00:04:40.000
+The problem is that if we kind of zoom out to think about the really high value problems in the life sciences, the highest value problem is can we design a drug?
+
+49
+00:04:40.000 --> 00:04:43.520
+Can we design and develop a drug that is going to work in a human being?
+
+50
+00:04:43.520 --> 00:04:58.720
+I think about this as a sort of long sequential decision-making process that involves thinking about the underlying biology and designing a bunch of experiments to measure phenomena and running a bunch of analysis over the data, those experiments.
+
+51
+00:05:25.360 --> 00:05:41.320
+And historically speaking, when people get this exuberant, you just can't maintain the enthusiasm long enough because things end up taking longer than expected, the price starts to drop, people get liquidated, people start to panic, they run away, and then you just get this massive uh crash plus recession.
+
+52
+00:05:41.320 --> 00:05:45.720
+A dot com crash and technology stocks took years to recover.
+
+53
+00:05:45.720 --> 00:05:47.080
+And so they do rebuild.
+
+54
+00:05:47.080 --> 00:05:47.960
+That's the crazy thing.
+
+55
+00:05:47.960 --> 00:05:52.600
+And if you guys are in this for the long haul, history tells you you're going to be absolutely fine.
+
+56
+00:05:52.600 --> 00:05:54.440
+But the long haul could be 20 years.
+
+57
+00:05:54.440 --> 00:05:59.960
+And if you're individually placed, it's entirely possible that you just bet wrong on everything.
+
+58
+00:05:59.960 --> 00:06:09.480
+And so if you went 100% in on pets.com instead of Amazon.com, then you ended up getting obliterated because that company just went out of business.
+
+59
+00:06:09.480 --> 00:06:11.320
+And so it's the same as being liquidated.
+
+60
+00:06:11.320 --> 00:06:13.080
+There's no way to recover.
+
+61
+00:06:13.080 --> 00:06:17.720
+But if you're just broadly distributed, then you see this kind of recovery.
+
+62
+00:06:17.800 --> 00:06:20.520
+Question for 2027 isn't is AI real.
+
+63
+00:06:20.520 --> 00:06:21.880
+It's how much will be spent?
+
+64
+00:06:21.880 --> 00:06:23.240
+How will it be financed?
+
+65
+00:06:23.240 --> 00:06:26.040
+And how fast and how connected is everything.
+
+66
+00:06:26.040 --> 00:06:30.200
+Overinvestment in a short period of time could mirror the dot com crash.
+
+67
+00:06:30.200 --> 00:06:33.400
+The timing of the investment spending is the key to the market.
+
+68
+00:06:33.400 --> 00:06:38.440
+Are we too late to unwind the huge investment and spending spree of 2026?
+
+69
+00:06:38.920 --> 00:06:40.600
+This is a fascinating question.
+
+70
+00:06:41.800 --> 00:06:49.320
+More careful spending leading to a slowdown in build out might actually have the best impact on the market and the economy.
+
+71
+00:06:49.320 --> 00:06:49.880
+Nobody knows.
+
+72
+00:06:49.880 --> 00:06:53.800
+Nobody will be able to see the future, but I agree with this so hardcore.
+
+73
+00:06:53.960 --> 00:06:59.640
+I've been talking about this for a while that I think it would be a good idea for the bubble to start deflating.
+
+74
+00:06:59.640 --> 00:07:06.920
+You just want it to happen slowly over time so that people can redistribute, uh, and that the people that stay in are the ones that really believe in it for the long haul.
+
+75
+00:07:06.920 --> 00:07:13.560
+Uh, you've gotten rid of like the crazy wild rides of leverage, hoping people de-leveraged before they got hurt.
+
+76
+00:07:13.560 --> 00:07:27.600
+Um, I think that would end up being a much better situation if we can all be so aware of the tendency for the overinvestment to cause that kind of crash and avoid it by saying, all right, we just need to slow this whole thing.
+
+77
+00:07:27.600 --> 00:07:29.600
+A scheduling link looks simple.
+
+78
+00:07:29.600 --> 00:07:32.080
+Making different calendars work together isn't.
+
+79
+00:07:32.080 --> 00:07:37.920
+This look back at Calendly's early development, including hiring Railsware in 2013.
+
+80
+00:07:37.920 --> 00:07:44.960
+Explores the engineering scope and interoperability trade-offs behind that convenience.
+
+81
+00:07:44.960 --> 00:07:50.480
+Do you remember was there a moment where you said, Okay, yeah, I'm I'm gonna do this.
+
+82
+00:07:50.480 --> 00:07:55.600
+I'm all in, I'm I'm quitting my job, I'm I'm putting what money I have into this and I'm going.
+
+83
+00:07:55.600 --> 00:07:57.280
+It wasn't that straightforward.
+
+84
+00:07:57.360 --> 00:08:04.240
+March of 2013 is the first time I flew to Kiev to go meet with the the people at Railsware that I hired to build uh Cali originally.
+
+85
+00:08:04.240 --> 00:08:06.000
+I was there for two, three days with them.
+
+86
+00:08:06.000 --> 00:08:12.480
+And each day we spent maybe like 12, 12, 14 hours just jamming on you know what they call an inception, right?
+
+87
+00:08:12.480 --> 00:08:18.640
+It's just like a product kickoff, and we're debating, you know, jamming on what the product could be, who are we gonna solve it for.
+
+88
+00:08:18.640 --> 00:08:22.160
+But on the final day, I became away a little bit discouraged.
+
+89
+00:08:22.160 --> 00:08:29.760
+I had this, you know, budget, and I thought that it was important that on day one this product be able to support all the different calendars, right?
+
+90
+00:08:29.760 --> 00:08:34.960
+So interoperability was I thought was uh a key requirement for this thing to be successful.
+
+91
+00:08:34.960 --> 00:08:36.000
+Google, Yahoo!
+
+92
+00:08:36.080 --> 00:08:37.360
+Out of the colour, exactly, et cetera.
+
+93
+00:08:37.680 --> 00:08:38.080
+Exactly.
+
+94
+00:08:38.080 --> 00:08:43.040
+But it turned out with the you know, with the money that I had, I could only support Google Calendar, right?
+
+95
+00:08:43.040 --> 00:08:45.040
+And I was like, Ah, I don't know if I can win.
+
+96
+00:08:45.040 --> 00:08:51.040
+I just I don't know that, you know, I'm willing to do all this, and all we were gonna be able to support is Google Calendar.
+
+97
+00:08:51.040 --> 00:08:53.040
+I think you need to be able to do a lot more than that.
+
+98
+00:08:53.040 --> 00:08:57.520
+And so I flew home and I was sort of on the fence about the idea.
+
+99
+00:08:57.520 --> 00:09:13.560
+It's a little bit of a blur now, so I don't remember the exact timeline, but I think around that same timeline is um so my mom was uh she was dealing with you know uh cancer at the time.
+
+100
+00:09:13.560 --> 00:09:16.760
+I think it was the time I found out that it was it was terminal.
+
+101
+00:09:17.720 --> 00:09:27.800
+And um, and I think that gave me a little bit of a sense of carpe diem around like, hey, like you're you know, maybe you're too much of a perfectionist.
+
+102
+00:09:27.800 --> 00:09:37.560
+I think that kind of played a little bit into my decision around like feeling like, you know what, you kind of have to seize the day and uh make the you know make the best of this.
+
+103
+00:09:37.560 --> 00:09:46.520
+I can only imagine the conversations with a mom who's struggling with terminal cancer brutally difficult to begin with.
+
+104
+00:09:46.520 --> 00:09:54.840
+Now you're gonna go tell her that you are about to that's the daily rundown.
+
+105
+00:09:54.840 --> 00:09:56.680
+Thanks for listening.
+
+106
+00:09:56.680 --> 00:09:58.840
+See you next time.

@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-10",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-10_20261210T211134Z_84137/clip_sources/36073d7d38ab1aea/01_Drug_discovery_as_long-horizon_sequential_decision.mp3",
+      "source": "The Zero-Person Biotech | Tacit Labs\u2019 Nicole Fitzgerald",
+      "start_time": 390,
+      "end_time": 511,
+      "topic": "Drug discovery as long-horizon sequential decision-making"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-10_20261210T211134Z_84137/clip_sources/fcfa91ae69341027/01_Pre-training_versus_reinforcement_learning_for_cod.mp3",
+      "source": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+      "start_time": 322,
+      "end_time": 447,
+      "topic": "Pre-training versus reinforcement learning for coding and mathematical capabilities"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-10_20261210T211134Z_84137/clip_sources/b000ab0b042456df/01_AI_capital_spending_interconnected_infrastructure.mp3",
+      "source": "The Big Short's Steve Eisman Just Warned About 2027 \u2014 Here's His Investment Playbook",
+      "start_time": 395,
+      "end_time": 532,
+      "topic": "AI capital spending, interconnected infrastructure, and data-center constraints"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "c6629dd96c545e3569f241ea2cd3e5b8dac6e4691f17db3227d80a7cb447741e",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 1,
+      "source_id": "fcfa91ae69341027c7337196092995db25e30bad49c7a3062a125e90120f1f93",
+      "selector_episode_key": "|Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]|2026-12-10T13:00:00+00:00",
+      "credit": {
+        "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "link": "https://colossus.com/episode/the-efficiency-frontier/",
+        "audio_url": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+        "transcript_url": "",
+        "published": "2026-12-10T13:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/fcfa91ae69341027/metadata.json",
+        "sha256": "222e16ad85c93f633e4ead5b35951f40a69caf03e07f23b857a93d6def5eec5f"
+      },
+      "original_clip": {
+        "path": "clip_sources/fcfa91ae69341027/00_Reasoning_tokens_and_inference-time_compute_as_new.mp3",
+        "sha256": "3470cf9370bdb27b56eeaee108e4e62e31bbeb56e2ee201a15ca3c3f9bb4a3c9"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 0,
+      "source_id": "36073d7d38ab1aead99f54b5a4d04250ccd29ea570852655e2014d8176659e4e",
+      "selector_episode_key": "|The Zero-Person Biotech | Tacit Labs\u2019 Nicole Fitzgerald|2026-12-10T14:05:00+00:00",
+      "credit": {
+        "title": "The Zero-Person Biotech | Tacit Labs\u2019 Nicole Fitzgerald",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/856313d0-087a-45e7-b818-34abafdb7f03/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=856313d0-087a-45e7-b818-34abafdb7f03&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-10T14:05:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/36073d7d38ab1aea/metadata.json",
+        "sha256": "9fa6b2c5edf655927ff1236adaca1e3b5fbbd96208b73baae995fd8ae8773575"
+      },
+      "original_clip": {
+        "path": "clip_sources/36073d7d38ab1aea/00_Scientific_AI_as_modeling_biology_versus_automatin.mp3",
+        "sha256": "8c2aebbada27a2a3f7a2a289ef57affb37779c735226d3bff2fb223e2409a491"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 3,
+      "source_id": "b000ab0b042456dfd42151a74975f45848329fa712e637615095bbe8508c9234",
+      "selector_episode_key": "|The Big Short's Steve Eisman Just Warned About 2027 \u2014 Here's His Investment Playbook|2026-12-10T19:00:00+00:00",
+      "credit": {
+        "title": "The Big Short's Steve Eisman Just Warned About 2027 \u2014 Here's His Investment Playbook",
+        "podcast": "Tom Bilyeu's Impact Theory",
+        "link": "",
+        "audio_url": "https://pscrb.fm/rss/p/pdrl.fm/02d1c6/tracking.swap.fm/track/2TbQRMLORjx6LKLZ4L5i/mgln.ai/e/1047/pfx.veritonicmetrics.com/quj9/s.gum.fm/s-5e30860bfeb6de005a728351/rss.art19.com/episodes/615d6332-bdc3-4319-9004-d4ea72f94208.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-10T19:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/b000ab0b042456df/metadata.json",
+        "sha256": "806a85d4aae8e92f6970ea7cc879a5e1ef136c7e7ebbbb0d791f451c8223cfdc"
+      },
+      "original_clip": {
+        "path": "clip_sources/b000ab0b042456df/00_AI_investment_risk_revenue_timing_leverage_and_a_g.mp3",
+        "sha256": "a79b7de7efc0a1a38524089e074be792179e953eea84ee9f9bc23ead8ff31c2e"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 2,
+      "source_id": "76723f6b040307ef336c7dfdc8b81b38a4caf5c71f4f2c6d2e8622d7f8a7da4f",
+      "selector_episode_key": "|How Calendly built a $3 billion business on its own terms|2026-12-10T10:00:00+00:00",
+      "credit": {
+        "title": "How Calendly built a $3 billion business on its own terms",
+        "podcast": "Masters of Scale",
+        "link": "",
+        "audio_url": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/eb22d299-8e10-4ad4-ae83-af672d4c98ce.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-10T10:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/76723f6b040307ef/metadata.json",
+        "sha256": "5b838b957630e34e791cc8debf92074bce173a6b7ee3c63f88ac79a63e36b7bb"
+      },
+      "original_clip": {
+        "path": "clip_sources/76723f6b040307ef/00_Calendlys_initial_engineering_scope_and_calendar_i.mp3",
+        "sha256": "19320eaef1f6050bcd118dd995901041195c4e24e4a2772d083ca91af41a491f"
+      }
+    }
+  ]
+}
