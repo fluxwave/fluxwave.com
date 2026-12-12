@@ -1,0 +1,118 @@
+Today on the Daily Rundown measuring inflation, coordinating AI agents, reading slowdown signals, and managing Wall Street's financial infrastructure.
+Source credits and links are in the chapters and show notes.
+Building an inflation index means choosing how prices fit together.
+This discussion examines those methodological choices and roughly a thousand item level indexes that let users inspect the details.
+But I think where we stood out is how much care we took to recreate the BLS methodology and in the in the places where we can.
+Because in uh both price stats and triflation and perhaps even uh Austin Goolsby's own uh Adobe Digital Price Index with which measures uh online prices, they they are just measuring stuff.
+So the step one is getting the data, right?
+But step two, which is where we spent the most of the time in the last 18 months, is creating price index, determining what is the price index to use.
+Do you use geometric average?
+Do you use arithmetic?
+Do you use min max mean?
+Do you use uh and also do you use Laspier's uh index where you you weigh the chain, create a chain with the previous month, or do you use Torquist?
+Or do you like there are many methodological choices?
+In fact, we when we once try to do a horse race in determining exactly how to determine these methodological choices, there would be hundreds of combination for each one item.
+And we published uh the price index for about 1,000 items on the Bloomberg Terminal.
+It's very transparent.
+You can look at like what are the individual line items that add up to the BLS aggregated line items.
+BLS themselves publish the price index of roughly 200 uh item strata, as they call it.
+So it's 1,000 versus 200.
+So it's extremely granular.
+I yeah, I don't think um our other private sector uh uh colleagues out there that uh they that they publish as detailed as as what we we offer.
+So I definitely want to get into the methodology a bit more, but just talk to us about how you're actually scraping prices and where that data comes from.
+And you know, I read uh Bloomberg did a great summary on this particular model.
+It says the BPP covers 87% of the existing CPI basket.
+So I'm very curious like which 13% is actually missing uh and why?
+Uh great question.
+Yes.
+So this project is ongoing.
+We have several big data sets in the pipeline that we have to ingest still, because uh, you know, it takes a year to just buy a data set to negotiate the contract.
+So so these uh 13%, the rest of the 13% will eventually be filled uh in the next six months.
+Um so in terms of scraping, that actually constitute only a very small uh part of our data source.
+I would say no more than 20%.
+And that is collected from from what if superintelligence comes from coordinating many AI agents?
+This discussion explores Prime Intellect's vision, where economic constraints shape how those systems could work together.
+We were still working for our job.
+We were like brainstorming, hey, what could we do together in this space?
+And yeah, took the steps in at the end of 2023 to start primary.
+It seems like longevity and then what you're working on now, it feels different.
+Definitely different, but maybe it's still the long-term vision of Primetellec, similar as in the book where we want to make everybody a model, you know, and uh yeah.
+How do you actually allocate capital in ways that creates more scientific progress?
+Yeah, I think one of the realizations for me was like, I think how superintelligence will emerge won't be like this like one God model, but it will be more like societies or like capitalism to some extent is a super intelligent structure.
+How did humanity got so much more capable?
+It's like it's not like humans over the last thousand years got like a hundred times more intelligent, right?
+But it definitely got more than a hundred times more capable, right?
+It's like coordinating, organizing by like inventing corporations, by inventing nation states, by inventing capitalism, by inventing language, right?
+And I think for superintelligence, like having these like more complex distributed like multi-agent organizations that like continuously evolve and improve.
+And um, like with real-world rewards to chase, right?
+It's like you could probably give like a pool of like agents objective to cure cancer and give it a million dollar of inference on compute.
+And the other objective was like, hey, don't run out of money.
+And I think it will be interesting to see like what do they do, right?
+It's like to make the most efficient capital allocation decisions, to basically not run out of compute intelligence and dollars to ultimately achieve the objective, for example of curing cancer.
+And I think this is will be increasingly what like most successful organizations of the future will look like.
+Like being basically a complex multi-agent structure that has like a specific objective and is then able to like self-replicate through capital.
+To some extent, actually the agile apps themselves are an experiment of like, will basically then thropic, or may I like centralized like multi-agents of intelligence structure, um, be the one that like just eats up all the compute and creates all the value, for example, does all the like centralized scientific discovery and chip design for itself, right, and consumes the whole world?
+Or will we like get to this future of like, hey, like every individual, every nation state, every corporation has its own basically set of like self-improving agents that power that are like sovereign and like.
+I mean, you can kind of, you know, if you could read through media accounts a little bit, things that media is publishing, that kind of gives you a sense of where the consensus voice is at the moment.
+And um, so you can pick up stuff there a little bit, or people kind of change their tunes, or they're a little less calm, whatever.
+But more to your point, uh, you know, to me, a lot of times the the best data shifts comes in the markets itself.
+I mean, today's a great example.
+We're doing this interview here on Thursday afternoon, and um markets collapsing at the current moment.
+And you can just start to see here, you know, in the last several weeks where defensive stocks are regularly starting to outperform.
+Uh cyclicals are increasingly getting beat up.
+There's not only a divide between new and old era, which I've talked about, there's a divide between defensive and the rest that's starting to emerge.
+That really wasn't even there early on in this sell-off.
+It is starting to build now, particularly after yesterday's uh Federal Reserve move.
+Yeah, you also have other things, you know, picking up like dividend aristocrat stocks really outperforming on a relative basis.
+And when they've outperformed by certain amounts going back to 1990, they they've been awful good at predicting recessions or slowdowns like 2022.
+Uh, you know, it gives a we got a rush into the dollar going on.
+You know, that tells you that there's a little little narrative change going on in people's mind when they're rushing to the safety of the U.S.
+dollar.
+You you had bond yields collapsing even before the Fed wrote increased rates yesterday.
+And now they're collapsing even more.
+You know, and you've got the yield curve flattening going almost to an inversion on the on the on the tens to twos.
+You know, those are all sides.
+You got the CSI Barkley credit spreads that are continuing to wide out.
+I bet they're going to wide out even further here.
+Uh, you know, as we sit now.
+If I look at the performance of defensive to cyclical stocks, that's getting pretty close to breaking out to another new high.
+Behind the trading floor sits the infrastructure that keeps finance running.
+Gary Gensler looks back at his Goldman Sachs career and the responsibility of managing those operations.
+Moving from the advisory side, I always had a fascination with trading.
+Four years in, I made it over to the equity trading floor under Bob Rubin's leadership at the time.
+And uh Minucch, uh not Stephen, but his father, Bob Minucci.
+Really?
+Wow.
+And uh Bob Menchel, just a remarkable group of individuals.
+And then I went back to mergers, and then at some point in time, John Corusine had this kind of high-risk idea to ask a young partner to go to the fixed income side of the business, which I did and headed off to Asia and moved my family over to Tokyo for a few years.
+So it was a just a fabulous uh set of experiences.
+You ran uh the media group at one point is that yeah, it was quite uh we were advising big uh media companies to do mergers in the day.
+The the the new houses and Jack Kent Cook and the all these newspaper families.
+And and then did you run fixed income and currency in Tokyo or no?
+Yeah, yeah.
+I co-headed it.
+It was fixed income currency and derivatives, about a in those days about a 300 million revenue business.
+But it wasn't bad in the mid-90s.
+Right.
+But that is a huge and tremendously varied range of of work experience.
+And then they asked me uh along with David Vinyer to co-head a part of what was called the back office, but the uh controllers and treasury function, about 500 wonderful people.
+And and it was a just a quarter of a trillion dollar balance sheet with 700 legal entities at the time.
+But uh you know, it was just it was just like k keeping the books and funding and keeping control and the risk management, advising the management committee on those things, and and uh uh that that was really quite an experience.
+I I can imagine.
+So you're there almost two decades, you said 18 years, and in ninety-seven you depart for treasury.
+What was the thought process first about leaving Goldman Sachs?
+Was that a tough decision, or it's like, hey, I'm ready for a new challenge.
+I say this to students, mentors mean so much.
+And and to mentor people, but to find mentors.
+And I mentioned one early in my career who got me to Goldman Sachs, but another really important mentor in my life was Bob Rubin.
+That Bob had left Goldman Sachs to serve our great nation in the Clinton administration.
+He was Treasury Secretary.
+He was Treasury Secretary.
+Earlier he had other roles in the White House.
+And um I'd stayed in touch with Bob.
+He knew that I had this hankering to be in public service in some way.
+I was one of these guys who was a class treasurer.
+And I all the way back when I was sixteen or seventeen, I loved that sort of you have skills and you're using them for the greater good.
+I I just think I say this to so many people.
+That's the daily rundown.
+Thanks for listening.

@@ -1,0 +1,473 @@
+WEBVTT
+
+1
+00:00:00.160 --> 00:00:11.040
+Today on the Daily Rundown measuring inflation, coordinating AI agents, reading slowdown signals, and managing Wall Street's financial infrastructure.
+
+2
+00:00:11.040 --> 00:00:16.800
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:16.800 --> 00:00:21.520
+Building an inflation index means choosing how prices fit together.
+
+4
+00:00:21.520 --> 00:00:32.560
+This discussion examines those methodological choices and roughly a thousand item level indexes that let users inspect the details.
+
+5
+00:00:32.560 --> 00:00:43.760
+But I think where we stood out is how much care we took to recreate the BLS methodology and in the in the places where we can.
+
+6
+00:00:43.760 --> 00:00:58.560
+Because in uh both price stats and triflation and perhaps even uh Austin Goolsby's own uh Adobe Digital Price Index with which measures uh online prices, they they are just measuring stuff.
+
+7
+00:00:58.560 --> 00:01:01.520
+So the step one is getting the data, right?
+
+8
+00:01:01.520 --> 00:01:12.560
+But step two, which is where we spent the most of the time in the last 18 months, is creating price index, determining what is the price index to use.
+
+9
+00:01:12.560 --> 00:01:14.240
+Do you use geometric average?
+
+10
+00:01:14.240 --> 00:01:15.600
+Do you use arithmetic?
+
+11
+00:01:15.600 --> 00:01:17.760
+Do you use min max mean?
+
+12
+00:01:17.760 --> 00:01:28.160
+Do you use uh and also do you use Laspier's uh index where you you weigh the chain, create a chain with the previous month, or do you use Torquist?
+
+13
+00:01:28.160 --> 00:01:32.240
+Or do you like there are many methodological choices?
+
+14
+00:01:32.240 --> 00:01:44.640
+In fact, we when we once try to do a horse race in determining exactly how to determine these methodological choices, there would be hundreds of combination for each one item.
+
+15
+00:01:44.640 --> 00:01:52.320
+And we published uh the price index for about 1,000 items on the Bloomberg Terminal.
+
+16
+00:01:52.320 --> 00:01:53.520
+It's very transparent.
+
+17
+00:01:53.520 --> 00:02:00.120
+You can look at like what are the individual line items that add up to the BLS aggregated line items.
+
+18
+00:02:00.360 --> 00:02:08.200
+BLS themselves publish the price index of roughly 200 uh item strata, as they call it.
+
+19
+00:02:08.200 --> 00:02:11.400
+So it's 1,000 versus 200.
+
+20
+00:02:11.400 --> 00:02:13.560
+So it's extremely granular.
+
+21
+00:02:13.560 --> 00:02:25.640
+I yeah, I don't think um our other private sector uh uh colleagues out there that uh they that they publish as detailed as as what we we offer.
+
+22
+00:02:25.720 --> 00:02:34.520
+So I definitely want to get into the methodology a bit more, but just talk to us about how you're actually scraping prices and where that data comes from.
+
+23
+00:02:34.520 --> 00:02:39.800
+And you know, I read uh Bloomberg did a great summary on this particular model.
+
+24
+00:02:39.800 --> 00:02:45.000
+It says the BPP covers 87% of the existing CPI basket.
+
+25
+00:02:45.000 --> 00:02:50.520
+So I'm very curious like which 13% is actually missing uh and why?
+
+26
+00:02:50.520 --> 00:02:51.640
+Uh great question.
+
+27
+00:02:51.640 --> 00:02:52.200
+Yes.
+
+28
+00:02:52.200 --> 00:02:54.520
+So this project is ongoing.
+
+29
+00:02:54.520 --> 00:03:05.880
+We have several big data sets in the pipeline that we have to ingest still, because uh, you know, it takes a year to just buy a data set to negotiate the contract.
+
+30
+00:03:05.880 --> 00:03:14.440
+So so these uh 13%, the rest of the 13% will eventually be filled uh in the next six months.
+
+31
+00:03:14.440 --> 00:03:25.160
+Um so in terms of scraping, that actually constitute only a very small uh part of our data source.
+
+32
+00:03:25.160 --> 00:03:28.600
+I would say no more than 20%.
+
+33
+00:03:28.600 --> 00:03:37.800
+And that is collected from from what if superintelligence comes from coordinating many AI agents?
+
+34
+00:03:37.800 --> 00:03:46.800
+This discussion explores Prime Intellect's vision, where economic constraints shape how those systems could work together.
+
+35
+00:03:44.600 --> 00:03:48.400
+We were still working for our job.
+
+36
+00:03:48.640 --> 00:03:51.760
+We were like brainstorming, hey, what could we do together in this space?
+
+37
+00:03:52.240 --> 00:03:56.720
+And yeah, took the steps in at the end of 2023 to start primary.
+
+38
+00:03:56.720 --> 00:04:00.720
+It seems like longevity and then what you're working on now, it feels different.
+
+39
+00:04:01.040 --> 00:04:09.040
+Definitely different, but maybe it's still the long-term vision of Primetellec, similar as in the book where we want to make everybody a model, you know, and uh yeah.
+
+40
+00:04:09.280 --> 00:04:14.160
+How do you actually allocate capital in ways that creates more scientific progress?
+
+41
+00:04:14.160 --> 00:04:26.880
+Yeah, I think one of the realizations for me was like, I think how superintelligence will emerge won't be like this like one God model, but it will be more like societies or like capitalism to some extent is a super intelligent structure.
+
+42
+00:04:26.880 --> 00:04:30.000
+How did humanity got so much more capable?
+
+43
+00:04:30.240 --> 00:04:34.880
+It's like it's not like humans over the last thousand years got like a hundred times more intelligent, right?
+
+44
+00:04:34.880 --> 00:04:37.520
+But it definitely got more than a hundred times more capable, right?
+
+45
+00:04:37.520 --> 00:04:44.560
+It's like coordinating, organizing by like inventing corporations, by inventing nation states, by inventing capitalism, by inventing language, right?
+
+46
+00:04:44.560 --> 00:04:53.600
+And I think for superintelligence, like having these like more complex distributed like multi-agent organizations that like continuously evolve and improve.
+
+47
+00:04:53.600 --> 00:04:57.440
+And um, like with real-world rewards to chase, right?
+
+48
+00:04:57.440 --> 00:05:04.320
+It's like you could probably give like a pool of like agents objective to cure cancer and give it a million dollar of inference on compute.
+
+49
+00:05:04.320 --> 00:05:06.800
+And the other objective was like, hey, don't run out of money.
+
+50
+00:05:06.800 --> 00:05:09.520
+And I think it will be interesting to see like what do they do, right?
+
+51
+00:05:09.520 --> 00:05:20.160
+It's like to make the most efficient capital allocation decisions, to basically not run out of compute intelligence and dollars to ultimately achieve the objective, for example of curing cancer.
+
+52
+00:05:20.160 --> 00:05:25.040
+And I think this is will be increasingly what like most successful organizations of the future will look like.
+
+53
+00:05:25.040 --> 00:05:32.920
+Like being basically a complex multi-agent structure that has like a specific objective and is then able to like self-replicate through capital.
+
+54
+00:05:33.080 --> 00:05:53.560
+To some extent, actually the agile apps themselves are an experiment of like, will basically then thropic, or may I like centralized like multi-agents of intelligence structure, um, be the one that like just eats up all the compute and creates all the value, for example, does all the like centralized scientific discovery and chip design for itself, right, and consumes the whole world?
+
+55
+00:05:53.560 --> 00:06:06.440
+Or will we like get to this future of like, hey, like every individual, every nation state, every corporation has its own basically set of like self-improving agents that power that are like sovereign and like.
+
+56
+00:06:34.200 --> 00:06:45.720
+I mean, you can kind of, you know, if you could read through media accounts a little bit, things that media is publishing, that kind of gives you a sense of where the consensus voice is at the moment.
+
+57
+00:06:45.720 --> 00:06:52.440
+And um, so you can pick up stuff there a little bit, or people kind of change their tunes, or they're a little less calm, whatever.
+
+58
+00:06:52.440 --> 00:07:00.120
+But more to your point, uh, you know, to me, a lot of times the the best data shifts comes in the markets itself.
+
+59
+00:07:00.120 --> 00:07:01.720
+I mean, today's a great example.
+
+60
+00:07:01.720 --> 00:07:09.000
+We're doing this interview here on Thursday afternoon, and um markets collapsing at the current moment.
+
+61
+00:07:09.000 --> 00:07:16.880
+And you can just start to see here, you know, in the last several weeks where defensive stocks are regularly starting to outperform.
+
+62
+00:07:14.840 --> 00:07:19.680
+Uh cyclicals are increasingly getting beat up.
+
+63
+00:07:19.760 --> 00:07:27.920
+There's not only a divide between new and old era, which I've talked about, there's a divide between defensive and the rest that's starting to emerge.
+
+64
+00:07:27.920 --> 00:07:30.800
+That really wasn't even there early on in this sell-off.
+
+65
+00:07:30.800 --> 00:07:36.080
+It is starting to build now, particularly after yesterday's uh Federal Reserve move.
+
+66
+00:07:36.080 --> 00:07:42.960
+Yeah, you also have other things, you know, picking up like dividend aristocrat stocks really outperforming on a relative basis.
+
+67
+00:07:42.960 --> 00:07:50.800
+And when they've outperformed by certain amounts going back to 1990, they they've been awful good at predicting recessions or slowdowns like 2022.
+
+68
+00:07:50.800 --> 00:07:54.800
+Uh, you know, it gives a we got a rush into the dollar going on.
+
+69
+00:07:54.800 --> 00:08:00.320
+You know, that tells you that there's a little little narrative change going on in people's mind when they're rushing to the safety of the U.S.
+
+70
+00:08:00.320 --> 00:08:00.720
+dollar.
+
+71
+00:08:00.720 --> 00:08:05.760
+You you had bond yields collapsing even before the Fed wrote increased rates yesterday.
+
+72
+00:08:05.760 --> 00:08:07.680
+And now they're collapsing even more.
+
+73
+00:08:07.680 --> 00:08:14.480
+You know, and you've got the yield curve flattening going almost to an inversion on the on the on the tens to twos.
+
+74
+00:08:14.480 --> 00:08:15.760
+You know, those are all sides.
+
+75
+00:08:15.760 --> 00:08:20.080
+You got the CSI Barkley credit spreads that are continuing to wide out.
+
+76
+00:08:20.160 --> 00:08:22.640
+I bet they're going to wide out even further here.
+
+77
+00:08:22.640 --> 00:08:25.200
+Uh, you know, as we sit now.
+
+78
+00:08:25.200 --> 00:08:34.960
+If I look at the performance of defensive to cyclical stocks, that's getting pretty close to breaking out to another new high.
+
+79
+00:08:35.040 --> 00:08:39.440
+Behind the trading floor sits the infrastructure that keeps finance running.
+
+80
+00:08:39.440 --> 00:08:47.680
+Gary Gensler looks back at his Goldman Sachs career and the responsibility of managing those operations.
+
+81
+00:08:49.120 --> 00:08:53.600
+Moving from the advisory side, I always had a fascination with trading.
+
+82
+00:08:53.600 --> 00:08:59.680
+Four years in, I made it over to the equity trading floor under Bob Rubin's leadership at the time.
+
+83
+00:09:00.200 --> 00:09:07.000
+And uh Minucch, uh not Stephen, but his father, Bob Minucci.
+
+84
+00:09:07.240 --> 00:09:07.800
+Really?
+
+85
+00:09:07.800 --> 00:09:08.520
+Wow.
+
+86
+00:09:08.520 --> 00:09:12.760
+And uh Bob Menchel, just a remarkable group of individuals.
+
+87
+00:09:12.760 --> 00:09:28.840
+And then I went back to mergers, and then at some point in time, John Corusine had this kind of high-risk idea to ask a young partner to go to the fixed income side of the business, which I did and headed off to Asia and moved my family over to Tokyo for a few years.
+
+88
+00:09:28.840 --> 00:09:32.760
+So it was a just a fabulous uh set of experiences.
+
+89
+00:09:33.000 --> 00:09:42.840
+You ran uh the media group at one point is that yeah, it was quite uh we were advising big uh media companies to do mergers in the day.
+
+90
+00:09:42.840 --> 00:09:48.520
+The the the new houses and Jack Kent Cook and the all these newspaper families.
+
+91
+00:09:48.520 --> 00:09:53.880
+And and then did you run fixed income and currency in Tokyo or no?
+
+92
+00:09:53.960 --> 00:09:54.360
+Yeah, yeah.
+
+93
+00:09:54.360 --> 00:09:56.040
+I co-headed it.
+
+94
+00:09:56.040 --> 00:10:01.480
+It was fixed income currency and derivatives, about a in those days about a 300 million revenue business.
+
+95
+00:10:01.880 --> 00:10:03.880
+But it wasn't bad in the mid-90s.
+
+96
+00:10:03.880 --> 00:10:04.360
+Right.
+
+97
+00:10:04.360 --> 00:10:10.680
+But that is a huge and tremendously varied range of of work experience.
+
+98
+00:10:10.920 --> 00:10:23.400
+And then they asked me uh along with David Vinyer to co-head a part of what was called the back office, but the uh controllers and treasury function, about 500 wonderful people.
+
+99
+00:10:23.400 --> 00:10:29.320
+And and it was a just a quarter of a trillion dollar balance sheet with 700 legal entities at the time.
+
+100
+00:10:29.320 --> 00:10:45.280
+But uh you know, it was just it was just like k keeping the books and funding and keeping control and the risk management, advising the management committee on those things, and and uh uh that that was really quite an experience.
+
+101
+00:10:44.840 --> 00:10:46.160
+I I can imagine.
+
+102
+00:10:46.320 --> 00:10:53.680
+So you're there almost two decades, you said 18 years, and in ninety-seven you depart for treasury.
+
+103
+00:10:53.680 --> 00:10:58.560
+What was the thought process first about leaving Goldman Sachs?
+
+104
+00:10:58.560 --> 00:11:02.080
+Was that a tough decision, or it's like, hey, I'm ready for a new challenge.
+
+105
+00:11:02.080 --> 00:11:05.120
+I say this to students, mentors mean so much.
+
+106
+00:11:05.120 --> 00:11:08.720
+And and to mentor people, but to find mentors.
+
+107
+00:11:08.720 --> 00:11:16.800
+And I mentioned one early in my career who got me to Goldman Sachs, but another really important mentor in my life was Bob Rubin.
+
+108
+00:11:17.040 --> 00:11:23.440
+That Bob had left Goldman Sachs to serve our great nation in the Clinton administration.
+
+109
+00:11:23.440 --> 00:11:24.720
+He was Treasury Secretary.
+
+110
+00:11:24.720 --> 00:11:26.080
+He was Treasury Secretary.
+
+111
+00:11:26.080 --> 00:11:28.880
+Earlier he had other roles in the White House.
+
+112
+00:11:28.880 --> 00:11:32.160
+And um I'd stayed in touch with Bob.
+
+113
+00:11:32.160 --> 00:11:37.280
+He knew that I had this hankering to be in public service in some way.
+
+114
+00:11:37.280 --> 00:11:42.960
+I was one of these guys who was a class treasurer.
+
+115
+00:11:42.960 --> 00:11:50.480
+And I all the way back when I was sixteen or seventeen, I loved that sort of you have skills and you're using them for the greater good.
+
+116
+00:11:50.480 --> 00:11:56.240
+I I just think I say this to so many people.
+
+117
+00:11:56.320 --> 00:11:58.240
+That's the daily rundown.
+
+118
+00:11:58.240 --> 00:11:59.840
+Thanks for listening.

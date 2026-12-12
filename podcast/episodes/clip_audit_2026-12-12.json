@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-12",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-12_20261212T210532Z_91642/clip_sources/d45e2ddb515c9dab/01_Alternative-data_sourcing_web_prices_card_transact.mp3",
+      "source": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "start_time": 692,
+      "end_time": 812,
+      "topic": "Alternative-data sourcing: web prices, card transactions, groceries, and procurement bottlenecks"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-12_20261212T210532Z_91642/clip_sources/deb6de7687dc0cfc/01_Centralized_AI_labs_versus_sovereign_networks_of_s.mp3",
+      "source": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
+      "start_time": 445,
+      "end_time": 579,
+      "topic": "Centralized AI labs versus sovereign networks of self-improving agents"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-12_20261212T210532Z_91642/clip_sources/5eab29c98307b6c1/01_Cross-asset_price_action_as_a_gauge_of_changing_ec.mp3",
+      "source": "The Dot-Com Top Started Like This | Why Jim Paulsen Says This Sell-Off Isn't Done",
+      "start_time": 383,
+      "end_time": 509,
+      "topic": "Cross-asset price action as a gauge of changing economic expectations"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "4a10e3fdaf2d5bafd2e91214e90136b567f1f3706f6c0d0461df3758526ad4ac",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "d45e2ddb515c9dab068deabcbb436a5b292afe5a81d259ff5f22b6a9bd6d05ba",
+      "selector_episode_key": "|How Bloomberg Economics Built a Totally New Way to Track Inflation|2026-12-10T09:00:00+00:00",
+      "credit": {
+        "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+        "podcast": "Odd Lots",
+        "link": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+        "transcript_url": "",
+        "published": "2026-12-10T09:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/d45e2ddb515c9dab/metadata.json",
+        "sha256": "a147ef6fcb45ea56a15c9bbf796e70f81c3046d83c93f3aa8a521ee7c105d19c"
+      },
+      "original_clip": {
+        "path": "clip_sources/d45e2ddb515c9dab/00_Inflation-index_methodology_aggregation_choices_an.mp3",
+        "sha256": "ee6b059b85f9f5bc22998f564530c8e529d94d7287679d04bba9ae0b60257bbd"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 1,
+      "source_id": "deb6de7687dc0cfcab3d3d7dd441d9797180fe4f0ebfd50c04dba9dbbcb0efb3",
+      "selector_episode_key": "|What If Superintelligence Belonged to Everyone? | Prime Intellect|2026-12-12T11:00:00+00:00",
+      "credit": {
+        "title": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/476b26fb-479f-443b-8c39-320cf2b31710/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=476b26fb-479f-443b-8c39-320cf2b31710&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-12T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/deb6de7687dc0cfc/metadata.json",
+        "sha256": "6478c9e4fed3156648b660273071c0945f59f384312dbd6e43a7f7e77425546f"
+      },
+      "original_clip": {
+        "path": "clip_sources/deb6de7687dc0cfc/00_Superintelligence_as_coordinated_economically_cons.mp3",
+        "sha256": "42e9c56969716b5b3b3fc3ddef31cc77741dd00026cce267a826059b29ff5569"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 2,
+      "source_id": "5eab29c98307b6c117a29142dacec2e3f34b66e1a870965bb93e2401f8c1539a",
+      "selector_episode_key": "|The Dot-Com Top Started Like This | Why Jim Paulsen Says This Sell-Off Isn't Done|2026-12-12T02:02:54+00:00",
+      "credit": {
+        "title": "The Dot-Com Top Started Like This | Why Jim Paulsen Says This Sell-Off Isn't Done",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/The-Dot-Com-Top-Started-Like-This--Why-Jim-Paulsen-Says-This-Sell-Off-Isnt-Done-e3u2jn4",
+        "audio_url": "https://traffic.megaphone.fm/APO3382654092.mp3",
+        "transcript_url": "",
+        "published": "2026-12-12T02:02:54+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/5eab29c98307b6c1/metadata.json",
+        "sha256": "5a0232bea75e1fafb9b31b8dada2ce100a9ab92bf945a0cd1ef0f9e121f8e81f"
+      },
+      "original_clip": {
+        "path": "clip_sources/5eab29c98307b6c1/00_Market_signals_of_a_growth_slowdown_and_potential.mp3",
+        "sha256": "81ac08c78971e6810d19c917dbd2c9b2054cea158542ac79c9b5e373e4dfe64d"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 4,
+      "source_id": "6b8a0b00ea115d519013c2c5b29eec5354a90037b44bd74c2520a265ad7c4b3c",
+      "selector_episode_key": "|Former SEC Chair Warns of AI Bubble: Masters in Business with Gary Gensler|2026-12-11T22:54:01+00:00",
+      "credit": {
+        "title": "Former SEC Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+        "podcast": "Masters in Business",
+        "link": "https://omny.fm/shows/masters-in-business/former-sec-chair-warns-of-ai-bubble-masters-in-business-with-gary-gensler",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/2a451075-5e24-4564-a3ae-b51d017304a3/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+        "transcript_url": "",
+        "published": "2026-12-11T22:54:01+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/6b8a0b00ea115d51/metadata.json",
+        "sha256": "f0ee16606a7f1a2ce6c4ef44fb16f926dcaf5064dd8ae0ea44016ba3eb068ccb"
+      },
+      "original_clip": {
+        "path": "clip_sources/6b8a0b00ea115d51/00_Managing_financial_infrastructure_at_Goldman_Sachs.mp3",
+        "sha256": "d630a3b3965e88ded06c1c858995c989c540abda776b85a119bc4dac06851a7c"
+      }
+    }
+  ]
+}
