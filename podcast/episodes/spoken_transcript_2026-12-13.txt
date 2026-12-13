@@ -1,0 +1,119 @@
+Today on the Daily Rundown, AI's application gap, NVIDIA's software advantage, government intervention in chip supplies, and Warren Buffett's research habits.
+Source credits and links are in the chapters and show notes.
+This discussion asks what still needs building between foundation models and everyday work, drawing on how PC platforms needed independent software to become useful.
+All the stuff that you do on a PC isn't created by Dell or Intel, and most of it wasn't created by Microsoft either.
+It was built on top of the platforms that Stephen worked on and that the people at Intel created.
+So I think you kind of have to start by asking, like, okay, this curve is going to do that.
+Fine, that's one conversation.
+How far?
+How much?
+Where will it go?
+Second conversation, how much do the models themselves do all of that and capture that value?
+And how much do you have to build other things around this to make it useful for normal people?
+And then thirdly, which is a sort of an interconnected question with that, why is it that use is so broad and so shallow?
+You have this extreme concentration in software development, where the ramp data is what is it, the top 1% of their sample, which is a technology industry sample, is spending 10 grand a month per customer, per employee on AI, but the median is 15.
+And you do these general population surveys are using AI, and 50, 60% of people say yes.
+You ask how much?
+Five, 10, maybe 15% of people say daily.
+You ask how often a day, it's another fraction of that.
+So for most people, this is kind of cool, and they might use it next week, if they remember.
+And if you're in the valley and you're testing five agents at once today, then you kind of have to remember, well, why is that split?
+Why is it that people look at this and can't think of what to do with it?
+Is it just that it's early?
+Is it just, well, the models will get better?
+Well, those are both true.
+But is it no, you need to build 200 or 2,000 other things on top of this and around this?
+And once you start having that conversation, then very quickly the foundation models look like infrastructure for 2,000 other companies.
+It is super interesting.
+Like even this week, we had a good example of that kind of split.
+But this actually works the other way, which was everybody looked at Cyber Monday, and I think actually Stripe did a blog post, and everybody was like, oh my God, agents aren't gaming chips happen to suit neural network math.
+This discussion traces that crossover and how CUDA became NVIDIA's competitive advantage in AI computing.
+And then through sort of uh almost a historical accident, it turned out that the types of processors that NVIDIA was building for gamers were also very good for training AI models.
+Um they turned out to be quite good at doing the kinds of matrix multiplication that these neural networks do.
+And so Jensen Huang, I think to his enormous credit, uh saw that AI researchers were starting to use these gaming chips and said, Well, let's start making more specialized AI chips.
+Do you what year was that?
+What what like what era are we talking about?
+So that the the first um sort of what they call deep neural networks uh started emerging in like the early 2010s.
+So about 15 years ago, we saw these chips being used for AI development.
+And Jensen Huang saw that and said, Well, then let's double down.
+Let's let's, you know, in addition to selling to gamers, let's also make these very specialized, what they call AI accelerator chips that are built to make these models uh as as performant as possible.
+And one of the things they did, which was I think a stroke of uh this, I think was the part that was not lucky that was intentional, was that they created this software layer called CUDA.
+Uh and basically CUDA is what you put on top of the chips to sort of program the chips to instruct them how to how to do their thing during the training run of an AI model.
+Um, and CUDA became kind of the industry standard for AI applications that people who are training models would write code in CUDA because NVIDIA's chips were really the only ones that they could use at the time.
+So even though there are now more companies making these kind of specialized AI chips, CUDA is still kind of the the moat.
+That is the thing that everyone is kind of locked into using.
+It's the industry standard.
+Because it was first.
+Because it was first and it was it, they did a good job of marketing it.
+And it was just so it is they are not the only game in town anymore, but they are um, you know, they are dominant in AI chipmaking.
+Government intervention can reach deep into manufacturing.
+This discussion examines Dutch intervention at Nexperia and the automotive chip supply chain caught in the middle.
+All of this, we're gonna be speaking with Nicholas Mulder.
+He is the author of the new book, The Age of Confiscation: Making and Taking Property in the Creation of the Modern World.
+He also teaches at Cornell, and his previous book was about economic sanctions.
+So truly the perfect guest.
+Nick, thank you so much for coming on Aut Lots.
+Thank you for inviting me.
+It's a pleasure to be on the podcast.
+Why don't we start with the Nexperia situation?
+Because this is something that wasn't entirely on our radar until we're going to be able to do that.
+Not at all on the radar.
+Until we started doing research for this particular episode.
+But what exactly is going on there?
+Yeah, so it's an interesting case where we talk a lot about chips these days.
+Yeah, of course.
+They're in the middle of the news.
+This is not uh the advanced AI logic end of the of the chip industry.
+This is the more legacy ordinary appliances, but particularly a company that focuses on making chips for the car industry.
+So about 40% of uh the chips used in European car industry come from this one Dutch company, Nexperia.
+And it started in 2006.
+It was spun off from Philips, the electronics manufacturer from its semiconductor wing.
+Uh, but it's been an independent company and it has a global supply chain like many chip companies.
+So most of the design uh is done in the Netherlands, but then the packaging of the chips happens in China.
+And what uh happened with this company was that last year, this was a process that took several months uh leading up to a quite dramatic seizure by the Dutch government.
+Nexperia had been acquired by a Chinese company, WingTech, whose owner was beginning to transfer some of its IP, some of its activities, some of its operations to China.
+And the company became worried, the people in the Netherlands, that he was preparing to essentially create a duplicate company and then wind up the Dutch branch.
+So, in order to prevent that from happening, a Dutch court issued this very unusual order.
+They actually used a law from the 1950s never used before, a Cold War era law, a bit like the Defense Production Act in the U.S., and they appointed uh an administrator, so the court legally took over management of the company.
+Finding overlooked investments takes more than price data.
+This historical discussion explores Warren Buffett's research advantage and Benjamin Graham's influence on his approach.
+This is another quote from the book.
+It's so good.
+We would steal the place blind.
+We'd steal golf bags and golf clubs.
+I walked out of the lower level where the sporting goods were, up the stairway to the street, carrying a golf bag and golf clubs, and the clubs were stolen, and so is the bag.
+I stole hundreds of golf balls.
+That explains the golf club on the Warren Buffett plushie.
+It's about his crime.
+It's about his crime.
+He's a friendly old man who stole that golf club.
+Now, Buffett was also making money as a kid, like he filed tax returns at the age of 14.
+That's how much money he made from his newspaper route.
+But I keep it.
+Or was he selling the stolen golf clubs and filing taxes?
+And filing taxes.
+Very buffet, right?
+Honest thief.
+But I come back to this obsession thing that he clearly had, right?
+I mean, this ended up being a very important time at a very particular moment in the stock market where in order to succeed, you had to like do the equivalent of writing down license plates.
+You had to do the detailed work to figure out what things were worth in the stock market.
+So Buffett drifts through college, doesn't do very well with the ladies, or so he says.
+Uh, ends up at Columbia Business School, my alma mater.
+And this is the 1950s.
+And by this point, all of his fellow students want jobs in big businesses.
+They want to work for GM and U.S.
+Steel.
+It's that that post-war era is all about that, right?
+Like, there's not like crazy new businesses starting up like there were in the late 1800s or the late 1900s, right?
+It's this very steady, stable economy.
+Everyone wants to be safe.
+And honestly, like the safe economy is growing, so you can make money and you can do well.
+You're just the organization man.
+But not Warren Buffett, right?
+He's obsessed with this larger than life investing professor at Columbia named Benjamin Graham.
+Legend.
+A legend.
+So he'd read this book by Benjamin Graham called The Intelligent Investor.
+You can get it to this day.
+That's the Daily Rundown.
+Thanks for listening.
