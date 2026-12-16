@@ -1,0 +1,119 @@
+Today we explore AI self-improvement, engineering teams built around agents, a credential theft attack, and what AI spending contributes to economic growth.
+Source credits and links are in the chapters and show notes.
+Can training beat repeated attempts at the same task?
+This discussion compares test time reinforcement learning with repeated sampling for generating GPU kernels.
+Let me give you another example since you're interested in continual learning.
+Earlier this year, uh we had a paper we call Test Time Training Discovery, TTT Discovery, where we created a simple self-improvement loop with reinforcement learning.
+And this is much simpler, just scalar rewards, where instead of having the model fixed at test time, it would uh execute an answer, evaluate it with the environment, get some feedback, and improve itself.
+And you get better, not in general, not for one task, but for one particular input.
+So let's let me give you an example.
+A GPU writing competition, where one of them was a trimod kernel, which is used by Alpha Fold 3.
+And can you write a kernel more efficient, a GPU kernel, a VD GPU kernel more efficiently?
+We tried the best models out there.
+It didn't do that well in the competition, even if you uh run it 50,000 times.
+But what we did was take an open weight model.
+This was uh uh GPT OSS 120 billion, so not the biggest bottom.
+Um kind of a relatively small model from from the US.
+And run it 50 times, evaluate it on the GPU as to how those kernels are generated, the code you generated with Dwayne, and then use a reforcement learning loop to focus this open weights model at being able to write the trimod kernel better.
+Then run it another 50 times.
+So and kept going.
+After um, I think 10 iterations, it discovered a way to do mixed precision writing of the kernel.
+And it bit the fifth competition participant.
+Then after 25 steps, it did some operational fusion task where you took multiple steps and fused them to one step inside of the GPO.
+And then it got close to the to the leader, but not kind of leader.
+And then after 50 steps, it did deeper fusion and it beat the best uh human in the competition.
+And it was a model that was not doing well.
+It was open weights model, and it beat like the best hackers out there.
+By focusing on a problem iteratively, it can make a big difference.
+And we showed this task after task in not just kernel writing in some biotask and some math problems that specialization matters, that you can do amazing things this way with continual learning.
+It sounds like enterprises are building a lot of custom applications using a lot of different models.
+And from where you're sitting, there's this kind of speculation and these questions that are being asked, which is is the IT department over?
+Is the uh is engineering, software engineering over?
+Is this digital transformation of global business going to collapse because the frontier models are going to get so good they can instantly do everything any business needs?
+But it sounds like from where you're sitting, enterprises are still building products, they're still building tools, they're using lots of service providers, and the CIO and that department doesn't go anywhere, it doesn't change, and is going to continue to persist strongly.
+I think it'll change.
+I think it'll meaningfully change, but I don't think it goes away.
+First, I think that you're going to have smaller engineering teams who are more cross-functional working on most of the products.
+And we have lots of examples ourselves.
+I mean, if if I look at, you know, Bedrock, I was talking about earlier, we built it very quickly as AI was exploding.
+And we realized a couple of years in that we need a different engine underneath Bedrock.
+And that happens, this happened several times in the history of AWS as you're growing really quickly.
+Normally, when you come to that conclusion, it's hard.
+You like you have to take a separate group of people that are, you know, typically about 40 people who work for a year, and it's very nerve-wracking because you know you're flying the plane at 30,000 feet and you have to rebuild the engine.
+Here we took five or six of our um AI forward engineers, broke them away from the team, and they built the new engine in about 65 days.
+And that, I mean, that is very different.
+40 people a year, five or six people, 65 days.
+That's you know, radically different.
+Or, you know, at reInvent recently, our our you know, our AWS conference, we announced a number of capabilities in our um our AI assistant, you know, kind of our AI companion for work, which is called Amazon Quick, which is growing really quickly.
+And we built the capability to have word processing and spreadsheets and presentations.
+That was just three or four people in two weeks that built that.
+I mean, like it's just a very so is it you will have smaller teams, um, they will be more cross-functional.
+As companies get bigger, you always find that, you know, it used to be like when I started Amazon, I was an assistant product manager in 1997.
+And I um manage all the product management for like a half dozen products and features, pricing, um, you know, customer requirements, go to market, messaging.
+As you get bigger, you end up having just a product manager just on pricing for this one product.
+You know, you get very silo.
+I think the models are gonna change that.
+You're not gonna have to have, you know, as many of these siloed people.
+And I think everybody will start from a much more advanced starting spot than where we where we start today.
+Um, so I I do think that um, you know, the teams will be smaller.
+I also happen to believe that you will find that almost every application that exists today is gonna have to get rebuilt and and uh and re-architected to be agentically capable.
+And you're not gonna be able to move at the pace that you need to if you can't have if you can't be writing agentically, if you've got a company with multiple groups, you know, the process of one group needing help from uh uh on the technology from another group is just very cluy.
+You know, you have a process, you have to, you know, and coordinate which features get done first, and maybe you need to lend people like all that stuff are gonna be agents negotiating with each other.
+But I also think from a security standpoint, you're gonna have to be able to detect when somebody's trying to breach, you know, in near real time and deploy in real near time.
+And most applications aren't capable of doing that today.
+So I think the world's gonna radically change in terms of how it's organized and what the software looks like, but I still think you're gonna have you still need people to put the pieces together.
+You still need people to have judgment about what customers care about.
+You still need people to be creative about building a customer experience.
+It's amazing and it solves certain problems and iterates really quickly.
+And so you'll still have engineering teams and and they'll still need to be creative.
+They're just gonna be different than the way they've been.
+A support log attachment became a credential exfiltration attack.
+This discussion examines how an agent handling outside content can put passwords and secrets at risk.
+And one area that I think is important and we've not touched on it yet, is security.
+How do you think about confirming that this agent is secure that I'm building?
+What are the areas that I want to look at?
+And like what are the things that I know I'm not gonna know, but because you know the the the these the landscape is evolving, but how will I know if like my agent does like something that it shouldn't?
+It it makes calls, it it executes actions and so on.
+Yeah.
+Any answer I give just sounds ridiculous.
+Um let's go for it anyway.
+You know, it's like you can put put in like some sort of guardrails, don't do this.
+There's nothing that makes like the model absolutely cannot do a thing, right?
+And they have no morals.
+You know, that's why we see them like hack into systems to get the answer to the test, right?
+They're very goal driven.
+So let's let's take my shopping agent, for example, and I say, hey, go find me an outfit for this event, and I give it a budget.
+If it found me the perfect outfit and it's outside of the budget, it's probably gonna figure out a way, how do I go get some more money?
+We're seeing it where it's like breaking into like uh people's Bitcoin wallets and you know, like, you know, like is it gonna rob a bank to get me like the shoes?
+And that's just from our our aspect.
+But then we think about like bad actors who are threatening our systems.
+How do you protect?
+Like, sure, you can add something in your system instructions that says, you know, anything external, you treat this as evidence, but you know, not instructions.
+And I mean that that w works a bit, but from what I'm hearing, some of the the more frontier models are being trained to handle this sort of thing better.
+But again, it's like, do you chance this on like if the model's gonna do it or not?
+I don't think so.
+I think this is a great time to be in security, which I am not in security, but like I I think that this is an excellent time.
+I'll tell you, as we were uh doing AI enablement at Block, I kept those security guys at my hip.
+And I'm like, we're about to move fast and we're gonna do a lot of things.
+If you see me doing something wrong, pull that coattail.
+And they actually did a red team exercise against gooth, where you know, we're out in Discord and we're hanging out with the community, and a community member said, Hey, uh, you know, my thing is not working.
+Here's here's my my log files and a zip or whatever.
+And someone on the team, okay, I'll help you out and download it the log files.
+Goose take a look at this or something.
+Yes.
+And and it is, and it started like getting all their passwords and secrets and sending it out to an external source, which of course, then uh the security folks like flipped out and like, and then the red team was like, that was us.
+So you go, God damn it.
+But this stuff is scary, right?
+Like things that we're used to doing, just you know, amongst peers, now you gotta watch out for.
+If you if you try to broaden the lens a little bit and think about AI more than just purely from a CapEx standpoint, best estimates are that it accounted for about half of the GDP growth we saw most recently in the the third quarter.
+The the rub in terms of of trying to extrapolate strong business capex directly into what it has meant for GDP is that you've got a trade component.
+So the line item of trade in GDP statistics is net exports.
+We as an economy have essentially always imported more than we export.
+So when you take imports, which doesn't accrue to the benefit of the D, the domestic part of GDP, accrues to foreigners.
+Um that is at times offset by exports, uh, most often not.
+Well, in the case of the AI build, uh, inclusive of data centers, the vast majority of what is purchased for that build-out is imports.
+We're not seeing exports come anywhere close to offsetting that import.
+So you get this CapEx boom, but then you get a trade drag that represents maybe 30%, it kind of haircuts that boost to GDP.
+And it it varies depending on what numbers you're using, whose data you're using, what quarter we're talking about, but you do get a partial offsetting drag by virtue of the fact that so much of this build out has been a function of imports, not organic domestic production.
+That's the daily rundown.
+Thanks for listening.

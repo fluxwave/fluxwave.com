@@ -1,0 +1,477 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:10.240
+Today we explore AI self-improvement, engineering teams built around agents, a credential theft attack, and what AI spending contributes to economic growth.
+
+2
+00:00:10.240 --> 00:00:15.600
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:15.600 --> 00:00:19.040
+Can training beat repeated attempts at the same task?
+
+4
+00:00:19.040 --> 00:00:27.200
+This discussion compares test time reinforcement learning with repeated sampling for generating GPU kernels.
+
+5
+00:00:27.200 --> 00:00:30.480
+Let me give you another example since you're interested in continual learning.
+
+6
+00:00:30.480 --> 00:00:44.000
+Earlier this year, uh we had a paper we call Test Time Training Discovery, TTT Discovery, where we created a simple self-improvement loop with reinforcement learning.
+
+7
+00:00:44.000 --> 00:00:59.520
+And this is much simpler, just scalar rewards, where instead of having the model fixed at test time, it would uh execute an answer, evaluate it with the environment, get some feedback, and improve itself.
+
+8
+00:00:59.520 --> 00:01:06.000
+And you get better, not in general, not for one task, but for one particular input.
+
+9
+00:01:06.000 --> 00:01:08.080
+So let's let me give you an example.
+
+10
+00:01:08.080 --> 00:01:17.360
+A GPU writing competition, where one of them was a trimod kernel, which is used by Alpha Fold 3.
+
+11
+00:01:17.360 --> 00:01:23.280
+And can you write a kernel more efficient, a GPU kernel, a VD GPU kernel more efficiently?
+
+12
+00:01:23.280 --> 00:01:25.840
+We tried the best models out there.
+
+13
+00:01:25.840 --> 00:01:31.120
+It didn't do that well in the competition, even if you uh run it 50,000 times.
+
+14
+00:01:31.120 --> 00:01:34.320
+But what we did was take an open weight model.
+
+15
+00:01:34.320 --> 00:01:40.320
+This was uh uh GPT OSS 120 billion, so not the biggest bottom.
+
+16
+00:01:40.320 --> 00:01:44.480
+Um kind of a relatively small model from from the US.
+
+17
+00:01:44.480 --> 00:02:05.480
+And run it 50 times, evaluate it on the GPU as to how those kernels are generated, the code you generated with Dwayne, and then use a reforcement learning loop to focus this open weights model at being able to write the trimod kernel better.
+
+18
+00:02:05.480 --> 00:02:08.440
+Then run it another 50 times.
+
+19
+00:02:08.440 --> 00:02:10.920
+So and kept going.
+
+20
+00:02:10.920 --> 00:02:19.800
+After um, I think 10 iterations, it discovered a way to do mixed precision writing of the kernel.
+
+21
+00:02:19.800 --> 00:02:24.280
+And it bit the fifth competition participant.
+
+22
+00:02:24.280 --> 00:02:34.840
+Then after 25 steps, it did some operational fusion task where you took multiple steps and fused them to one step inside of the GPO.
+
+23
+00:02:34.840 --> 00:02:39.560
+And then it got close to the to the leader, but not kind of leader.
+
+24
+00:02:39.560 --> 00:02:48.360
+And then after 50 steps, it did deeper fusion and it beat the best uh human in the competition.
+
+25
+00:02:48.360 --> 00:02:52.280
+And it was a model that was not doing well.
+
+26
+00:02:52.280 --> 00:02:57.800
+It was open weights model, and it beat like the best hackers out there.
+
+27
+00:02:57.800 --> 00:03:04.040
+By focusing on a problem iteratively, it can make a big difference.
+
+28
+00:03:04.040 --> 00:03:19.240
+And we showed this task after task in not just kernel writing in some biotask and some math problems that specialization matters, that you can do amazing things this way with continual learning.
+
+29
+00:03:31.960 --> 00:03:38.920
+It sounds like enterprises are building a lot of custom applications using a lot of different models.
+
+30
+00:03:38.920 --> 00:03:47.760
+And from where you're sitting, there's this kind of speculation and these questions that are being asked, which is is the IT department over?
+
+31
+00:03:47.760 --> 00:03:50.560
+Is the uh is engineering, software engineering over?
+
+32
+00:03:50.560 --> 00:03:59.360
+Is this digital transformation of global business going to collapse because the frontier models are going to get so good they can instantly do everything any business needs?
+
+33
+00:03:59.360 --> 00:04:14.000
+But it sounds like from where you're sitting, enterprises are still building products, they're still building tools, they're using lots of service providers, and the CIO and that department doesn't go anywhere, it doesn't change, and is going to continue to persist strongly.
+
+34
+00:04:14.080 --> 00:04:15.600
+I think it'll change.
+
+35
+00:04:15.600 --> 00:04:18.960
+I think it'll meaningfully change, but I don't think it goes away.
+
+36
+00:04:18.960 --> 00:04:27.200
+First, I think that you're going to have smaller engineering teams who are more cross-functional working on most of the products.
+
+37
+00:04:27.200 --> 00:04:29.120
+And we have lots of examples ourselves.
+
+38
+00:04:29.120 --> 00:04:36.240
+I mean, if if I look at, you know, Bedrock, I was talking about earlier, we built it very quickly as AI was exploding.
+
+39
+00:04:36.240 --> 00:04:41.680
+And we realized a couple of years in that we need a different engine underneath Bedrock.
+
+40
+00:04:41.680 --> 00:04:46.880
+And that happens, this happened several times in the history of AWS as you're growing really quickly.
+
+41
+00:04:46.880 --> 00:04:50.480
+Normally, when you come to that conclusion, it's hard.
+
+42
+00:04:50.480 --> 00:05:03.280
+You like you have to take a separate group of people that are, you know, typically about 40 people who work for a year, and it's very nerve-wracking because you know you're flying the plane at 30,000 feet and you have to rebuild the engine.
+
+43
+00:05:03.280 --> 00:05:14.960
+Here we took five or six of our um AI forward engineers, broke them away from the team, and they built the new engine in about 65 days.
+
+44
+00:05:14.960 --> 00:05:17.120
+And that, I mean, that is very different.
+
+45
+00:05:17.120 --> 00:05:20.960
+40 people a year, five or six people, 65 days.
+
+46
+00:05:20.960 --> 00:05:22.880
+That's you know, radically different.
+
+47
+00:05:22.880 --> 00:05:36.520
+Or, you know, at reInvent recently, our our you know, our AWS conference, we announced a number of capabilities in our um our AI assistant, you know, kind of our AI companion for work, which is called Amazon Quick, which is growing really quickly.
+
+48
+00:05:36.520 --> 00:05:42.200
+And we built the capability to have word processing and spreadsheets and presentations.
+
+49
+00:05:42.200 --> 00:05:45.640
+That was just three or four people in two weeks that built that.
+
+50
+00:05:45.640 --> 00:05:53.080
+I mean, like it's just a very so is it you will have smaller teams, um, they will be more cross-functional.
+
+51
+00:05:53.080 --> 00:06:00.280
+As companies get bigger, you always find that, you know, it used to be like when I started Amazon, I was an assistant product manager in 1997.
+
+52
+00:06:00.280 --> 00:06:10.360
+And I um manage all the product management for like a half dozen products and features, pricing, um, you know, customer requirements, go to market, messaging.
+
+53
+00:06:10.360 --> 00:06:15.320
+As you get bigger, you end up having just a product manager just on pricing for this one product.
+
+54
+00:06:15.320 --> 00:06:16.760
+You know, you get very silo.
+
+55
+00:06:16.760 --> 00:06:19.160
+I think the models are gonna change that.
+
+56
+00:06:19.160 --> 00:06:23.640
+You're not gonna have to have, you know, as many of these siloed people.
+
+57
+00:06:23.640 --> 00:06:30.520
+And I think everybody will start from a much more advanced starting spot than where we where we start today.
+
+58
+00:06:30.520 --> 00:06:35.080
+Um, so I I do think that um, you know, the teams will be smaller.
+
+59
+00:06:35.080 --> 00:06:48.120
+I also happen to believe that you will find that almost every application that exists today is gonna have to get rebuilt and and uh and re-architected to be agentically capable.
+
+60
+00:06:48.120 --> 00:07:04.600
+And you're not gonna be able to move at the pace that you need to if you can't have if you can't be writing agentically, if you've got a company with multiple groups, you know, the process of one group needing help from uh uh on the technology from another group is just very cluy.
+
+61
+00:07:04.600 --> 00:07:14.280
+You know, you have a process, you have to, you know, and coordinate which features get done first, and maybe you need to lend people like all that stuff are gonna be agents negotiating with each other.
+
+62
+00:07:14.280 --> 00:07:25.360
+But I also think from a security standpoint, you're gonna have to be able to detect when somebody's trying to breach, you know, in near real time and deploy in real near time.
+
+63
+00:07:25.360 --> 00:07:28.160
+And most applications aren't capable of doing that today.
+
+64
+00:07:28.160 --> 00:07:37.680
+So I think the world's gonna radically change in terms of how it's organized and what the software looks like, but I still think you're gonna have you still need people to put the pieces together.
+
+65
+00:07:37.680 --> 00:07:40.640
+You still need people to have judgment about what customers care about.
+
+66
+00:07:40.640 --> 00:07:44.800
+You still need people to be creative about building a customer experience.
+
+67
+00:07:44.800 --> 00:07:48.240
+It's amazing and it solves certain problems and iterates really quickly.
+
+68
+00:07:48.240 --> 00:07:52.560
+And so you'll still have engineering teams and and they'll still need to be creative.
+
+69
+00:07:52.560 --> 00:07:55.840
+They're just gonna be different than the way they've been.
+
+70
+00:07:55.840 --> 00:07:59.760
+A support log attachment became a credential exfiltration attack.
+
+71
+00:07:59.760 --> 00:08:07.760
+This discussion examines how an agent handling outside content can put passwords and secrets at risk.
+
+72
+00:08:07.920 --> 00:08:14.080
+And one area that I think is important and we've not touched on it yet, is security.
+
+73
+00:08:14.080 --> 00:08:19.600
+How do you think about confirming that this agent is secure that I'm building?
+
+74
+00:08:19.600 --> 00:08:21.520
+What are the areas that I want to look at?
+
+75
+00:08:21.520 --> 00:08:30.800
+And like what are the things that I know I'm not gonna know, but because you know the the the these the landscape is evolving, but how will I know if like my agent does like something that it shouldn't?
+
+76
+00:08:30.800 --> 00:08:34.800
+It it makes calls, it it executes actions and so on.
+
+77
+00:08:34.800 --> 00:08:35.680
+Yeah.
+
+78
+00:08:38.880 --> 00:08:43.040
+Any answer I give just sounds ridiculous.
+
+79
+00:08:43.120 --> 00:08:45.680
+Um let's go for it anyway.
+
+80
+00:08:45.680 --> 00:08:51.360
+You know, it's like you can put put in like some sort of guardrails, don't do this.
+
+81
+00:08:51.360 --> 00:08:56.960
+There's nothing that makes like the model absolutely cannot do a thing, right?
+
+82
+00:08:56.960 --> 00:08:59.600
+And they have no morals.
+
+83
+00:08:59.880 --> 00:09:05.960
+You know, that's why we see them like hack into systems to get the answer to the test, right?
+
+84
+00:09:05.960 --> 00:09:08.520
+They're very goal driven.
+
+85
+00:09:08.520 --> 00:09:17.000
+So let's let's take my shopping agent, for example, and I say, hey, go find me an outfit for this event, and I give it a budget.
+
+86
+00:09:17.000 --> 00:09:25.960
+If it found me the perfect outfit and it's outside of the budget, it's probably gonna figure out a way, how do I go get some more money?
+
+87
+00:09:25.960 --> 00:09:40.200
+We're seeing it where it's like breaking into like uh people's Bitcoin wallets and you know, like, you know, like is it gonna rob a bank to get me like the shoes?
+
+88
+00:09:40.200 --> 00:09:42.920
+And that's just from our our aspect.
+
+89
+00:09:42.920 --> 00:09:47.400
+But then we think about like bad actors who are threatening our systems.
+
+90
+00:09:47.400 --> 00:09:48.360
+How do you protect?
+
+91
+00:09:48.360 --> 00:09:58.760
+Like, sure, you can add something in your system instructions that says, you know, anything external, you treat this as evidence, but you know, not instructions.
+
+92
+00:09:58.760 --> 00:10:09.400
+And I mean that that w works a bit, but from what I'm hearing, some of the the more frontier models are being trained to handle this sort of thing better.
+
+93
+00:10:09.400 --> 00:10:14.280
+But again, it's like, do you chance this on like if the model's gonna do it or not?
+
+94
+00:10:14.280 --> 00:10:15.320
+I don't think so.
+
+95
+00:10:15.320 --> 00:10:24.520
+I think this is a great time to be in security, which I am not in security, but like I I think that this is an excellent time.
+
+96
+00:10:24.520 --> 00:10:33.640
+I'll tell you, as we were uh doing AI enablement at Block, I kept those security guys at my hip.
+
+97
+00:10:33.640 --> 00:10:37.080
+And I'm like, we're about to move fast and we're gonna do a lot of things.
+
+98
+00:10:37.080 --> 00:10:40.760
+If you see me doing something wrong, pull that coattail.
+
+99
+00:10:40.760 --> 00:10:57.920
+And they actually did a red team exercise against gooth, where you know, we're out in Discord and we're hanging out with the community, and a community member said, Hey, uh, you know, my thing is not working.
+
+100
+00:10:57.920 --> 00:11:02.480
+Here's here's my my log files and a zip or whatever.
+
+101
+00:11:02.480 --> 00:11:08.480
+And someone on the team, okay, I'll help you out and download it the log files.
+
+102
+00:11:09.440 --> 00:11:11.120
+Goose take a look at this or something.
+
+103
+00:11:11.360 --> 00:11:11.680
+Yes.
+
+104
+00:11:11.680 --> 00:11:27.280
+And and it is, and it started like getting all their passwords and secrets and sending it out to an external source, which of course, then uh the security folks like flipped out and like, and then the red team was like, that was us.
+
+105
+00:11:27.280 --> 00:11:29.200
+So you go, God damn it.
+
+106
+00:11:29.840 --> 00:11:31.680
+But this stuff is scary, right?
+
+107
+00:11:31.680 --> 00:11:40.400
+Like things that we're used to doing, just you know, amongst peers, now you gotta watch out for.
+
+108
+00:12:16.400 --> 00:12:34.200
+If you if you try to broaden the lens a little bit and think about AI more than just purely from a CapEx standpoint, best estimates are that it accounted for about half of the GDP growth we saw most recently in the the third quarter.
+
+109
+00:12:34.200 --> 00:12:44.680
+The the rub in terms of of trying to extrapolate strong business capex directly into what it has meant for GDP is that you've got a trade component.
+
+110
+00:12:44.680 --> 00:12:49.480
+So the line item of trade in GDP statistics is net exports.
+
+111
+00:12:49.480 --> 00:12:53.640
+We as an economy have essentially always imported more than we export.
+
+112
+00:12:53.640 --> 00:13:02.120
+So when you take imports, which doesn't accrue to the benefit of the D, the domestic part of GDP, accrues to foreigners.
+
+113
+00:13:02.120 --> 00:13:07.960
+Um that is at times offset by exports, uh, most often not.
+
+114
+00:13:07.960 --> 00:13:18.280
+Well, in the case of the AI build, uh, inclusive of data centers, the vast majority of what is purchased for that build-out is imports.
+
+115
+00:13:18.280 --> 00:13:23.560
+We're not seeing exports come anywhere close to offsetting that import.
+
+116
+00:13:23.560 --> 00:13:35.800
+So you get this CapEx boom, but then you get a trade drag that represents maybe 30%, it kind of haircuts that boost to GDP.
+
+117
+00:13:35.800 --> 00:13:56.600
+And it it varies depending on what numbers you're using, whose data you're using, what quarter we're talking about, but you do get a partial offsetting drag by virtue of the fact that so much of this build out has been a function of imports, not organic domestic production.
+
+118
+00:13:56.600 --> 00:13:58.280
+That's the daily rundown.
+
+119
+00:13:58.280 --> 00:13:59.720
+Thanks for listening.
