@@ -1,0 +1,785 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:09.360
+Today we explore rented GPU capacity, rigid operating targets, AI business models, and options income as volatility changes.
+
+2
+00:00:09.360 --> 00:00:14.640
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:14.640 --> 00:00:17.840
+Buying GPU time can mean juggling suppliers.
+
+4
+00:00:17.840 --> 00:00:27.280
+This discussion examines how aggregating capacity from roughly 30 neo clouds and major cloud providers supports on demand compute.
+
+5
+00:00:29.760 --> 00:00:31.120
+So just explain that part.
+
+6
+00:00:31.440 --> 00:00:33.440
+We rent from a lot of different places.
+
+7
+00:00:33.440 --> 00:00:37.040
+We we work with the hyperscalers, we work with about 30 different neo clouds today.
+
+8
+00:00:37.040 --> 00:00:37.440
+Got it.
+
+9
+00:00:37.440 --> 00:00:39.680
+So how does the pricing actually work then?
+
+10
+00:00:39.680 --> 00:00:42.240
+Because I can imagine trying to source GPUs.
+
+11
+00:00:42.240 --> 00:00:48.880
+I mean, we're told that GPU prices are pretty volatile, but meanwhile, you're offering very set pricing to customers.
+
+12
+00:00:48.880 --> 00:00:49.760
+How does that work?
+
+13
+00:00:49.760 --> 00:00:51.040
+We have pretty healthy margins.
+
+14
+00:00:51.040 --> 00:00:56.240
+I think one of the things we do, it's basically two val if you break down the value of model, you can break it down into two things.
+
+15
+00:00:56.240 --> 00:01:05.040
+One is the developer experience, like you can work with a higher level set of abstractions on the software layer, primitives like inference and training and sandboxes and bath shops and a bunch of other stuff.
+
+16
+00:01:05.040 --> 00:01:10.400
+The other thing is giving people very liquid sort of on-demand access to compute, like you just described, right?
+
+17
+00:01:10.400 --> 00:01:12.560
+Like and giving that in a usage-based way.
+
+18
+00:01:12.560 --> 00:01:17.200
+And so we can charge quite a bit more than the underlying cost of compute.
+
+19
+00:01:17.200 --> 00:01:20.080
+And that's fundamentally how we can sort of hedge that volatility.
+
+20
+00:01:20.080 --> 00:01:22.240
+We go out and do deals like all the time.
+
+21
+00:01:22.320 --> 00:01:32.240
+If Joe was looking for like some massive cluster, I guess, versus some small hobby uh compute, would he have had more of a problem sourcing it?
+
+22
+00:01:32.480 --> 00:01:32.800
+Probably.
+
+23
+00:01:32.800 --> 00:01:36.560
+If if you come to us and need a hundred GPUs, like we can typically give you that in a few seconds.
+
+24
+00:01:36.560 --> 00:01:39.600
+If you need a thousand GPUs, uh, a couple of minutes.
+
+25
+00:01:39.600 --> 00:01:42.800
+If you need 10,000, no, you need to kind of need to call us and talk to us.
+
+26
+00:01:43.120 --> 00:01:44.400
+Might take a couple months then.
+
+27
+00:01:44.400 --> 00:01:45.840
+You know what this reminds me of?
+
+28
+00:01:45.840 --> 00:01:48.000
+It kind of reminds me of trucking brokerage.
+
+29
+00:01:48.000 --> 00:01:48.640
+Yeah, I love it.
+
+30
+00:01:48.640 --> 00:01:49.040
+Yeah.
+
+31
+00:01:49.040 --> 00:01:50.800
+So wait, say more, expand on that.
+
+32
+00:01:50.800 --> 00:02:00.440
+Well, no, I was just thinking about the parallels of like actually calling up the broker and saying, like, here are my needs, and we're talking about a market that is still very idiosyncratic, right?
+
+33
+00:01:59.760 --> 00:02:07.000
+And so you have specific needs.
+
+34
+00:02:00.440 --> 00:02:05.480
+It's not, it's not fungible in the way that a lot of commodities are yet.
+
+35
+00:02:07.080 --> 00:02:11.400
+So you still have to call up someone and get like a high touch response, I guess.
+
+36
+00:02:11.400 --> 00:02:17.160
+Actually, explain that someone like me, a couple of GPUs, someone at the 100.
+
+37
+00:02:17.160 --> 00:02:21.640
+What it explain this spectrum and why what is going on?
+
+38
+00:02:21.880 --> 00:02:23.240
+Is it a matching engine?
+
+39
+00:02:23.240 --> 00:02:31.080
+I don't know what it is, or the technology such that for a small job you can get an instantly for a big job might take a few minutes, hours, and then the call.
+
+40
+00:02:31.080 --> 00:02:35.240
+What is happening at each level such that that interval widenes?
+
+41
+00:02:35.240 --> 00:02:35.480
+Yeah.
+
+42
+00:02:35.480 --> 00:02:40.760
+So behind the scenes, what modal does is we we get capacity from, like I said, 30 different clouds, roughly.
+
+43
+00:02:41.000 --> 00:02:42.600
+It keeps going up that number.
+
+44
+00:02:42.600 --> 00:02:45.400
+A lot of it is um fixed capacity.
+
+45
+00:02:45.400 --> 00:02:48.840
+We we do three-year reservations, sometimes longer, one year reservation sometimes.
+
+46
+00:02:48.840 --> 00:02:51.400
+A lot of it is also spot and on demand from the hyperscalers.
+
+47
+00:02:51.400 --> 00:03:01.800
+And so there's a couple of things we can do to sort of you know hedge against that sort of, or like basically offer sort of the illusion or basically create a very liquid market from what's otherwise not that liquid.
+
+48
+00:03:01.800 --> 00:03:05.880
+Some of it is like we always have a little bit of buffer, and we have tens of thousands of customers.
+
+49
+00:03:05.880 --> 00:03:08.520
+So they all sort of spike up and down and have a lot of variance.
+
+50
+00:03:08.520 --> 00:03:13.480
+So just pulling that creates like kind of this like very flat, actually in aggregate uh demand.
+
+51
+00:03:13.480 --> 00:03:18.280
+The other thing we do is like we can actually go out to some hyperscalers and scale up dynamically.
+
+52
+00:03:18.280 --> 00:03:20.920
+And the third thing we can do is we have a lot of batch jobs.
+
+53
+00:03:20.920 --> 00:03:27.880
+This is a smaller business, but growing very fast, where we can sort of shift things around, like run things when we have idle capacity overnight or over weekends.
+
+54
+00:03:27.880 --> 00:03:32.200
+So doing all these things, like we can actually create kind of like a liquid sort of on-demand.
+
+55
+00:03:32.200 --> 00:03:37.400
+If you need a bunch of GPUs, you we can get you those like very quickly.
+
+56
+00:03:37.400 --> 00:03:40.280
+Operating procedures still require judgment.
+
+57
+00:03:40.280 --> 00:03:47.360
+This discussion uses evidence that customers will wait three days to examine whether process targets serve their intended purpose.
+
+58
+00:03:49.520 --> 00:03:56.640
+No, I I think on that, I mean, I learned from you years ago as you're teaching Displinkles Freedom and SOPs.
+
+59
+00:03:56.640 --> 00:04:04.480
+One of the last lines in the brief that you give them, I don't give it away, but even the best SOPs are only right 99.9% of the time.
+
+60
+00:04:04.480 --> 00:04:06.160
+It's you still have to think.
+
+61
+00:04:07.760 --> 00:04:11.840
+And I mean, a good example that I see in in our business, we have this morning routine, right?
+
+62
+00:04:11.840 --> 00:04:16.720
+We expect the morning, you know, from 6 30 to 7 30 should look about the same in every branch.
+
+63
+00:04:16.720 --> 00:04:18.400
+Fun the foreman know what they're doing.
+
+64
+00:04:18.400 --> 00:04:21.360
+Like it's getting the it's said to deploying the crews each day.
+
+65
+00:04:21.360 --> 00:04:26.320
+They show up, they go to the fire team board, they're gonna report out on yesterday, make sure we're good to go with yesterday.
+
+66
+00:04:26.320 --> 00:04:29.760
+They have the materials for today, do a quick micro training, boom, out the gate.
+
+67
+00:04:29.760 --> 00:04:32.320
+Gate check, check for safety, check them, like get them out.
+
+68
+00:04:32.640 --> 00:04:35.440
+That's that's the SOP.
+
+69
+00:04:35.440 --> 00:04:42.480
+And you know, we get sometimes get hung up on hey, if it's not run exactly that way.
+
+70
+00:04:42.480 --> 00:04:45.040
+Like our leaders get hung up on that.
+
+71
+00:04:45.040 --> 00:04:50.080
+Yet we have branches in Bozeman, Montana and Fargo, North Dakota.
+
+72
+00:04:50.080 --> 00:04:52.000
+They travel for work, right?
+
+73
+00:04:52.000 --> 00:04:54.160
+They leave on Monday, they come back on Thursday or Friday.
+
+74
+00:04:54.160 --> 00:04:59.840
+So we have to figure, like we have to adapt the play because they're not going to show up and fill out this board that you want them to fill out.
+
+75
+00:04:59.840 --> 00:05:03.520
+Now we have technology and other ways of communicating, but use that.
+
+76
+00:05:03.520 --> 00:05:07.680
+Like the intent is to make sure we have the crew set up prepared for the day.
+
+77
+00:05:07.680 --> 00:05:13.040
+We know exactly what happened with the customers yesterday so we can fix any issues or get ahead of any potential issues.
+
+78
+00:05:13.040 --> 00:05:14.480
+And and that that's fun.
+
+79
+00:05:14.480 --> 00:05:15.920
+That's the whole reason we do it.
+
+80
+00:05:15.920 --> 00:05:18.960
+Don't get caught on like the step by step by step.
+
+81
+00:05:18.960 --> 00:05:21.040
+Like you're throwing the baby out of the bathwater, right?
+
+82
+00:05:21.040 --> 00:05:25.760
+You're gonna hammer these guys for something that doesn't matter as long as we're getting that result.
+
+83
+00:05:25.760 --> 00:05:26.240
+Yeah.
+
+84
+00:05:26.240 --> 00:05:32.520
+And boy, can we let it become offensive to our egos when someone doesn't follow the procedure that I approve, right?
+
+85
+00:05:33.080 --> 00:05:33.560
+Oh, yeah.
+
+86
+00:05:33.560 --> 00:05:36.360
+Well, the point on why is is duplicative, right?
+
+87
+00:05:36.360 --> 00:05:43.240
+So, you know, SEALs, they wrote in blood, there's a reason potentially why they've done this for for obvious reasons.
+
+88
+00:05:43.240 --> 00:05:54.120
+In business context, you know, there are a lot of these whys that you know, once you get into the deep, you say, God, why don't we change that sooner?
+
+89
+00:05:54.120 --> 00:05:57.480
+You know, we just did it because that's how we've always done it.
+
+90
+00:05:57.480 --> 00:06:06.520
+And if you want to evolve an industry and you want to change the paradigm, how you do home services, the first thing you should ask and consistently ask is why.
+
+91
+00:06:06.520 --> 00:06:07.080
+Why?
+
+92
+00:06:07.080 --> 00:06:16.120
+Like it's it's counterintuitive, but the you should never ever be uh with your ego or anything else, say, I can't believe just Flynn asked me why we do this.
+
+93
+00:06:16.120 --> 00:06:19.480
+If you can't answer why, you should you should say, I don't know why we do it.
+
+94
+00:06:19.480 --> 00:06:21.160
+We need to examine why we do it.
+
+95
+00:06:21.160 --> 00:06:22.600
+Like one example.
+
+96
+00:06:22.600 --> 00:06:32.120
+When you first started building this company, the industry standard when I would come and see you as a customer, say you called in, hey, I need some foundation work, would you come assess this problem?
+
+97
+00:06:32.120 --> 00:06:37.080
+We felt like, okay, if the customer would be cool waiting 14 days.
+
+98
+00:06:37.080 --> 00:06:40.120
+If a cool think about this mindset.
+
+99
+00:06:40.360 --> 00:06:41.320
+It's crazy talk.
+
+100
+00:06:41.320 --> 00:06:41.880
+Crazy talk.
+
+101
+00:06:42.520 --> 00:06:42.840
+Right.
+
+102
+00:06:42.840 --> 00:06:44.840
+And so then I said, Okay, no, no, no.
+
+103
+00:06:45.400 --> 00:06:48.280
+Look, I can go see my dentist in 14 days, right?
+
+104
+00:06:48.280 --> 00:06:49.960
+So you can get there in 24 hours.
+
+105
+00:06:49.960 --> 00:06:51.640
+And they had cool tech to allow you to do it.
+
+106
+00:06:51.640 --> 00:06:53.080
+Think about how you do that today.
+
+107
+00:06:53.080 --> 00:06:59.160
+And so we said, no, no, customers, you want to you want to show up when they want you to do it and you need to do it fast.
+
+108
+00:06:59.160 --> 00:07:00.840
+So we said, okay, let's try it.
+
+109
+00:07:00.840 --> 00:07:01.880
+So we went even faster.
+
+110
+00:07:01.960 --> 00:07:03.480
+We're gonna be there in one day.
+
+111
+00:07:03.480 --> 00:07:03.960
+Okay.
+
+112
+00:07:03.960 --> 00:07:05.360
+That was over-indexing too.
+
+113
+00:07:05.360 --> 00:07:09.160
+We don't need to be there in one day because we didn't have the staff to hit you.
+
+114
+00:07:09.160 --> 00:07:11.560
+So think about the guy that I'm sending to your home.
+
+115
+00:07:11.560 --> 00:07:16.560
+If you called that day, I'm coming to see you, might not be the most qualified to assess it all the time.
+
+116
+00:07:14.840 --> 00:07:22.240
+Because Malone pulled it out of his ass and he said one day.
+
+117
+00:07:16.560 --> 00:07:18.960
+So we subside, okay, why are we doing a one day?
+
+118
+00:07:18.960 --> 00:07:19.920
+You know why we're doing it?
+
+119
+00:07:22.480 --> 00:07:23.360
+Speed delete.
+
+120
+00:07:23.680 --> 00:07:24.800
+Speed delete.
+
+121
+00:07:24.800 --> 00:07:25.440
+Go.
+
+122
+00:07:25.440 --> 00:07:27.440
+That's there's no data behind it.
+
+123
+00:07:27.440 --> 00:07:28.240
+There was nothing.
+
+124
+00:07:28.240 --> 00:07:30.560
+So then we actually started using some data.
+
+125
+00:07:30.560 --> 00:07:36.480
+When can we get the most effective, experienced salesperson to inspect that home properly?
+
+126
+00:07:36.640 --> 00:07:38.560
+Can that'd be three days.
+
+127
+00:07:38.560 --> 00:07:42.800
+And the data shows customers will wait three days to get their home inspected.
+
+128
+00:07:42.800 --> 00:07:44.480
+They won't wait 14 days.
+
+129
+00:07:44.480 --> 00:07:45.840
+But that was the industry standard.
+
+130
+00:07:45.840 --> 00:07:55.520
+To your point, though, you should, if you're building aggressively and you're focused on changing a business and being the best you can, why is the number one question?
+
+131
+00:07:55.520 --> 00:07:56.880
+Why are we doing it this way?
+
+132
+00:07:56.880 --> 00:07:58.160
+Always ask the why.
+
+133
+00:07:58.160 --> 00:08:00.720
+And your team should be empowered.
+
+134
+00:08:00.720 --> 00:08:03.120
+The lowest level person should be empowered.
+
+135
+00:08:03.120 --> 00:08:05.040
+Hey, why do we do it this way?
+
+136
+00:08:05.040 --> 00:08:09.360
+And if someone can't explain why, there's a there's a flaw in the process.
+
+137
+00:08:09.360 --> 00:08:11.280
+No doubt about it.
+
+138
+00:08:12.560 --> 00:08:17.520
+Buying businesses and adding AI competes with building an AI native challenger.
+
+139
+00:08:17.520 --> 00:08:23.680
+This discussion questions which approach can better compete against incumbents adopting the same technology.
+
+140
+00:08:25.280 --> 00:08:29.280
+Are there certain industries that that model works better for versus not?
+
+141
+00:08:29.280 --> 00:08:32.320
+Because I know David, you you have a lot of views on this also topic.
+
+142
+00:08:32.560 --> 00:08:35.840
+Having seen some of our peers in the industry.
+
+143
+00:08:36.080 --> 00:08:40.880
+Look, I I think I don't have a clearly defined view on on that.
+
+144
+00:08:40.880 --> 00:08:45.920
+I do think like my problem with many of them is how they're actually financed and structured.
+
+145
+00:08:46.240 --> 00:08:46.720
+Right.
+
+146
+00:08:46.720 --> 00:08:55.120
+And um you have to separate the value of what you're acquiring from the actual enterprise value of the platform itself.
+
+147
+00:08:55.120 --> 00:08:55.440
+Right.
+
+148
+00:08:55.440 --> 00:09:07.320
+And so I think a lot of later investors in those platforms, you know, you can look at, okay, we've we've bought seven businesses for a cumulative enterprise value of 100 million.
+
+149
+00:09:07.400 --> 00:09:13.640
+And now we're raising money at a billion dollar valuation for the, you know, you know, for the 100 million that we just bought.
+
+150
+00:09:13.640 --> 00:09:19.160
+So, okay, where's the other 900 million of value that I'm paying up front?
+
+151
+00:09:19.160 --> 00:09:25.400
+Uh, and I think so it's the structuring of some of them that I think we have been a little bit more cautious on.
+
+152
+00:09:25.400 --> 00:09:25.720
+Yeah.
+
+153
+00:09:25.880 --> 00:09:29.800
+Um, I I do think it's a pretty interesting market opportunity.
+
+154
+00:09:29.800 --> 00:09:33.160
+We've seen at least the ones that we've invested in have been very successful.
+
+155
+00:09:33.160 --> 00:09:36.040
+Um, but we've passed on a lot more than than we've invested in.
+
+156
+00:09:36.040 --> 00:09:36.520
+Yeah.
+
+157
+00:09:36.520 --> 00:09:36.840
+Yeah.
+
+158
+00:09:36.840 --> 00:09:40.200
+I'll say, I mean, some very smart people are building in this area.
+
+159
+00:09:40.200 --> 00:09:42.440
+And we've backed a few of them at the early stage.
+
+160
+00:09:42.440 --> 00:09:46.040
+Um, you know, and and very smart people have invested in the in this area.
+
+161
+00:09:46.040 --> 00:09:54.840
+I think we have devoted more of our time and attention to what we would characterize as, you know, the disruptors to those industries, like with a blank sheet of paper.
+
+162
+00:09:54.840 --> 00:10:05.640
+And so, you know, can we find the ones that will build natively with AI and, you know, disrupt the incumbent that's trying to apply AI to their business.
+
+163
+00:10:05.640 --> 00:10:11.880
+We do have some of our more mature companies that were pre-AI companies who have been really effective at applying AI in their company.
+
+164
+00:10:11.880 --> 00:10:15.720
+And so maybe that's a, you know, thesis proving fact.
+
+165
+00:10:15.720 --> 00:10:18.920
+Uh, you know, one example is Navan, which is in the public markets.
+
+166
+00:10:18.920 --> 00:10:20.440
+It's a pre AI company.
+
+167
+00:10:20.440 --> 00:10:28.680
+Um, but definitively from a defensive standpoint, you know, AI will help them with cost and you know, make their business more efficient.
+
+168
+00:10:28.680 --> 00:10:36.680
+And then from an offensive standpoint, it has the opportunity to really transform the way consumers or business users interact with their products.
+
+169
+00:10:36.680 --> 00:10:39.160
+And so offensively can make their business much better.
+
+170
+00:10:39.160 --> 00:10:44.440
+For incumbents, I always think about that as like the framing, like what's the defensive story, what's the offensive story?
+
+171
+00:10:44.440 --> 00:10:54.160
+Um, you know, they're they're few and far between our biases, though, to just back the back the new thing, back the new founder that's got a totally fresh perspective on it.
+
+172
+00:10:54.160 --> 00:11:02.400
+Um, and you know, by the way, when you do it with those folks, like they may be thinking more imaginatively around what the industry can become.
+
+173
+00:11:02.400 --> 00:11:05.600
+And so it may be more open-ended uh as to what it can become.
+
+174
+00:11:05.600 --> 00:11:06.720
+Again, there are exceptions.
+
+175
+00:11:06.720 --> 00:11:10.480
+There are really smart people building in that area, but that's that's been the way we've approached it.
+
+176
+00:11:11.840 --> 00:11:14.560
+Options income changes with volatility.
+
+177
+00:11:14.560 --> 00:11:22.080
+This discussion examines adjusting how much of a portfolio gets covered calls when the premiums available to investors change.
+
+178
+00:11:24.000 --> 00:11:27.120
+The past few months have been very volatile.
+
+179
+00:11:27.120 --> 00:11:32.000
+There are a lot of premiums to be harvested in the options market.
+
+180
+00:11:32.000 --> 00:11:39.280
+But if we look back just a year or two, the VIX was in the teens, there wasn't a whole lot of volatility.
+
+181
+00:11:39.280 --> 00:11:48.560
+What does that do to funds where you're trying to generate income off of uh options and market volatility?
+
+182
+00:11:48.560 --> 00:11:50.080
+No, it's a it's a good question.
+
+183
+00:11:50.080 --> 00:11:53.440
+So for these products, we're usually rolling them at the end of the month.
+
+184
+00:11:53.440 --> 00:11:59.920
+And our duration for meaning and how long till the next expiration on the calls we're writing is about seven or eight weeks.
+
+185
+00:11:59.920 --> 00:12:05.920
+So when we're thinking about what kind of premium we could bring in by selling those calls, it's all based on volatility.
+
+186
+00:12:05.920 --> 00:12:16.720
+And as you mentioned, of course, in 23, where we saw volatility come in a lot after being higher in 22 with the market sell up, you think about what kind of premiums can we bring in.
+
+187
+00:12:16.720 --> 00:12:22.640
+And the way we structure these through these rules-based processes is we'll use SPYI as the example.
+
+188
+00:12:22.640 --> 00:12:29.360
+When we're rolling that, volatility is telling us not only how far out of the money to sell calls, but on how much of the notional to sell.
+
+189
+00:12:29.360 --> 00:12:31.480
+And that could vary every month.
+
+190
+00:12:31.480 --> 00:12:40.280
+So when volatility is lower, we're going to be bringing those calls in a little, not writing at the money, but closer to the money, not as far out as we might if volatility was higher.
+
+191
+00:12:40.280 --> 00:12:42.520
+And also on more of the notional.
+
+192
+00:12:42.520 --> 00:12:47.800
+But when volatility moves up, we could write on less of the notional and write further out of the money.
+
+193
+00:12:47.800 --> 00:12:54.120
+So when we do get those bounces and the market does correct and move higher, we're able to capture more of that upside.
+
+194
+00:12:54.120 --> 00:13:05.960
+So it's a it's a kind of built into the rules on where volatility is, the rate of change of volatility, and a few other factors to decide on those different strikes, and of course, what kind of premium you're receiving.
+
+195
+00:13:08.680 --> 00:13:10.280
+That's the daily rundown.
+
+196
+00:13:10.280 --> 00:13:11.800
+Thanks for listening.

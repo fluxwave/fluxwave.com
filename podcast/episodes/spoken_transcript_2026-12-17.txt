@@ -1,0 +1,196 @@
+Today we explore rented GPU capacity, rigid operating targets, AI business models, and options income as volatility changes.
+Source credits and links are in the chapters and show notes.
+Buying GPU time can mean juggling suppliers.
+This discussion examines how aggregating capacity from roughly 30 neo clouds and major cloud providers supports on demand compute.
+So just explain that part.
+We rent from a lot of different places.
+We we work with the hyperscalers, we work with about 30 different neo clouds today.
+Got it.
+So how does the pricing actually work then?
+Because I can imagine trying to source GPUs.
+I mean, we're told that GPU prices are pretty volatile, but meanwhile, you're offering very set pricing to customers.
+How does that work?
+We have pretty healthy margins.
+I think one of the things we do, it's basically two val if you break down the value of model, you can break it down into two things.
+One is the developer experience, like you can work with a higher level set of abstractions on the software layer, primitives like inference and training and sandboxes and bath shops and a bunch of other stuff.
+The other thing is giving people very liquid sort of on-demand access to compute, like you just described, right?
+Like and giving that in a usage-based way.
+And so we can charge quite a bit more than the underlying cost of compute.
+And that's fundamentally how we can sort of hedge that volatility.
+We go out and do deals like all the time.
+If Joe was looking for like some massive cluster, I guess, versus some small hobby uh compute, would he have had more of a problem sourcing it?
+Probably.
+If if you come to us and need a hundred GPUs, like we can typically give you that in a few seconds.
+If you need a thousand GPUs, uh, a couple of minutes.
+If you need 10,000, no, you need to kind of need to call us and talk to us.
+Might take a couple months then.
+You know what this reminds me of?
+It kind of reminds me of trucking brokerage.
+Yeah, I love it.
+Yeah.
+So wait, say more, expand on that.
+Well, no, I was just thinking about the parallels of like actually calling up the broker and saying, like, here are my needs, and we're talking about a market that is still very idiosyncratic, right?
+And so you have specific needs.
+It's not, it's not fungible in the way that a lot of commodities are yet.
+So you still have to call up someone and get like a high touch response, I guess.
+Actually, explain that someone like me, a couple of GPUs, someone at the 100.
+What it explain this spectrum and why what is going on?
+Is it a matching engine?
+I don't know what it is, or the technology such that for a small job you can get an instantly for a big job might take a few minutes, hours, and then the call.
+What is happening at each level such that that interval widenes?
+Yeah.
+So behind the scenes, what modal does is we we get capacity from, like I said, 30 different clouds, roughly.
+It keeps going up that number.
+A lot of it is um fixed capacity.
+We we do three-year reservations, sometimes longer, one year reservation sometimes.
+A lot of it is also spot and on demand from the hyperscalers.
+And so there's a couple of things we can do to sort of you know hedge against that sort of, or like basically offer sort of the illusion or basically create a very liquid market from what's otherwise not that liquid.
+Some of it is like we always have a little bit of buffer, and we have tens of thousands of customers.
+So they all sort of spike up and down and have a lot of variance.
+So just pulling that creates like kind of this like very flat, actually in aggregate uh demand.
+The other thing we do is like we can actually go out to some hyperscalers and scale up dynamically.
+And the third thing we can do is we have a lot of batch jobs.
+This is a smaller business, but growing very fast, where we can sort of shift things around, like run things when we have idle capacity overnight or over weekends.
+So doing all these things, like we can actually create kind of like a liquid sort of on-demand.
+If you need a bunch of GPUs, you we can get you those like very quickly.
+Operating procedures still require judgment.
+This discussion uses evidence that customers will wait three days to examine whether process targets serve their intended purpose.
+No, I I think on that, I mean, I learned from you years ago as you're teaching Displinkles Freedom and SOPs.
+One of the last lines in the brief that you give them, I don't give it away, but even the best SOPs are only right 99.9% of the time.
+It's you still have to think.
+And I mean, a good example that I see in in our business, we have this morning routine, right?
+We expect the morning, you know, from 6 30 to 7 30 should look about the same in every branch.
+Fun the foreman know what they're doing.
+Like it's getting the it's said to deploying the crews each day.
+They show up, they go to the fire team board, they're gonna report out on yesterday, make sure we're good to go with yesterday.
+They have the materials for today, do a quick micro training, boom, out the gate.
+Gate check, check for safety, check them, like get them out.
+That's that's the SOP.
+And you know, we get sometimes get hung up on hey, if it's not run exactly that way.
+Like our leaders get hung up on that.
+Yet we have branches in Bozeman, Montana and Fargo, North Dakota.
+They travel for work, right?
+They leave on Monday, they come back on Thursday or Friday.
+So we have to figure, like we have to adapt the play because they're not going to show up and fill out this board that you want them to fill out.
+Now we have technology and other ways of communicating, but use that.
+Like the intent is to make sure we have the crew set up prepared for the day.
+We know exactly what happened with the customers yesterday so we can fix any issues or get ahead of any potential issues.
+And and that that's fun.
+That's the whole reason we do it.
+Don't get caught on like the step by step by step.
+Like you're throwing the baby out of the bathwater, right?
+You're gonna hammer these guys for something that doesn't matter as long as we're getting that result.
+Yeah.
+And boy, can we let it become offensive to our egos when someone doesn't follow the procedure that I approve, right?
+Oh, yeah.
+Well, the point on why is is duplicative, right?
+So, you know, SEALs, they wrote in blood, there's a reason potentially why they've done this for for obvious reasons.
+In business context, you know, there are a lot of these whys that you know, once you get into the deep, you say, God, why don't we change that sooner?
+You know, we just did it because that's how we've always done it.
+And if you want to evolve an industry and you want to change the paradigm, how you do home services, the first thing you should ask and consistently ask is why.
+Why?
+Like it's it's counterintuitive, but the you should never ever be uh with your ego or anything else, say, I can't believe just Flynn asked me why we do this.
+If you can't answer why, you should you should say, I don't know why we do it.
+We need to examine why we do it.
+Like one example.
+When you first started building this company, the industry standard when I would come and see you as a customer, say you called in, hey, I need some foundation work, would you come assess this problem?
+We felt like, okay, if the customer would be cool waiting 14 days.
+If a cool think about this mindset.
+It's crazy talk.
+Crazy talk.
+Right.
+And so then I said, Okay, no, no, no.
+Look, I can go see my dentist in 14 days, right?
+So you can get there in 24 hours.
+And they had cool tech to allow you to do it.
+Think about how you do that today.
+And so we said, no, no, customers, you want to you want to show up when they want you to do it and you need to do it fast.
+So we said, okay, let's try it.
+So we went even faster.
+We're gonna be there in one day.
+Okay.
+That was over-indexing too.
+We don't need to be there in one day because we didn't have the staff to hit you.
+So think about the guy that I'm sending to your home.
+If you called that day, I'm coming to see you, might not be the most qualified to assess it all the time.
+Because Malone pulled it out of his ass and he said one day.
+So we subside, okay, why are we doing a one day?
+You know why we're doing it?
+Speed delete.
+Speed delete.
+Go.
+That's there's no data behind it.
+There was nothing.
+So then we actually started using some data.
+When can we get the most effective, experienced salesperson to inspect that home properly?
+Can that'd be three days.
+And the data shows customers will wait three days to get their home inspected.
+They won't wait 14 days.
+But that was the industry standard.
+To your point, though, you should, if you're building aggressively and you're focused on changing a business and being the best you can, why is the number one question?
+Why are we doing it this way?
+Always ask the why.
+And your team should be empowered.
+The lowest level person should be empowered.
+Hey, why do we do it this way?
+And if someone can't explain why, there's a there's a flaw in the process.
+No doubt about it.
+Buying businesses and adding AI competes with building an AI native challenger.
+This discussion questions which approach can better compete against incumbents adopting the same technology.
+Are there certain industries that that model works better for versus not?
+Because I know David, you you have a lot of views on this also topic.
+Having seen some of our peers in the industry.
+Look, I I think I don't have a clearly defined view on on that.
+I do think like my problem with many of them is how they're actually financed and structured.
+Right.
+And um you have to separate the value of what you're acquiring from the actual enterprise value of the platform itself.
+Right.
+And so I think a lot of later investors in those platforms, you know, you can look at, okay, we've we've bought seven businesses for a cumulative enterprise value of 100 million.
+And now we're raising money at a billion dollar valuation for the, you know, you know, for the 100 million that we just bought.
+So, okay, where's the other 900 million of value that I'm paying up front?
+Uh, and I think so it's the structuring of some of them that I think we have been a little bit more cautious on.
+Yeah.
+Um, I I do think it's a pretty interesting market opportunity.
+We've seen at least the ones that we've invested in have been very successful.
+Um, but we've passed on a lot more than than we've invested in.
+Yeah.
+Yeah.
+I'll say, I mean, some very smart people are building in this area.
+And we've backed a few of them at the early stage.
+Um, you know, and and very smart people have invested in the in this area.
+I think we have devoted more of our time and attention to what we would characterize as, you know, the disruptors to those industries, like with a blank sheet of paper.
+And so, you know, can we find the ones that will build natively with AI and, you know, disrupt the incumbent that's trying to apply AI to their business.
+We do have some of our more mature companies that were pre-AI companies who have been really effective at applying AI in their company.
+And so maybe that's a, you know, thesis proving fact.
+Uh, you know, one example is Navan, which is in the public markets.
+It's a pre AI company.
+Um, but definitively from a defensive standpoint, you know, AI will help them with cost and you know, make their business more efficient.
+And then from an offensive standpoint, it has the opportunity to really transform the way consumers or business users interact with their products.
+And so offensively can make their business much better.
+For incumbents, I always think about that as like the framing, like what's the defensive story, what's the offensive story?
+Um, you know, they're they're few and far between our biases, though, to just back the back the new thing, back the new founder that's got a totally fresh perspective on it.
+Um, and you know, by the way, when you do it with those folks, like they may be thinking more imaginatively around what the industry can become.
+And so it may be more open-ended uh as to what it can become.
+Again, there are exceptions.
+There are really smart people building in that area, but that's that's been the way we've approached it.
+Options income changes with volatility.
+This discussion examines adjusting how much of a portfolio gets covered calls when the premiums available to investors change.
+The past few months have been very volatile.
+There are a lot of premiums to be harvested in the options market.
+But if we look back just a year or two, the VIX was in the teens, there wasn't a whole lot of volatility.
+What does that do to funds where you're trying to generate income off of uh options and market volatility?
+No, it's a it's a good question.
+So for these products, we're usually rolling them at the end of the month.
+And our duration for meaning and how long till the next expiration on the calls we're writing is about seven or eight weeks.
+So when we're thinking about what kind of premium we could bring in by selling those calls, it's all based on volatility.
+And as you mentioned, of course, in 23, where we saw volatility come in a lot after being higher in 22 with the market sell up, you think about what kind of premiums can we bring in.
+And the way we structure these through these rules-based processes is we'll use SPYI as the example.
+When we're rolling that, volatility is telling us not only how far out of the money to sell calls, but on how much of the notional to sell.
+And that could vary every month.
+So when volatility is lower, we're going to be bringing those calls in a little, not writing at the money, but closer to the money, not as far out as we might if volatility was higher.
+And also on more of the notional.
+But when volatility moves up, we could write on less of the notional and write further out of the money.
+So when we do get those bounces and the market does correct and move higher, we're able to capture more of that upside.
+So it's a it's a kind of built into the rules on where volatility is, the rate of change of volatility, and a few other factors to decide on those different strikes, and of course, what kind of premium you're receiving.
+That's the daily rundown.
+Thanks for listening.

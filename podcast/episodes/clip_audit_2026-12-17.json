@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-17",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-17_20261217T210807Z_62624/clip_sources/8a31a79160f33fe0/01_What_a_put-spread_collar_actually_protects.mp3",
+      "source": "At The Money: Generating Income with ETF Options",
+      "start_time": 667.76,
+      "end_time": 795.16,
+      "topic": "What a put-spread collar actually protects"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-17_20261217T210807Z_62624/clip_sources/7c4912ffda439f6e/00_Concentration_not_logo_collecting_drives_growth-fu.mp3",
+      "source": "Why Venture Is Still Undersized | StepStone\u2019s Brian Borton",
+      "start_time": 658.16,
+      "end_time": 813.64,
+      "topic": "Concentration, not logo collecting, drives growth-fund returns"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-17_20261217T210807Z_62624/clip_sources/fabee1cffa3cc215/01_Why_GPU_prepayments_can_make_ownership_cheaper_tha.mp3",
+      "source": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "start_time": 1096.8,
+      "end_time": 1274.44,
+      "topic": "Why GPU prepayments can make ownership cheaper than renting"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-17_20261217T210807Z_62624/clip_sources/7e3cac7a14beb4d9/01_Pricing_the_cost_of_removing_harmful_acquisition_i.mp3",
+      "source": "Jocko Debrief 33: You Are The Biggest Obstacle to Yor Own Success. Matt Malone and Flynn Cochran",
+      "start_time": 3174.64,
+      "end_time": 3404.08,
+      "topic": "Pricing the cost of removing harmful acquisition incentives"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "fb72b706fd429032aea7355a13742d5699e1b42be62012279b317ded6517c249",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 1,
+      "source_id": "fabee1cffa3cc215f3c496be0cb19b1cff2cce1f2c3e972d5a0212308cbfbd4f",
+      "selector_episode_key": "|What a Major Compute Buyer Is Seeing in the Market Right Now|2026-12-17T09:00:00+00:00",
+      "credit": {
+        "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+        "podcast": "Odd Lots",
+        "link": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f2baaa70-2619-4ea0-8b0b-b5220152993f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+        "transcript_url": "",
+        "published": "2026-12-17T09:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/fabee1cffa3cc215/metadata.json",
+        "sha256": "eb106d9602b86753c7a3e4f19cdfa1d01d7062b20237b9ccf510cb31a1581bbb"
+      },
+      "original_clip": {
+        "path": "clip_sources/fabee1cffa3cc215/00_How_GPU_aggregation_turns_illiquid_capacity_into_o.mp3",
+        "sha256": "becc8466006600372be452fe5d1954470ed6ccd6081661c8427acf2f72714e3a"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 5,
+      "source_id": "7e3cac7a14beb4d960b2bf6050e46578eb343313a3d452bd07b5092c8e78992b",
+      "selector_episode_key": "|Jocko Debrief 33: You Are The Biggest Obstacle to Yor Own Success. Matt Malone and Flynn Cochran|2026-12-17T08:00:40+00:00",
+      "credit": {
+        "title": "Jocko Debrief 33: You Are The Biggest Obstacle to Yor Own Success. Matt Malone and Flynn Cochran",
+        "podcast": "Jocko Podcast",
+        "link": "http://jockopodcast.com",
+        "audio_url": "https://audio3.redcircle.com/episodes/d9b92d68-1251-41b4-913f-4c82a4d6a347/stream.mp3",
+        "transcript_url": "",
+        "published": "2026-12-17T08:00:40+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/7e3cac7a14beb4d9/metadata.json",
+        "sha256": "47ad1a207765c492c2d878460f61e6ae78fe07c916e7aaf460547acbd22c2159"
+      },
+      "original_clip": {
+        "path": "clip_sources/7e3cac7a14beb4d9/00_Distinguishing_operational_intent_from_arbitrary_p.mp3",
+        "sha256": "d7201ad1b406e6f2ad6ebd6e16fd17f5c8182133d0a59ab8daa9a7d535f88077"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 0,
+      "source_id": "7c4912ffda439f6e8268fcaa996f2b3aad79b1c8d6ded6a7baa0e02a199bb2c9",
+      "selector_episode_key": "|Why Venture Is Still Undersized | StepStone\u2019s Brian Borton|2026-12-17T16:45:07+00:00",
+      "credit": {
+        "title": "Why Venture Is Still Undersized | StepStone\u2019s Brian Borton",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/df8bf331-93b9-4c1d-be7a-1d25363ee11f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=df8bf331-93b9-4c1d-be7a-1d25363ee11f&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-17T16:45:07+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/7c4912ffda439f6e/metadata.json",
+        "sha256": "7f1050c451172de7dbc90335a1f972e8685c7044edbc5dce091b6055ce013ddd"
+      },
+      "original_clip": {
+        "path": "clip_sources/7c4912ffda439f6e/01_AI_roll-ups_versus_building_an_AI-native_disruptor.mp3",
+        "sha256": "9b04c59309de701b8f0dd87eff458e1b08b519cbd723c91f362917b9f6289166"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "8a31a79160f33fe0abdc05164d3510bef6c9bebe72cf1ab38e1aa57c36e6ff8d",
+      "selector_episode_key": "|At The Money: Generating Income with ETF Options|2026-12-16T21:16:05+00:00",
+      "credit": {
+        "title": "At The Money: Generating Income with ETF Options",
+        "podcast": "Masters in Business",
+        "link": "https://omny.fm/shows/masters-in-business/at-the-money-generating-income-with-etf-options",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/a6daea38-f835-4d76-b518-b522015b14e5/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+        "transcript_url": "",
+        "published": "2026-12-16T21:16:05+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/8a31a79160f33fe0/metadata.json",
+        "sha256": "65f74406356a4a2f74111bd7a09b2cf15e143a23b2f28331cf4f6efac508dcd9"
+      },
+      "original_clip": {
+        "path": "clip_sources/8a31a79160f33fe0/00_A_volatility-adaptive_covered-call_strategy.mp3",
+        "sha256": "51ae65f303b7e118ed16242615521007ca797c57e79b47c1c65bed4f736a8921"
+      }
+    }
+  ]
+}
