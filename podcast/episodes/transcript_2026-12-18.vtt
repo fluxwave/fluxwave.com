@@ -1,0 +1,777 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.000
+Today we're looking at AI's business economics from software subscriptions and data center construction to inflation and likeness rights.
+
+2
+00:00:08.000 --> 00:00:13.200
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:13.200 --> 00:00:17.280
+What makes specialized business software hard to replace with AI?
+
+4
+00:00:17.280 --> 00:00:25.200
+This discussion breaks down a massage studio spending and what its software provider actually keeps.
+
+5
+00:00:33.360 --> 00:00:43.360
+I'll tell you what that friendly local massage studio pays for a particular line item, and then say what the vertical SaaS business might get as net for that line item.
+
+6
+00:00:43.360 --> 00:00:53.440
+And we're netting out their operating expense where it's presented as a number to the business, but uh a large portion of the expense goes to some other entity.
+
+7
+00:00:53.440 --> 00:01:10.320
+So the software subscription itself might be $500 a month, and it might be sold on in probably an annual term at this level because it will probably require a sales representative, and that sales represent watts get paid, and that's much easier to do if you do annual subscriptions versus month to month.
+
+8
+00:01:10.320 --> 00:01:18.080
+But for a lot of these platforms, you could technically speaking just sign up on online on a month-to-month basis.
+
+9
+00:01:18.080 --> 00:01:20.880
+So we'll call it $500 a month.
+
+10
+00:01:20.880 --> 00:01:30.000
+The friendly local massage uh therapy place spends $6,000 a year, and 100% of that $6,000 goes to the vertical SaaS platform.
+
+11
+00:01:30.000 --> 00:01:33.920
+The payments business is extremely material here.
+
+12
+00:01:33.920 --> 00:01:46.080
+And so uh we said friendly local massage place does about 1.1 million dollars a year on credit cards, which means they'll pay about $35,000 for their payment processing expense.
+
+13
+00:01:46.080 --> 00:01:51.200
+Of that, the vast majority of it goes to banks in the form of interchange.
+
+14
+00:01:51.200 --> 00:02:00.120
+Uh and uh they will use much of that interchange because the typical customer of massage therapy is relatively high in socioeconomic status.
+
+15
+00:01:59.840 --> 00:02:06.280
+The majority of their interchange gets rebated to them as in the form of credit card rewards, probabilistically.
+
+16
+00:02:06.600 --> 00:02:14.040
+So some relatively small portion of the payments cost goes to uh the credit card networks, uh, Visa MasterCard, etc.
+
+17
+00:02:14.360 --> 00:02:26.760
+And uh some portion goes not to the vertical SaaS company, but whoever is providing services to the vertical SaaS company, like for example, my previous employer, Stripe, who does not uh endorse anything I say in my personal spaces.
+
+18
+00:02:26.760 --> 00:02:36.840
+And so when you net that out of the $35,000 in payments cost, uh, the vertical SaaS platform probably retains $9,000 of it as revenue.
+
+19
+00:02:36.840 --> 00:02:46.360
+So one of the things that vertical SaaS can do, uh similar to one of the things that uh franchises do historically is they can act as marketing platforms.
+
+20
+00:02:46.360 --> 00:02:57.960
+So a franchisee would typically uh have a contractual obligation to their franchise or uh to spend at least X dollars locally promoting the business.
+
+21
+00:02:57.960 --> 00:03:10.440
+Uh and they also have a marketing charge, uh which they uh give to the uh franchise manager and which the franchise manager uses to buy brand advertising nationwide or regionwide or similar.
+
+22
+00:03:10.440 --> 00:03:17.320
+For a vertical SaaS platform, you might not be paying that sort of uh marketing expense.
+
+23
+00:03:17.320 --> 00:03:19.960
+You might be getting referrals from the platform.
+
+24
+00:03:19.960 --> 00:03:33.560
+And since the platform has the ability to determine exactly when a referral uh turns into someone who has actually swiped the credit card at the shop, they might be uh charging you on a cost per action basis for that.
+
+25
+00:03:33.560 --> 00:03:42.520
+And so let's hypothetically say that the SaaS platform manages to send over eight paying customers a month to the massage therapy place.
+
+26
+00:03:42.520 --> 00:03:52.080
+That would be about $1,920 a year of uh revenue, of which 100% of that is uh revenue to the SaaS platform.
+
+27
+00:03:52.080 --> 00:03:55.680
+How do they get the customer they are sending to a shop?
+
+28
+00:03:55.680 --> 00:03:57.840
+There's a lot of ways to do it.
+
+29
+00:03:57.840 --> 00:04:03.920
+Uh you know, heavily encourage you to just install our consumer app on your phone, and then we will send you push notifications.
+
+30
+00:04:03.920 --> 00:04:20.960
+And so maybe when you are in a new location or doing a business trip, et cetera, et cetera, uh, we might uh give you suggestions of local places that you could possibly get a massage during this business trip, and then we'll charge that place $20 for sending uh them uh you know $100 or $120 of revenue.
+
+31
+00:04:20.960 --> 00:04:27.360
+And there might be additional uh extras incorporated into this uh uh SaaS business.
+
+32
+00:04:27.360 --> 00:04:31.840
+They could, for example, sell you telecommunication services, et cetera, et cetera.
+
+33
+00:04:31.840 --> 00:04:37.520
+Call those uh $100 a month, and of that $100 a month goes to the uh revenue of the business.
+
+34
+00:04:37.520 --> 00:05:05.280
+And so, as an annual total, the studio, the massage therapy place might pay $44,000, of which the SaaS company would retain $18,000, which is approximately finger to the wind, 3.8% of the total business's revenue from the studio perspective for the SaaS provider, or if you express it as revenue on the SaaS provider side, about 1.6% or so, with again the difference between those two is credit card interchange.
+
+35
+00:05:05.280 --> 00:05:09.440
+You know, it is an interesting calculation.
+
+36
+00:05:09.440 --> 00:05:31.880
+So the IBIDA margin that we calculated earlier is about 15.7 percent for you know, all of the risks of running in the business that is the friendly local massage therapy place, and then, you know, roughly one-tenth of that goes to the SaaS platform for having essentially none of the risks of running the massage therapy place.
+
+37
+00:05:29.840 --> 00:05:33.800
+They just have to keep the computers running.
+
+38
+00:05:34.040 --> 00:05:42.600
+And this is one of the reasons that vertical SaaS platforms are just such a an absurdly good business when you manage to do them at scale.
+
+39
+00:05:42.600 --> 00:05:46.520
+SASPOCLIPS and similar means to the contrary.
+
+40
+00:05:46.520 --> 00:06:02.360
+I continue to believe that uh despite AI being able to do many wonderful things, it feels extremely unlikely to me that uh friendly local massage place is going to say, actually, I really hate paying $45,000 a year per software for software.
+
+41
+00:06:02.360 --> 00:06:12.360
+I want to have one of my uh receptionists vibe code the entire software stack for this business, inclusive of its uh connections to financial services.
+
+42
+00:06:12.360 --> 00:06:21.640
+Um that seems like just an incredibly difficult way to live life, and uh not one of the risks that uh friendly local massage place wants to uh uh incur.
+
+43
+00:06:21.640 --> 00:06:44.840
+And so I predict that they will continue buying their software services from a specialized provider of software services uh versus buying them from one of the AI labs, who will probably never be able to justify getting into you know direct competition with the likes of mind body, even if they're able to justify getting into direct competition with the likes of, say, a pharmaceutical company is that similar.
+
+44
+00:06:44.840 --> 00:06:55.320
+I don't buy that the labs swallow the entirety of the economy, at least not while there are still humans doing worthwhile labor.
+
+45
+00:06:55.400 --> 00:06:58.520
+AI construction isn't one uniform bet.
+
+46
+00:06:58.520 --> 00:07:09.560
+This discussion examines why finishing existing data centers can remain attractive even as new projects slow and skilled tradespeople stay scarce.
+
+47
+00:07:09.880 --> 00:07:12.480
+Take construction companies, for example.
+
+48
+00:07:12.480 --> 00:07:18.560
+They're digging ditches, pouring cement, putting up walls, building iron, right?
+
+49
+00:07:18.800 --> 00:07:32.720
+Um, yes, there's a tremendous amount of business, and when you're talking with companies like that right now, um, you know, their biggest constraint is getting electricians and plumbers for HVAC units to cool uh data centers.
+
+50
+00:07:32.720 --> 00:07:36.560
+So that they're not seeing any slowdown near term.
+
+51
+00:07:36.560 --> 00:07:44.960
+I think the question people are having with companies like that is what is their book of business look like for 28 and 29.
+
+52
+00:07:44.960 --> 00:07:52.800
+As I think we started the interview here discussion, is we're looking at projects that are multi-year decisions.
+
+53
+00:07:52.800 --> 00:07:57.920
+And you get back to economics 101 and you say, what's a sunk cost?
+
+54
+00:07:57.920 --> 00:08:00.800
+And what's it going to cost me to bring this up?
+
+55
+00:08:00.800 --> 00:08:04.000
+And then what's the ROIC on that?
+
+56
+00:08:04.000 --> 00:08:16.240
+So, for example, if you built out a data center, but you haven't put the processing power in, everything else is in the data center, ready for the servers and racks to get in there.
+
+57
+00:08:16.240 --> 00:08:26.000
+The return on invested capital, because everything else is a sunk cost, really is how much does it cost to get this up and running in operation?
+
+58
+00:08:26.000 --> 00:08:28.240
+Are the decisions today?
+
+59
+00:08:28.240 --> 00:08:32.080
+Maybe we're not going to be greenfield or brownfield site.
+
+60
+00:08:32.080 --> 00:08:33.520
+That's going to slow.
+
+61
+00:08:33.520 --> 00:08:38.720
+And I think that's where investors are looking further out.
+
+62
+00:08:38.720 --> 00:08:45.840
+And on a historical basis, it's almost amazing they're looking this far out at this point to value companies today.
+
+63
+00:08:45.840 --> 00:08:58.080
+But it's understandable because you have terminal values that are generally in the outer years, and they're a lot a much bigger percentage of net present value of the share.
+
+64
+00:08:58.080 --> 00:09:02.920
+So it's understandable why there has been multiple compression.
+
+65
+00:09:03.080 --> 00:09:08.840
+You've also inserted a higher level of risk and uncertainty and volatility.
+
+66
+00:09:08.840 --> 00:09:17.800
+And I think investors want to be more certain that those returns and that business actually comes to fruition in those outer years.
+
+67
+00:09:17.800 --> 00:09:28.920
+But for what we see in 2027, I haven't seen a slowdown in talking with companies with semi-capital equipment build rates.
+
+68
+00:09:28.920 --> 00:09:49.000
+In the summertime, we were talking to veterans of semi-capital equipment companies that had said in their 30 to 40 years of industry experience, they had never seen this much visibility, which really was almost to 2028 in their entire career.
+
+69
+00:09:52.280 --> 00:10:00.920
+This commentary connects debt-funded construction with inflation pressures and the risk of slowing energy grid expansion.
+
+70
+00:10:00.920 --> 00:10:07.560
+Right now, countless tech companies are raising staggering amounts of debt to fund the build out of AI infrastructure.
+
+71
+00:10:07.560 --> 00:10:15.880
+And that means anyone else who wants to raise debt will have to pay a higher interest rate to compete for the money flowing endlessly into AI.
+
+72
+00:10:15.880 --> 00:10:19.000
+Is the Fed aware of all of this?
+
+73
+00:10:19.000 --> 00:10:20.120
+Absolutely.
+
+74
+00:10:20.120 --> 00:10:21.160
+Keep that in mind.
+
+75
+00:10:21.160 --> 00:10:26.440
+To make matters worse, the IMF says the economy is being pulled in two directions right now.
+
+76
+00:10:26.440 --> 00:10:31.240
+You've got the war making things more expensive by disrupting the flow of energy.
+
+77
+00:10:31.240 --> 00:10:37.400
+And the AI boom makes asset holders wealthier, which drives them to spend more.
+
+78
+00:10:37.400 --> 00:10:52.720
+That additional spending flows into the economy from the top of the K, which blunts what would otherwise likely be a slowdown in the economy due to contraction at the bottom of the K due to their sensitivity to higher energy prices.
+
+79
+00:10:52.720 --> 00:11:02.320
+At the October Fed meeting, however, Fed officials warned that AI investment could push demands for goods beyond what the productive economy can actually supply.
+
+80
+00:11:02.320 --> 00:11:08.800
+And anytime you have the same amount of money or more money chasing less things to buy, costs go up.
+
+81
+00:11:08.800 --> 00:11:10.880
+That's the very definition of inflation.
+
+82
+00:11:10.880 --> 00:11:17.360
+So higher energy costs plus higher rates in a normal economy would be enough to cool off inflation.
+
+83
+00:11:17.360 --> 00:11:19.360
+And the Fed would be right to hike.
+
+84
+00:11:19.360 --> 00:11:34.080
+But in our bizarro world economy, where a small number of people are making an absolute fortune off of the AI boom, inflation just keeps on a trucking, sitting out of reach of one of the major tools the Fed has, raising rates to chill everybody out.
+
+85
+00:11:34.080 --> 00:11:39.920
+Plus, all of those data centers that AI relies on need power more than we have.
+
+86
+00:11:39.920 --> 00:11:50.400
+And that's why the Lawrence Berkeley National Laboratory found that electricity prices increased in 2025, even after accounting for inflation.
+
+87
+00:11:50.400 --> 00:12:02.800
+When data center growth outpaces regional grids, already elevated energy prices from the Iran war are just going to go up even further, putting even more inflationary pressure on the spenders at the bottom of the K.
+
+88
+00:12:02.800 --> 00:12:06.640
+And despite the fact that the Fed is aware of this, they're still hiking.
+
+89
+00:12:06.640 --> 00:12:12.640
+So now ask yourself, which of these causes of inflation in the actual economy that we're living in?
+
+90
+00:12:12.640 --> 00:12:14.880
+Not the make-believe one, but the one that we're in.
+
+91
+00:12:14.880 --> 00:12:18.480
+Which of these things does a rate hike fix?
+
+92
+00:12:18.480 --> 00:12:19.600
+None of them.
+
+93
+00:12:19.600 --> 00:12:24.800
+In fairness to the Fed, if they hike hard enough, eventually everyone will stop spending.
+
+94
+00:12:24.800 --> 00:12:25.920
+But at what cost?
+
+95
+00:12:25.920 --> 00:12:26.960
+Driving the U.S.
+
+96
+00:12:27.040 --> 00:12:36.600
+and possibly the entire world into a recession to slow inflation is most likely a cure that will be worse than the disease, at least for the people at the bottom of the K.
+
+97
+00:12:36.600 --> 00:12:43.480
+And no matter what, a rate hike can't reopen the Strait of Hormuz and it can't increase the capacity of our energy grid.
+
+98
+00:12:43.480 --> 00:12:54.760
+In fact, rate hikes will likely slow the expansion of our energy grid at the exact moment that prices are going up, and China is massively expanding their own grid.
+
+99
+00:12:54.760 --> 00:13:01.320
+And as Warsh himself said just a few months ago, the Fed can't directly influence prices.
+
+100
+00:13:01.320 --> 00:13:08.200
+We cannot affect any individual price, whether it be oil prices, whether it be foodstuffs at the grocery store.
+
+101
+00:13:08.200 --> 00:13:10.120
+Here's the brutal reality.
+
+102
+00:13:15.640 --> 00:13:24.120
+And the hope when you make borrowing more expensive is that people in businesses will have less access to money and will therefore spend less.
+
+103
+00:13:24.120 --> 00:13:29.560
+And when that happens, you actually do end up with fewer dollars chasing the same amount of stuff to buy.
+
+104
+00:13:29.560 --> 00:13:33.080
+When they get that just right, inflation slows down.
+
+105
+00:13:33.080 --> 00:13:36.520
+But if they go too far, you end up in a recession.
+
+106
+00:13:36.520 --> 00:13:42.600
+Or if you do it to an economy to which it won't work, you've got a problem.
+
+107
+00:14:06.280 --> 00:14:07.080
+Oh, Val Kilmer.
+
+108
+00:14:07.080 --> 00:14:07.800
+Val Kilmer.
+
+109
+00:14:07.800 --> 00:14:08.520
+Yes.
+
+110
+00:14:08.520 --> 00:14:14.040
+They, with his blessing as he was dying, agreed to let them make a movie using his AI image.
+
+111
+00:14:14.200 --> 00:14:14.920
+I watched the trailer for it.
+
+112
+00:14:15.360 --> 00:14:18.320
+And I watched the trailer for it, and it was really compelling.
+
+113
+00:14:18.320 --> 00:14:31.520
+And again, you know, somebody came to me two years ago, a smart guy, great entrepreneur, and he said, I want to raise a fund to buy the image and likeness rights to dead Hollywood stars, right?
+
+114
+00:14:31.520 --> 00:14:35.360
+Why not create a diehard with Bruce Willis and Marilyn Monroe?
+
+115
+00:14:35.360 --> 00:14:35.760
+Right?
+
+116
+00:14:35.760 --> 00:14:36.960
+Easy, can be done.
+
+117
+00:14:36.960 --> 00:14:37.840
+Get the right script.
+
+118
+00:14:38.160 --> 00:14:40.080
+Somebody owns the diehard rights.
+
+119
+00:14:40.080 --> 00:14:42.160
+Making nilly, what is her name?
+
+120
+00:14:42.160 --> 00:14:44.880
+Tilly Norwood, some fictitious AI star is all nonsense.
+
+121
+00:14:45.040 --> 00:14:46.240
+You don't talk about that.
+
+122
+00:14:46.240 --> 00:14:47.920
+That's all garbage, right?
+
+123
+00:14:48.160 --> 00:14:57.920
+You know, there is a long, there is a lot that's gonna be done in music and in film and in television around AI that is, but I think actually it's gonna grow the pie.
+
+124
+00:14:57.920 --> 00:14:58.480
+You do?
+
+125
+00:14:58.480 --> 00:14:58.880
+Yes.
+
+126
+00:14:58.880 --> 00:15:05.760
+I would argue that all these AI music things that are being created, Clay, Udio, et cetera, et cetera, stability, they're gonna grow the pie.
+
+127
+00:15:05.760 --> 00:15:19.600
+They're gonna buy how grow the pie because you're gonna say, I want to do it, I wanna, I'm gonna, you're gonna go on AI and say, I love my dog, and I want to do an AI song in the Johnny Cash style, and you're gonna need to have licensed.
+
+128
+00:15:19.760 --> 00:15:23.440
+So you do need a license to get the in the style of Johnny Cash.
+
+129
+00:15:23.520 --> 00:15:24.720
+In the style of Johnny Cash, you're gonna be.
+
+130
+00:15:24.880 --> 00:15:26.880
+Because currently that's the gray area.
+
+131
+00:15:26.880 --> 00:15:34.160
+I think that will all get sorted out and people will do the right kinds of deals, just as they've done across the history of music streaming.
+
+132
+00:15:34.160 --> 00:15:40.800
+They started with it started with wild crazy, anything goes, and then any everybody ended up cutting the deals.
+
+133
+00:15:40.800 --> 00:15:46.720
+In that sense, all the AI guys, if you're Udio and you're clay and you're all these AI instability, you've got deals with Universal.
+
+134
+00:15:46.720 --> 00:15:47.680
+You got deals with Warner.
+
+135
+00:15:47.680 --> 00:15:51.080
+You're gonna get your deals with Sony, you're gonna get your deals with the majors, and you're gonna get those.
+
+136
+00:15:51.120 --> 00:15:52.520
+Like film and TV, it'll be the same.
+
+137
+00:15:52.640 --> 00:15:53.840
+In film and TV, it'll be the same.
+
+138
+00:15:54.080 --> 00:16:03.640
+I want to, I want to watch Die Hard, but instead of Bruce Willis, can you make it with Antonio Banderas and you know Hans Gruber is played by Marilyn Monroe?
+
+139
+00:15:59.680 --> 00:16:07.560
+And that and there will be a cottage industry of the city.
+
+140
+00:16:03.960 --> 00:16:04.200
+Correct.
+
+141
+00:16:07.720 --> 00:16:08.840
+And there'll be a cottage industry.
+
+142
+00:16:08.840 --> 00:16:12.440
+Is it going to be a major theatrical release in 3,000 screens?
+
+143
+00:16:12.440 --> 00:16:13.640
+Maybe, maybe not.
+
+144
+00:16:13.640 --> 00:16:14.360
+Probably not.
+
+145
+00:16:14.360 --> 00:16:20.280
+But is there going to be a market for it on Paramount Plus, HBO Plus, whatever that Skydance Plus, whatever it's called?
+
+146
+00:16:20.280 --> 00:16:20.920
+Yes.
+
+147
+00:16:20.920 --> 00:16:22.600
+But in terms of the money coming into the right.
+
+148
+00:16:23.880 --> 00:16:30.440
+Will it make the person who owns that diehard, all the other diehards, will it get people to go back and watch those old diehards again?
+
+149
+00:16:30.440 --> 00:16:30.920
+Yes.
+
+150
+00:16:30.920 --> 00:16:32.840
+And make that more successful, of course.
+
+151
+00:16:32.840 --> 00:16:41.800
+But will there, in terms of the money coming into the market right now and the deal business, is there an influx of money into these small AI studios?
+
+152
+00:16:41.800 --> 00:16:50.040
+Is it a gold rush like it seems there's a gold rush and there's too many of them, and they as I haven't seen anybody that's created a differentiated product to be again to be perfectly blunt.
+
+153
+00:16:50.200 --> 00:17:01.160
+Um and I think the key to success is the guy who has that those Val Kilmer AI rights is gonna be more successful than the 18 guys who got a set of AI tools because everybody can do that.
+
+154
+00:17:01.160 --> 00:17:06.200
+I mean, if you look, for example, uh, and again, and it just again, an interesting story.
+
+155
+00:17:06.200 --> 00:17:13.960
+Enon, when he was at Mattel, did a deal with Sora, which was an open AI subsidiary to basically do my villain of the year for last year.
+
+156
+00:17:13.960 --> 00:17:27.000
+And then if you then saw one of Bob Iger's last acts was to do a similar deal with Sora, one and a and and Disney was gonna invest a billion dollars into OpenAI, God bless, for 0.01% of the company.
+
+157
+00:17:27.000 --> 00:17:33.160
+Three months later, OpenAI announces Sora was a disaster, they were never gonna make money, and they shut the whole thing down.
+
+158
+00:17:33.160 --> 00:17:37.880
+The fact is, these generative AI is by and large going to be a commodity.
+
+159
+00:17:37.880 --> 00:17:42.040
+I don't think anything is gonna make it just one distinctive or win over the other.
+
+160
+00:17:42.040 --> 00:17:43.720
+So IP is the differentiator.
+
+161
+00:17:43.720 --> 00:17:45.760
+IP, like just like with regular content.
+
+162
+00:17:44.920 --> 00:17:51.760
+Of course.
+
+163
+00:17:45.760 --> 00:17:47.600
+Like everything else, IP is the differentiator.
+
+164
+00:17:47.760 --> 00:17:51.520
+Because Sora sucked after you couldn't use Family Guy and Wednesday Adams.
+
+165
+00:17:52.480 --> 00:17:53.200
+Of course.
+
+166
+00:17:53.200 --> 00:17:56.960
+AI to me is like VR or whatever it is.
+
+167
+00:17:56.960 --> 00:17:57.680
+It's a tool.
+
+168
+00:17:57.680 --> 00:18:02.000
+It's a valuable tool, but it's a tool to make IP more successful and more valuable.
+
+169
+00:18:02.000 --> 00:18:07.120
+I don't understand and know all these people who invest in anthropic and this thing and claw.
+
+170
+00:18:07.120 --> 00:18:09.680
+I don't even use them, by the way, I never use AI.
+
+171
+00:18:09.680 --> 00:18:16.400
+You know, who open AI, Claude and whether they're worth 10 trillion or 100 gazillion trillion, I have no idea.
+
+172
+00:18:16.400 --> 00:18:18.480
+But AI is a valuable tool.
+
+173
+00:18:18.480 --> 00:18:22.480
+There's bit there are use cases where people can make money with AI.
+
+174
+00:18:22.480 --> 00:18:28.400
+Film and television and music is an area, and games is where we're seeing it in my world.
+
+175
+00:18:28.400 --> 00:18:33.280
+And it's a material contributor to reducing cost, making content more accessible.
+
+176
+00:18:33.280 --> 00:18:35.280
+What matters is the IP.
+
+177
+00:18:35.680 --> 00:18:47.520
+Andor you're going to see an element where, in the same way that YouTube allowed people to create their own videos and upload them and make economics from them, you're going to see people creating game AI games.
+
+178
+00:18:47.520 --> 00:18:52.640
+What took three months of people sitting on computers and knowing how to program a game.
+
+179
+00:18:52.640 --> 00:18:59.040
+Now I can say, Oh, I'm going to come up with a game where Matt Bellanie chases a bunch of Hollywood executives around begging for their time.
+
+180
+00:18:59.040 --> 00:19:01.360
+And how many Hollywood executives can he catch?
+
+181
+00:19:01.360 --> 00:19:04.720
+And it's a it'll be a funny little playing funny little game, and you put a monitor.
+
+182
+00:19:06.240 --> 00:19:07.520
+I get what you're saying.
+
+183
+00:19:07.520 --> 00:19:17.120
+That if the tools become ubiquitous and the content floods all of these streaming services, that you're looking for differentiators when you're looking at what to invest in.
+
+184
+00:19:17.120 --> 00:19:17.600
+Yes.
+
+185
+00:19:17.600 --> 00:19:18.160
+Right?
+
+186
+00:19:18.160 --> 00:19:20.160
+Because there's a ton of these companies out there.
+
+187
+00:19:20.160 --> 00:19:23.520
+They're all kind of doing the same thing, trying to get attention.
+
+188
+00:19:23.520 --> 00:19:29.280
+Some will shake out and maybe there'll be consolidation, but ultimately they, these are tools.
+
+189
+00:19:29.280 --> 00:19:33.880
+And the tools need to be put to use in something that can feel differentiated.
+
+190
+00:19:34.200 --> 00:19:37.320
+So talent and IP are still what matters.
+
+191
+00:19:37.320 --> 00:19:38.360
+Yes.
+
+192
+00:19:38.360 --> 00:19:41.720
+Library, talent, IP, and again, image and likeness.
+
+193
+00:19:43.960 --> 00:19:45.640
+That's the daily rundown.
+
+194
+00:19:45.640 --> 00:19:47.160
+Thanks for listening.

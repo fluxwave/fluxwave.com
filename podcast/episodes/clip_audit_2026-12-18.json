@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-18_20261218T210524Z_43376/clip_sources/e014d72ef78432cd/00_How_AI_memory_demand_raises_PC_costsand_creates_a.mp3",
+      "source": "This Fund Manager Visited 100+ Companies. What He Saw Tells a Different Story About AI",
+      "start_time": 1577.84,
+      "end_time": 1718.48,
+      "topic": "How AI memory demand raises PC costs\u2014and creates a semiconductor equipment opportunity"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-18_20261218T210524Z_43376/clip_sources/78b5bd82874eca6a/01_Subscription_breakage_creates_cash_today_and_liabi.mp3",
+      "source": "The microeconomics of Main Street",
+      "start_time": 2600.16,
+      "end_time": 2815.76,
+      "topic": "Subscription breakage creates cash today and liabilities at exit"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-18_20261218T210524Z_43376/clip_sources/32985300d49dd5a8/01_Why_public_debt_changes_the_transmission_of_rate_h.mp3",
+      "source": "The Fed Knows This Rate Hike Will Backfire. Here's Why They're Doing It Anyway.",
+      "start_time": 1496.96,
+      "end_time": 1596.2,
+      "topic": "Why public debt changes the transmission of rate hikes"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "850c2a1699bc64ec65c01b8fcbf9e4ce7e8f3eeb0e6a3297cc1be857bed92758",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 3,
+      "source_id": "78b5bd82874eca6a7416aa474897fef2bc9773a1d64b7abaab6dc21703a3616c",
+      "selector_episode_key": "|The microeconomics of Main Street|2026-12-18T01:45:00-08:00",
+      "credit": {
+        "title": "The microeconomics of Main Street",
+        "podcast": "Complex Systems with Patrick McKenzie (patio11)",
+        "link": "https://www.complexsystemspodcast.com/the-microeconomics-of-main-street/",
+        "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/media.transistor.fm/5dc8aa1c/773090de.mp3",
+        "transcript_url": "",
+        "published": "2026-12-18T01:45:00-08:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/78b5bd82874eca6a/metadata.json",
+        "sha256": "2a43d7111a658cbb3dc643db8b5e8a60ddf45bd8acac6a12f9c8606f85dceaa2"
+      },
+      "original_clip": {
+        "path": "clip_sources/78b5bd82874eca6a/00_Vertical_SaaS_economics_and_why_AI-generated_repla.mp3",
+        "sha256": "24729ead6027cd894a963bfc19544892ec850edc5bfee32ab10f21f65ebab47b"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 2,
+      "source_id": "e014d72ef78432cdc5b5b5d16508d34feb9848520e08e2d0564ce251551d5858",
+      "selector_episode_key": "|This Fund Manager Visited 100+ Companies. What He Saw Tells a Different Story About AI|2026-12-17T21:52:13+00:00",
+      "credit": {
+        "title": "This Fund Manager Visited 100+ Companies. What He Saw Tells a Different Story About AI",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/This-Fund-Manager-Visited-100-Companies--What-He-Saw-Tells-a-Different-Story-About-AI-e3uftt8",
+        "audio_url": "https://traffic.megaphone.fm/APO3772499268.mp3",
+        "transcript_url": "",
+        "published": "2026-12-17T21:52:13+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/e014d72ef78432cd/metadata.json",
+        "sha256": "b573788e81a98e88dccf8ffcdc541308488eef847c8bc5550a8243ccb73e41ec"
+      },
+      "original_clip": {
+        "path": "clip_sources/e014d72ef78432cd/01_Why_finishing_existing_data_centers_can_remain_att.mp3",
+        "sha256": "5c9692fd89308f48b8b5686e5b097fdf9f699f4c35d2d6953d8a2eac194d1ef7"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 6,
+      "source_id": "32985300d49dd5a8315f1278c76f5150d9dd7e73cac62650b7e674d7e7becd65",
+      "selector_episode_key": "|The Fed Knows This Rate Hike Will Backfire. Here's Why They're Doing It Anyway.|2026-12-17T09:00:00+00:00",
+      "credit": {
+        "title": "The Fed Knows This Rate Hike Will Backfire. Here's Why They're Doing It Anyway.",
+        "podcast": "Tom Bilyeu's Impact Theory",
+        "link": "",
+        "audio_url": "https://pscrb.fm/rss/p/pdrl.fm/02d1c6/tracking.swap.fm/track/2TbQRMLORjx6LKLZ4L5i/mgln.ai/e/1047/pfx.veritonicmetrics.com/quj9/s.gum.fm/s-5e30860bfeb6de005a728351/rss.art19.com/episodes/26a9dfd6-dfd1-417c-bd86-61249787ca1f.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-17T09:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/32985300d49dd5a8/metadata.json",
+        "sha256": "e8c5474bdf5acf97b94b2b86ad85482bc4496cecc3a7b6cc679030090be46ea5"
+      },
+      "original_clip": {
+        "path": "clip_sources/32985300d49dd5a8/00_How_the_AI_boom_can_complicate_inflation_control.mp3",
+        "sha256": "08223566b45b33f7f5842403db6380615e3d64eb5df4e8a6a1cd8f149d93108f"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 5,
+      "source_id": "00de60f7210e6b5e34aa018210ae05c89f2dac60c257dd2ad5f1e90c5ed4bd95",
+      "selector_episode_key": "|A Top Dealmaker's Media M&A Predictions for 2027 (Part 2)|2026-12-17T09:00:00+00:00",
+      "credit": {
+        "title": "A Top Dealmaker's Media M&A Predictions for 2027 (Part 2)",
+        "podcast": "The Town with Matthew Belloni",
+        "link": "",
+        "audio_url": "https://traffic.megaphone.fm/GLT9852792440.mp3",
+        "transcript_url": "",
+        "published": "2026-12-17T09:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/00de60f7210e6b5e/metadata.json",
+        "sha256": "11333718ea9bb669d24b21414dfa79624337bc3c79a34501979974defadae67d"
+      },
+      "original_clip": {
+        "path": "clip_sources/00de60f7210e6b5e/00_Why_likeness_rights_and_IP_may_capture_more_value.mp3",
+        "sha256": "197b65a616ca4e2e6b67c275998ede4a0378ea14f51632a684deb2b774c64d1b"
+      }
+    }
+  ]
+}
