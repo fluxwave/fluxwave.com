@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-20",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-20_20261220T210410Z_94044/clip_sources/c1651c58bdf7dea3/01_AI_expands_job_boundaries_without_necessarily_shri.mp3",
+      "source": "The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+      "start_time": 1374.16,
+      "end_time": 1549.68,
+      "topic": "AI expands job boundaries without necessarily shrinking firms"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-20_20261220T210410Z_94044/clip_sources/4292e13054b4f6f2/01_Why_a_housing_recession_no_longer_necessarily_sink.mp3",
+      "source": "Earnings Grew 30%. Stocks Went Nowhere | Ben Carlson on the Strangest Market Stats of 2026",
+      "start_time": 230.32,
+      "end_time": 428.44,
+      "topic": "Why a housing recession no longer necessarily sinks the economy"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-20_20261220T210410Z_94044/clip_sources/b9598853f0446425/01_How_weather_narratives_create_an_overpriced_commod.mp3",
+      "source": "Judy Ganes on the Cocoa Crash, El Ni\u00f1o and Why Weather Beats Currencies | #662",
+      "start_time": 539.84,
+      "end_time": 726.72,
+      "topic": "How weather narratives create an overpriced commodity risk premium"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "5001e496d2bc19e264fdf989bf78bdd112d22bd6cb3f6b539b6ba518b7470df5",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 1,
+      "source_id": "4292e13054b4f6f22bc74f44be12800d35604621e73ecfc76f48d23bfa507b7f",
+      "selector_episode_key": "|Earnings Grew 30%. Stocks Went Nowhere | Ben Carlson on the Strangest Market Stats of 2026|2026-12-20T12:14:15+00:00",
+      "credit": {
+        "title": "Earnings Grew 30%. Stocks Went Nowhere | Ben Carlson on the Strangest Market Stats of 2026",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Earnings-Grew-30--Stocks-Went-Nowhere--Ben-Carlson-on-the-Strangest-Market-Stats-of-2026-e3ul646",
+        "audio_url": "https://traffic.megaphone.fm/APO6039667556.mp3",
+        "transcript_url": "",
+        "published": "2026-12-20T12:14:15+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/4292e13054b4f6f2/metadata.json",
+        "sha256": "2e2f62a7ce664602e30c781dadc0bb270ffb81e0810b1cadb785a69e270fbfed"
+      },
+      "original_clip": {
+        "path": "clip_sources/4292e13054b4f6f2/00_Claude_accelerates_investment_research_without_rep.mp3",
+        "sha256": "058c55f6ee6c1d301a78c900b81c4c848d63d2bdf2419166b901bffd4476f9f5"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 2,
+      "source_id": "b9598853f0446425fb6163bb6c4ad76d3cd4249b8c0a369b19eedb06b63a179b",
+      "selector_episode_key": "|Judy Ganes on the Cocoa Crash, El Ni\u00f1o and Why Weather Beats Currencies | #662|2026-12-18T09:30:00+00:00",
+      "credit": {
+        "title": "Judy Ganes on the Cocoa Crash, El Ni\u00f1o and Why Weather Beats Currencies | #662",
+        "podcast": "The Meb Faber Show - Better Investing",
+        "link": "",
+        "audio_url": "https://traffic.megaphone.fm/TIFM2594358077.mp3",
+        "transcript_url": "",
+        "published": "2026-12-18T09:30:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/b9598853f0446425/metadata.json",
+        "sha256": "6c9f2e48c5a74357ca028af0c21f41c4359664b516973e66c750b159398d8b86"
+      },
+      "original_clip": {
+        "path": "clip_sources/b9598853f0446425/00_Why_cocoas_price_spike_destroyed_demand_before_sup.mp3",
+        "sha256": "5cd83137035685e0aa2c6b0027b0883dbcfc2998c365d1bf3c11c206dc5922e1"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 0,
+      "source_id": "c1651c58bdf7dea3780fc9b24ef738c610f48fdb748ea3920054374e7997fb4b",
+      "selector_episode_key": "|The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji|2026-12-20T19:23:43+00:00",
+      "credit": {
+        "title": "The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-20T19:23:43+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/c1651c58bdf7dea3/metadata.json",
+        "sha256": "4da96081cbe8ca22d88de88030f42e0807e299ef22ccb3f788914ec62ee9ba23"
+      },
+      "original_clip": {
+        "path": "clip_sources/c1651c58bdf7dea3/00_What_distinguishes_frontier_AI_adopters.mp3",
+        "sha256": "6e9012c7bb4284fcbfecb7b6a19de26f6900cf133a224ad27472bac40492f147"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "b1240afe1f2fc36633d0117fab34512ac7e770e8ce4739b0d1540bba949b34b4",
+      "selector_episode_key": "|Suno\u2019s CEO Mikey Shulman and DJ Jazzy Jeff on the future of music|2026-12-19T10:00:00+00:00",
+      "credit": {
+        "title": "Suno\u2019s CEO Mikey Shulman and DJ Jazzy Jeff on the future of music",
+        "podcast": "Masters of Scale",
+        "link": "",
+        "audio_url": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/06eece87-34c2-41f2-ba9d-80881393a846.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-19T10:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/b1240afe1f2fc366/metadata.json",
+        "sha256": "8b2c5c856fa9c2d4b6b5fb63a6f5b2c83218629c245d4153ab48679c1cc06998"
+      },
+      "original_clip": {
+        "path": "clip_sources/b1240afe1f2fc366/00_Sunos_paired_outputs_turn_user_choices_into_reinfo.mp3",
+        "sha256": "47e9655c141d3d0ecc343c8d6f3f4eff45c704d7a71e8e2e7db10cd5e2c968ec"
+      }
+    }
+  ]
+}
