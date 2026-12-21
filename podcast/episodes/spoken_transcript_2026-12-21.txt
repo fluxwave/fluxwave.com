@@ -1,0 +1,283 @@
+Today we explore how AI agents fit into daily life.
+Then how steel allocations revealed power inside the Nazi economy.
+Source credits and links are in the chapters and show notes.
+Why didn't early assistants change our habits?
+This discussion asks how to measure agent usefulness when more conversation doesn't necessarily mean more value.
+Talking about AI, I want to bring it over to the other big part of AI, which is agents and assistance.
+And I know, you know, you were at Google very early working on Google Assistant.
+I used to remember coming to visit your office occasionally, and we would talk about what you're doing.
+And yeah, I got to work on Siri for a few years myself.
+And I feel like those were so early and close to right, and we never quite hit the mark.
+Like what then all of a sudden Chat TV comes out, and you're like, oh, that feels like it.
+Like what went through your head?
+And looking back, like, what do you think we could have done differently?
+And what do people really want?
+Yeah, look, uh, clearly there was a lot of introspection as I saw product like ChatGPT coming out and seeing the things that I think we got right, and also the things that either we missed or or the technology wasn't there for us, right?
+Uh I think that as we were building a Google assistant in the early days, we you probably probably hid the limits of what statistical models could do for you.
+And you know, transformers were in development.
+I mean, uh, we should have adopted it sooner.
+I would have said that.
+But the reality is that um we were building on we were building on on top of a technology that our entire goal was can we understand what you're saying?
+Can we parse an intent from what you're saying?
+And can we fulfill that intent?
+That wasn't the workflow, right?
+And to fulfill that intent, sometimes you needed to connect with other partners in the ecosystem and so forth.
+I think that that model in general, we got it right.
+It was more what was the underlying tech supported it.
+The second part, I think, look, I think that we um anchored or or over-indexed it in voice at the time because the speaker devices were a thing for the home.
+It's not to say voice is super useful.
+I talk to the assistant all the time in the car or when I'm walking.
+But the reality is that there are a lot of scenarios where typing is a lot easier and better.
+We had the ability to type, but but we really over-indexed uh on voice.
+I think that's something that we could have seen better.
+I think it's funny.
+I think that by being at Google at the time, I felt that information was a solved problem.
+Uh and so we went straight to actions, which is not a bad thing.
+I mean, a lot of the pro I think that actions is where the action is.
+Yeah.
+But but the reality is that we I don't think we double down on is there a lot more than you can do in information.
+And the one that we completely didn't see, and probably this is because of what we could do with the model, the whole generation track of can you generate image, can you generate images, documents, videos, code?
+We skipped that.
+We went straight to can I fulfill an action?
+Now, where I think we got it right, and it's similar to what you're seeing today, is our position was we want to build a product that gives you time back.
+I remember our our mantra was the Google Assistant is the best way to get things done so that you can have more time to the things that you want to do.
+And and that I think resonates probably with most of the companies today.
+And we talked about that a lot with Siri too.
+Yeah.
+Then we added things, you know, our operating principles where it needs to understand you, it needs to be agentic, it needs to be proactive, it needs to have memory, uh, it needs to be trustworthy, it needs to be able to fulfill.
+Again, I don't think those things are very different right now.
+Uh, it's just that probably we were not as reliable as we needed to be.
+We haven't even come up with a uh Northstone metric because at the time people were measuring uh the product based on the number of queries.
+But queries, look, if you really want to measure the success of the product, you say, how much time is it giving you back?
+How much money is it giving you back?
+It's a little bit hard to get to that metric.
+You can do it by proxy sometime.
+So then we went and say, can we measure the number of times that when you issue a query, you get a satisfying response or action?
+And even today, I hope that they're doing that because I even today, the fact that I interact multi-churn 10 times doesn't necessarily mean that I got to the answer I want.
+And and that's at the end of the day, that's the value that the product is delivering.
+Is it fulfilling for you?
+Is it getting to the answer for you?
+And then the golden path is always easy.
+Yeah.
+Uh think about a dinner reservation at seven o'clock in your favorite restaurant for two.
+What happens if they come back and say, well, we have it at 745?
+What what should the assistant do?
+Should he call you back, text you, and tell you, which is what we're seeing these days, and say, hey, would you take the 745 or should we look for another restaurant?
+So look, again, I think we got a few things right.
+I think we got a bunch of things wrong.
+I think that seeing the technology play out, it's amazing.
+And seeing how different companies are building on those initial ideas of getting things done is is super validating.
+Yeah, I mean, I think you were predicting a lot of the stuff that we're used to with agents.
+I remember there was a blog post, I think they even put out with the assistant booking your rental car, using all the information in your Gmail about a trip.
+And, you know, I guess it was in some ways, maybe it was a technology challenge, but were we just overselling things?
+Like, so how do you think about that as a product builder now?
+Yeah, look, I think you always have to do a little bit of that, right?
+Like sell what's there, sell the promise.
+You you you gotta be, you know, real about what the product can really do, but you also wanna sell the vision of where the product is and the technology is going.
+And and look, again, what we realized with the assistant, going back to measuring, was that the higher the success rate of the assistant, the more you would use the feature.
+Yeah.
+It's funny, of course, that led to very basic features being used, like setting an alarm, uh, turning off the lights, playing music, volume up, volume down, some basic questions, right?
+Uh, the things where the assistant, the error rate became higher, you stopped using, right?
+And and when you give someone a product that says he can do anything and everything, people very quickly test the boundaries of that product, right?
+And we saw that.
+So, look, with this technology, again, we were looking at the screen, we were reading where the text boxes were, and trying because kind of like the uh operator type model, and saying, okay, if you need to insert something here, do we have the information, then we can insert it for you.
+If we don't have it, can we prompt you to do it?
+That wasn't as fast and as productive as doing everything behind, you know, through APIs and communication of either agents or agent on a website and getting it done.
+So it was good, but it was not good enough to change a habit.
+From help remembering Hebrew vocabulary to spotting an accountant's error, this discussion explores personal software's shift from requested apps toward proactive assistance.
+I'm trying to learn Hebrew.
+So I just went to AI.
+I didn't say, design me a set of flashcards the way I think, you know, make me something like Quizlet, but better.
+Uh I said to AI, I'm having trouble remembering the words that I'm reading in the book I'm reading in Hebrew, and it's frustrating.
+Uh I look up a word, and then three months, three pages later I look it up again, and I still for can't remember it.
+And it responds, well, of course you can't.
+That never works.
+Yeah, no kidding.
+And it just proceeded to build me the finest vocabulary acquisition app.
+Not only is it fabulous, not only is my reading comprehension gone through the roof in the six weeks or so I've been using it.
+I can change anything I want instantly through this vibe coding strategy.
+I just say, you know, I don't like the speed that when you read it to me, it's too fast.
+Okay, I'll slow it down.
+Uh in fact, it doesn't just slow it down.
+It gives me a slider.
+I can make it as fast or slow as I want.
+And then I say it's still too fast, but I'm going to stick with this.
+So could you break it up into phrases when you read me a sentence?
+Oh, okay.
+Can you break it up in phrases and give me the English?
+Yeah, okay.
+You know, there's some words you use in the sentence, which I really like because it's an advanced sentence, not some uh Jack and Jill thing.
+Uh, but I don't know all the words.
+So could you read me before you start the sentence what the new words are that I might not know?
+Could you guess at that?
+And then tell me what the I mean, it's on it's an extra.
+It's not the only one I built.
+I built so many, so many, a few apps that changed my life.
+I mean, they're so spectacularly good.
+And I feel like it's a secret.
+So if you have a problem out there, folks, you're trying to fix in your personal life, maybe not serious, you know, mental health issues, but things that are frustrating you, just tell tell Claude, tell you what, ask it what to do to fix it.
+Don't you don't have to learn, you know, what other apps are doing that it wants that you want it to be like, but not too like.
+Just tell it, and it makes incredible things.
+Yeah, and and you know, we're using Claude here, but you could get the same thing out of you know, out of Google's models and attached GPT's models, they all do the same kind of thing here now.
+And I agree.
+I mean, but I mean, there's some profound implications there, right?
+Code lets the AI build anything you want for you.
+When I was talking about the academic papers I was having, they what the what is the AI doing behind the scenes?
+It's all vibe coding, right?
+It is uh writing code to download research, it's writing code to do analysis of the research, it's writing code to show me what the images look like and to change like incredible things.
+And you know, building software packages, I've been building software packages I've been wanting for years to do like both dumb things.
+I've I've always done game design.
+I'm generating hundreds of games every, you know, every year, like experiments for things, teaching tools.
+You know, and by the way, this is also happening for serious software.
+People are a hundred times more productive.
+I'm regularly talking to companies that are having this issue, which is like one coder is doing the work that 300 people were doing before, and they don't know what to do about that.
+So I both I think you'd be amazed at your new capabilities with AI as as Russ is sort of talking about here.
+I think that that's a really valuable thing to be doing, and you should just experiment with it.
+And then and even the step you're doing, you can go one step further, which is what can you create for me that would help me given all our discussions that we've had is a completely reasonable prompt to give the AI.
+Yeah.
+I mean, I hate doing taxes.
+So I said, you know, I hate doing taxes.
+And I do, I start from scratch every year, which is insanely stupid because I don't like organizing it.
+Help me organize it.
+It's it's great.
+So much better than what I did before.
+I mean, you know, and by the way, as so one of the things we're still talking about is a world where AI is reactive, right?
+Where you have to ask it to help me do taxes.
+We are now starting to get to a place where you know I have a bunch of personal agents from different companies running.
+And not only did you know, when I actually sent out my most recent tax form, right?
+Or got from my, you know, I work with an accountant, right?
+And I got it actually put it actually, without me asking, had read the PDF from the accountant and spotted an error the accountant made and spotted a couple opportunities and said, I've drafted an email from you for to the accountant pointing out this concern.
+Do you want me to send it for you?
+Right.
+Now we're moving past I'm asking the AI, help me with my taxes, to the AI's reading everything I'm doing.
+And you know, is my companion sitting on my shoulder?
+You know, and and like, you know, on one hand, that's obviously much better.
+On the other hand, you can see the walls start to change, right?
+From I want this software to I see you're trying to learn a new language.
+I built a cool tool for you to help you do this.
+Yeah.
+Uh, you know, to um, well, actually, I've adjusted the tool because you're, you know, to to make it better for you.
+And like, you know, I don't know.
+There's an interesting sort of progression here that that I see occurring.
+Supervising coding agents can become its own workload.
+This discussion explores moving beyond cloud code terminal tabs toward coordinating multiple projects.
+I think for terminal tabs for me, it was six.
+Six.
+I think this was a product design problem, to be to be honest.
+For for a while, what happened was so so we we launched quad code, it runs in the terminal, it's a quad that you talk to, and back then the model wasn't very good, so you had to really be there.
+You had to really talk to it and be in that conversation.
+And as the model got better, what people naturally started to do is okay, you're waiting for the model to work.
+So you start a second quad.
+And then oh, you're waiting for that one to work.
+So you start a third quad.
+And you just like keep starting these quads.
+And then at some point you kind of like launch the maximum number of quads because by the time you start the sixth one, the first one needs your attention, and so you go back.
+And I think we accidentally designed this product experience where it feels like TikTok or something.
+Your attention is fragmented.
+It's like scrolling through a feed.
+It's like context, okay, new context.
+Uh, what was that about again?
+Oh, right, it's this.
+Here here's the thing that quad needs.
+Uh well what was the other one?
+Okay.
+And then you kind of keep going back through all this context and it's just very fragmented and it honestly feels bad.
+So this is a place where I think projects are one of the answers.
+Tag is another one of the answers.
+And there there's a lot of ideas we're thinking about in the space about how to reduce this attention fragmentation problem such that it doesn't feel like you're jumping around a bunch of stuff.
+And it feels like quad is a good communicator, a good collaborator.
+It gives you the context it needs when when it needs something.
+Can you explain uh projects and can can you actually just brainstorm about this space?
+Because I I do find that to be my own experience that there's a kind of a manics switching between uh tasks and it's very hard to use the limited brain to get a s continued sense of the status of things where I'm needed.
+It's is uh it does feel I think I think you uh put your finger on it is like it does feel like an interface challenge, like a that's maybe solvable.
+And by that we don't mean there's definitely limitations in this interface in in the human brain.
+But like given those limitations, it's it's also a UX almost challenge for Claude Code to solve.
+There's a good feeling and a bad feeling.
+I think the good feeling is focus and the uh flow getting into some kind of flow state.
+I think the bad feeling is this totally fragmented attention where you just keep jumping around and tending to the quads and trying to figure out what's going on.
+So the the idea with projects is essentially it's one abstraction layer up.
+You start a project and the idea is it it's kind of like one area of work.
+So a project might be for it's not for a feature, it's for an app.
+So you kind of you always want to go like one way up.
+You give quad stuff to do and you talk to quad in the project and quad will start other quads that will do this work.
+The other quads will talk to each other, they'll talk to the project and only when it needs your attention will it surface stuff.
+And it'll tell you here's what I did, here's the help that I need the thing that I interact with now is the project.
+I'm no longer interacting with the quads under the project.
+And it's funny, this is the same thing that programmers have always done it's the same abstraction thing, but now we're we're applying it to the to the UI and and to the product experience itself.
+Yeah I think it's one of the things that I'd maybe say is when you think about what it takes to get something done.
+Like you're building a new feature, you're building an app, you're iterating on some part of a system there's everything from what are we even going to build to what is the design of how we're going to build it to now we're going to implement to I'm going to talk to all the stakeholders who have to get aligned and like all of those different pieces.
+And I think the thing that we've enabled people to do now is because you're so accelerated in especially the writing code implementation part, but also some of those other parts, you're able to parallelize more of those things at once.
+And then think about a typical engineer who's also maintaining a system.
+And so bugs are coming in or whatever it might be that you have to go and break your flow and deal with.
+And we've also been able to get persistent agents running that deal with more of those parts of things.
+So all these things that used to take up an engineer's time, you used to say, okay, an engineering team should be whatever, call it eight engineers.
+And engineers always used to hate if you took on more than one project at a time.
+I always used to say, I'm context switching and it's a frustrating feeling, and let's just all like work together and get that one project done quicker and then go do something else and fight that temptation to say, like, well, four of you could do this and four of you could do that.
+But now I would say per engineer, the number of projects, and I don't necessarily mean I could map one to one to a project in Claude Code, but I just mean like a project that an engineering team would put on a roadmap to evolve a system in some way.
+Each individual engineer is probably involved in a few at once.
+And so the whole team is ultimately getting, you know, let's call it a five-person engineering team.
+You might be talking about something like 10, 20 like projects that are happening at any given time.
+So I think it's just a working model change.
+I think people are just spending their time in pretty different ways.
+And some of the things that still take a lot of wall clock time, like safely rolling out a change to a system or something like that, where you say, you know, we'll turn it on for one percent for a day and make sure nothing's going wrong, and then we'll slowly ramp it up.
+These things still happen in that same kind of slow wall clock time sort of way.
+Um, and there's just more that somebody can be doing in that given time, even while avoiding the kind of like, you know, context-switching, uncomfortable feeling that people don't like.
+Who actually controlled the Nazi economy?
+This archival research discussion follows steel allocations to examine where decision-making power lay beyond the organizational charts.
+That was gonna be my question was whether or not you had the thesis in your mind before you started writing the book, or whether or not it unfolded through research.
+Oh I guess to build on that, like, was there a moment in your archival research that you thought like this is actually the smoking gun, and I'm really on the right track here?
+Oh, yeah, there were some there's some there's some stunning moments.
+Like, so you know, it's kind of a that's kind of tricky questions for historians, you know, because the proper answer is of course I just went into the archive, clean mind, you know, what is it, clean hearts, whatever the Friday night lights thing is, you know, clean hearts, full hearts, can't lose, or whatever.
+You just wander onto the field of play and the archive, and and there, no, and then it's bullshit.
+Like, and furthermore, and it's a very you can't do anything in the archive you proceed like that.
+So, no, I had a thesis, I had an idea, I knew there was a literature which had already worked, this archive, and then it began to consolidate.
+But there was some A finding the Hitler second book, uh, which is, you know, I recommend it as reading.
+You know, if you read Mein Kampf, Hitler's second book is a great follow-on.
+If you're wanting more Adolf for Christmas, you know, get the second volume.
+Second volume is great, it's far more interesting.
+Because by the late 1920s, Hitler is realizing he's in the Weimar Republic.
+The Weimar Republic is an American-centered, you know, part, it's it doesn't have sovereignty.
+It has is partial sovereignty, and that's the key theme.
+So there's all these amazing essays, well, not essays, they're speeches, excerpts from speeches by Hitler, where he's saying things like, unless we get ourselves together, we're going to end up like Switzerland, like totally pointless.
+You know, the mission of national socialism is to rally the German race for the final struggle against your weighting Bolshevism.
+He says, America.
+Like it's so there's that.
+And then you start looking, and you know, this is where we begin to overlap, because all of a sudden I find traces in the German armaments office of somebody saying, you know, there's these amazing new things which are called purchasing parity adjusted GBP measures.
+This is in 3738.
+And there's this Commonwealth statistician called Colin Clark who's doing these.
+Can we get somebody to make a translation of these GDP numbers?
+Like that would be amazing.
+And then they'll go, well, if we did that, and then we looked at our military spending in America's and Britain's military spending, we could benchmark where we're at in the arms race against them.
+Things like that in the archive.
+Or this moment where the one I'll really never forget is looking at steel data, because a lot of the book revolves.
+So you're saying, Joe, it has this three-dimensional feel.
+It's very, it's very much your kind of, let's take a barrel of oil and chase it around.
+So I take a ton of steel and see where it goes.
+And what I realized is it was going to places that people weren't ever anticipating it going.
+So if you read another monumental history of Nazi Germany, Ian Kerschel's two-volume biography of Adolf Hitler, one thing you would not find in like two and a half thousand pages of Hitler biography is any mention of the key raw material of the German war economy.
+Steel.
+It's simply not in the index.
+So here's me going through stuff in the Imperial War Museum in London, actually, on rationing steel allocation decisions in 38-39, which is pivotal, I think, to the outbreak of the war.
+And all of a sudden, I'm seeing telegraph comments which are going, we want this urgently.
+Really, we wanted this yesterday, but if we could have this tomorrow, that would be great.
+What they're asking for is assessments of the impact of steel on lightly armaments production.
+And then you go, okay, who's this coming from?
+And it's like, oh.
+And I was finding traces in the archive of a bureaucratic hurry up where somebody in Hitler's office is saying the Fuhrer wants the estimates of the impact on ammunition production of this cut to steel allocation tomorrow.
+And then you kind of go, oh, this is the mother load.
+Like this is because then you realize, in fact, and it makes far more sense than Kerschel's account, not one single reallocation of the key raw material of the German war economy, which was steel, still, old school war economy, was ever made without the Ferris say so.
+Not one single one.
+Wow.
+So he's actually driving this indirectly, and he has bad ideas about what the war are.
+He thinks it's going to be rerun of World War One, unsurprisingly.
+He's a veteran of World War One.
+But nevertheless, not a single reallocation.
+And so these are these moments where you go, okay, okay, okay, like this there's something that I'm tweaking and moving, and then you begin to assemble them, and it's like pulling on a thread, and all of a sudden these other pieces start moving in your archival jigsaw puzzle.
+And that's exciting when that happens.
+And then you really do begin to think, okay.
+Other books I've written, like Deluge, somebody described it to me as picking a house up and moving it by five degrees and then plonking it back down again and wondering whether anyone will notice what you've done.
+Because it's a crazy thing you've done, but that's what you've done, moved it by five degrees.
+Whereas this one was more, no, the whole thing actually should look this way.
+And that is a that's that's genuinely exciting.
+That's the daily rundown.
+Thanks for listening.

@@ -1,0 +1,1133 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:03.600
+Today we explore how AI agents fit into daily life.
+
+2
+00:00:03.600 --> 00:00:08.640
+Then how steel allocations revealed power inside the Nazi economy.
+
+3
+00:00:08.640 --> 00:00:13.920
+Source credits and links are in the chapters and show notes.
+
+4
+00:00:13.920 --> 00:00:16.800
+Why didn't early assistants change our habits?
+
+5
+00:00:16.800 --> 00:00:25.440
+This discussion asks how to measure agent usefulness when more conversation doesn't necessarily mean more value.
+
+6
+00:00:25.920 --> 00:00:31.280
+Talking about AI, I want to bring it over to the other big part of AI, which is agents and assistance.
+
+7
+00:00:31.600 --> 00:00:35.120
+And I know, you know, you were at Google very early working on Google Assistant.
+
+8
+00:00:35.120 --> 00:00:39.520
+I used to remember coming to visit your office occasionally, and we would talk about what you're doing.
+
+9
+00:00:39.520 --> 00:00:42.880
+And yeah, I got to work on Siri for a few years myself.
+
+10
+00:00:42.880 --> 00:00:50.320
+And I feel like those were so early and close to right, and we never quite hit the mark.
+
+11
+00:00:50.320 --> 00:00:55.120
+Like what then all of a sudden Chat TV comes out, and you're like, oh, that feels like it.
+
+12
+00:00:55.120 --> 00:00:56.640
+Like what went through your head?
+
+13
+00:00:56.640 --> 00:01:00.560
+And looking back, like, what do you think we could have done differently?
+
+14
+00:01:00.560 --> 00:01:01.840
+And what do people really want?
+
+15
+00:01:01.840 --> 00:01:16.000
+Yeah, look, uh, clearly there was a lot of introspection as I saw product like ChatGPT coming out and seeing the things that I think we got right, and also the things that either we missed or or the technology wasn't there for us, right?
+
+16
+00:01:16.000 --> 00:01:25.360
+Uh I think that as we were building a Google assistant in the early days, we you probably probably hid the limits of what statistical models could do for you.
+
+17
+00:01:25.360 --> 00:01:27.920
+And you know, transformers were in development.
+
+18
+00:01:27.920 --> 00:01:30.320
+I mean, uh, we should have adopted it sooner.
+
+19
+00:01:30.320 --> 00:01:31.680
+I would have said that.
+
+20
+00:01:31.680 --> 00:01:41.760
+But the reality is that um we were building on we were building on on top of a technology that our entire goal was can we understand what you're saying?
+
+21
+00:01:41.760 --> 00:01:45.120
+Can we parse an intent from what you're saying?
+
+22
+00:01:45.120 --> 00:01:46.880
+And can we fulfill that intent?
+
+23
+00:01:46.880 --> 00:01:48.480
+That wasn't the workflow, right?
+
+24
+00:01:48.480 --> 00:01:53.520
+And to fulfill that intent, sometimes you needed to connect with other partners in the ecosystem and so forth.
+
+25
+00:01:53.520 --> 00:01:56.000
+I think that that model in general, we got it right.
+
+26
+00:01:56.000 --> 00:01:59.280
+It was more what was the underlying tech supported it.
+
+27
+00:01:59.280 --> 00:02:10.920
+The second part, I think, look, I think that we um anchored or or over-indexed it in voice at the time because the speaker devices were a thing for the home.
+
+28
+00:02:10.920 --> 00:02:12.760
+It's not to say voice is super useful.
+
+29
+00:02:12.760 --> 00:02:15.720
+I talk to the assistant all the time in the car or when I'm walking.
+
+30
+00:02:15.720 --> 00:02:19.800
+But the reality is that there are a lot of scenarios where typing is a lot easier and better.
+
+31
+00:02:19.800 --> 00:02:24.680
+We had the ability to type, but but we really over-indexed uh on voice.
+
+32
+00:02:24.680 --> 00:02:27.080
+I think that's something that we could have seen better.
+
+33
+00:02:27.080 --> 00:02:28.120
+I think it's funny.
+
+34
+00:02:28.120 --> 00:02:33.240
+I think that by being at Google at the time, I felt that information was a solved problem.
+
+35
+00:02:33.240 --> 00:02:37.480
+Uh and so we went straight to actions, which is not a bad thing.
+
+36
+00:02:37.480 --> 00:02:40.840
+I mean, a lot of the pro I think that actions is where the action is.
+
+37
+00:02:40.840 --> 00:02:41.240
+Yeah.
+
+38
+00:02:41.240 --> 00:02:49.400
+But but the reality is that we I don't think we double down on is there a lot more than you can do in information.
+
+39
+00:02:49.400 --> 00:03:01.240
+And the one that we completely didn't see, and probably this is because of what we could do with the model, the whole generation track of can you generate image, can you generate images, documents, videos, code?
+
+40
+00:03:01.240 --> 00:03:02.200
+We skipped that.
+
+41
+00:03:02.200 --> 00:03:04.840
+We went straight to can I fulfill an action?
+
+42
+00:03:04.840 --> 00:03:14.680
+Now, where I think we got it right, and it's similar to what you're seeing today, is our position was we want to build a product that gives you time back.
+
+43
+00:03:14.680 --> 00:03:22.360
+I remember our our mantra was the Google Assistant is the best way to get things done so that you can have more time to the things that you want to do.
+
+44
+00:03:22.360 --> 00:03:25.880
+And and that I think resonates probably with most of the companies today.
+
+45
+00:03:25.880 --> 00:03:27.640
+And we talked about that a lot with Siri too.
+
+46
+00:03:27.640 --> 00:03:28.040
+Yeah.
+
+47
+00:03:28.040 --> 00:03:42.440
+Then we added things, you know, our operating principles where it needs to understand you, it needs to be agentic, it needs to be proactive, it needs to have memory, uh, it needs to be trustworthy, it needs to be able to fulfill.
+
+48
+00:03:42.440 --> 00:03:45.600
+Again, I don't think those things are very different right now.
+
+49
+00:03:44.840 --> 00:03:50.320
+Uh, it's just that probably we were not as reliable as we needed to be.
+
+50
+00:03:50.480 --> 00:03:58.160
+We haven't even come up with a uh Northstone metric because at the time people were measuring uh the product based on the number of queries.
+
+51
+00:03:58.720 --> 00:04:04.320
+But queries, look, if you really want to measure the success of the product, you say, how much time is it giving you back?
+
+52
+00:04:04.320 --> 00:04:06.080
+How much money is it giving you back?
+
+53
+00:04:06.080 --> 00:04:08.080
+It's a little bit hard to get to that metric.
+
+54
+00:04:08.080 --> 00:04:10.000
+You can do it by proxy sometime.
+
+55
+00:04:10.000 --> 00:04:18.160
+So then we went and say, can we measure the number of times that when you issue a query, you get a satisfying response or action?
+
+56
+00:04:18.400 --> 00:04:27.680
+And even today, I hope that they're doing that because I even today, the fact that I interact multi-churn 10 times doesn't necessarily mean that I got to the answer I want.
+
+57
+00:04:28.000 --> 00:04:31.200
+And and that's at the end of the day, that's the value that the product is delivering.
+
+58
+00:04:31.200 --> 00:04:32.240
+Is it fulfilling for you?
+
+59
+00:04:32.240 --> 00:04:34.000
+Is it getting to the answer for you?
+
+60
+00:04:34.000 --> 00:04:37.520
+And then the golden path is always easy.
+
+61
+00:04:37.520 --> 00:04:37.920
+Yeah.
+
+62
+00:04:37.920 --> 00:04:42.320
+Uh think about a dinner reservation at seven o'clock in your favorite restaurant for two.
+
+63
+00:04:42.320 --> 00:04:46.320
+What happens if they come back and say, well, we have it at 745?
+
+64
+00:04:46.560 --> 00:04:48.240
+What what should the assistant do?
+
+65
+00:04:48.240 --> 00:04:55.600
+Should he call you back, text you, and tell you, which is what we're seeing these days, and say, hey, would you take the 745 or should we look for another restaurant?
+
+66
+00:04:55.600 --> 00:04:58.320
+So look, again, I think we got a few things right.
+
+67
+00:04:58.320 --> 00:05:00.240
+I think we got a bunch of things wrong.
+
+68
+00:05:00.240 --> 00:05:03.280
+I think that seeing the technology play out, it's amazing.
+
+69
+00:05:03.280 --> 00:05:11.040
+And seeing how different companies are building on those initial ideas of getting things done is is super validating.
+
+70
+00:05:11.040 --> 00:05:14.640
+Yeah, I mean, I think you were predicting a lot of the stuff that we're used to with agents.
+
+71
+00:05:14.640 --> 00:05:21.680
+I remember there was a blog post, I think they even put out with the assistant booking your rental car, using all the information in your Gmail about a trip.
+
+72
+00:05:21.680 --> 00:05:27.520
+And, you know, I guess it was in some ways, maybe it was a technology challenge, but were we just overselling things?
+
+73
+00:05:27.520 --> 00:05:30.120
+Like, so how do you think about that as a product builder now?
+
+74
+00:05:29.760 --> 00:05:36.040
+Yeah, look, I think you always have to do a little bit of that, right?
+
+75
+00:05:30.120 --> 00:05:32.840
+Like sell what's there, sell the promise.
+
+76
+00:05:36.120 --> 00:05:44.680
+You you you gotta be, you know, real about what the product can really do, but you also wanna sell the vision of where the product is and the technology is going.
+
+77
+00:05:44.680 --> 00:05:53.960
+And and look, again, what we realized with the assistant, going back to measuring, was that the higher the success rate of the assistant, the more you would use the feature.
+
+78
+00:05:53.960 --> 00:05:54.280
+Yeah.
+
+79
+00:05:54.440 --> 00:06:04.520
+It's funny, of course, that led to very basic features being used, like setting an alarm, uh, turning off the lights, playing music, volume up, volume down, some basic questions, right?
+
+80
+00:06:04.520 --> 00:06:10.040
+Uh, the things where the assistant, the error rate became higher, you stopped using, right?
+
+81
+00:06:10.040 --> 00:06:16.600
+And and when you give someone a product that says he can do anything and everything, people very quickly test the boundaries of that product, right?
+
+82
+00:06:16.600 --> 00:06:17.320
+And we saw that.
+
+83
+00:06:17.320 --> 00:06:32.520
+So, look, with this technology, again, we were looking at the screen, we were reading where the text boxes were, and trying because kind of like the uh operator type model, and saying, okay, if you need to insert something here, do we have the information, then we can insert it for you.
+
+84
+00:06:32.520 --> 00:06:35.400
+If we don't have it, can we prompt you to do it?
+
+85
+00:06:35.400 --> 00:06:46.200
+That wasn't as fast and as productive as doing everything behind, you know, through APIs and communication of either agents or agent on a website and getting it done.
+
+86
+00:06:46.200 --> 00:06:52.200
+So it was good, but it was not good enough to change a habit.
+
+87
+00:06:52.200 --> 00:07:04.520
+From help remembering Hebrew vocabulary to spotting an accountant's error, this discussion explores personal software's shift from requested apps toward proactive assistance.
+
+88
+00:07:04.520 --> 00:07:06.360
+I'm trying to learn Hebrew.
+
+89
+00:07:06.360 --> 00:07:07.800
+So I just went to AI.
+
+90
+00:07:07.800 --> 00:07:14.440
+I didn't say, design me a set of flashcards the way I think, you know, make me something like Quizlet, but better.
+
+91
+00:07:14.440 --> 00:07:22.320
+Uh I said to AI, I'm having trouble remembering the words that I'm reading in the book I'm reading in Hebrew, and it's frustrating.
+
+92
+00:07:22.320 --> 00:07:28.320
+Uh I look up a word, and then three months, three pages later I look it up again, and I still for can't remember it.
+
+93
+00:07:28.320 --> 00:07:30.880
+And it responds, well, of course you can't.
+
+94
+00:07:30.880 --> 00:07:31.520
+That never works.
+
+95
+00:07:31.840 --> 00:07:32.960
+Yeah, no kidding.
+
+96
+00:07:32.960 --> 00:07:39.840
+And it just proceeded to build me the finest vocabulary acquisition app.
+
+97
+00:07:39.840 --> 00:07:47.120
+Not only is it fabulous, not only is my reading comprehension gone through the roof in the six weeks or so I've been using it.
+
+98
+00:07:47.120 --> 00:07:51.920
+I can change anything I want instantly through this vibe coding strategy.
+
+99
+00:07:51.920 --> 00:07:55.920
+I just say, you know, I don't like the speed that when you read it to me, it's too fast.
+
+100
+00:07:55.920 --> 00:07:57.040
+Okay, I'll slow it down.
+
+101
+00:07:57.040 --> 00:07:58.800
+Uh in fact, it doesn't just slow it down.
+
+102
+00:07:58.800 --> 00:07:59.680
+It gives me a slider.
+
+103
+00:07:59.680 --> 00:08:01.440
+I can make it as fast or slow as I want.
+
+104
+00:08:01.440 --> 00:08:04.160
+And then I say it's still too fast, but I'm going to stick with this.
+
+105
+00:08:04.160 --> 00:08:07.120
+So could you break it up into phrases when you read me a sentence?
+
+106
+00:08:07.120 --> 00:08:07.920
+Oh, okay.
+
+107
+00:08:07.920 --> 00:08:10.160
+Can you break it up in phrases and give me the English?
+
+108
+00:08:10.160 --> 00:08:10.960
+Yeah, okay.
+
+109
+00:08:10.960 --> 00:08:18.800
+You know, there's some words you use in the sentence, which I really like because it's an advanced sentence, not some uh Jack and Jill thing.
+
+110
+00:08:18.800 --> 00:08:20.240
+Uh, but I don't know all the words.
+
+111
+00:08:20.240 --> 00:08:24.400
+So could you read me before you start the sentence what the new words are that I might not know?
+
+112
+00:08:24.400 --> 00:08:25.280
+Could you guess at that?
+
+113
+00:08:25.280 --> 00:08:28.640
+And then tell me what the I mean, it's on it's an extra.
+
+114
+00:08:29.040 --> 00:08:30.640
+It's not the only one I built.
+
+115
+00:08:30.640 --> 00:08:35.600
+I built so many, so many, a few apps that changed my life.
+
+116
+00:08:35.600 --> 00:08:38.640
+I mean, they're so spectacularly good.
+
+117
+00:08:38.640 --> 00:08:40.320
+And I feel like it's a secret.
+
+118
+00:08:40.320 --> 00:08:52.640
+So if you have a problem out there, folks, you're trying to fix in your personal life, maybe not serious, you know, mental health issues, but things that are frustrating you, just tell tell Claude, tell you what, ask it what to do to fix it.
+
+119
+00:08:52.640 --> 00:08:58.640
+Don't you don't have to learn, you know, what other apps are doing that it wants that you want it to be like, but not too like.
+
+120
+00:08:58.640 --> 00:09:01.080
+Just tell it, and it makes incredible things.
+
+121
+00:09:01.480 --> 00:09:09.240
+Yeah, and and you know, we're using Claude here, but you could get the same thing out of you know, out of Google's models and attached GPT's models, they all do the same kind of thing here now.
+
+122
+00:09:09.240 --> 00:09:09.960
+And I agree.
+
+123
+00:09:09.960 --> 00:09:12.840
+I mean, but I mean, there's some profound implications there, right?
+
+124
+00:09:12.840 --> 00:09:15.320
+Code lets the AI build anything you want for you.
+
+125
+00:09:15.320 --> 00:09:19.640
+When I was talking about the academic papers I was having, they what the what is the AI doing behind the scenes?
+
+126
+00:09:19.640 --> 00:09:21.240
+It's all vibe coding, right?
+
+127
+00:09:21.240 --> 00:09:30.360
+It is uh writing code to download research, it's writing code to do analysis of the research, it's writing code to show me what the images look like and to change like incredible things.
+
+128
+00:09:30.360 --> 00:09:37.080
+And you know, building software packages, I've been building software packages I've been wanting for years to do like both dumb things.
+
+129
+00:09:37.080 --> 00:09:39.000
+I've I've always done game design.
+
+130
+00:09:39.000 --> 00:09:45.720
+I'm generating hundreds of games every, you know, every year, like experiments for things, teaching tools.
+
+131
+00:09:45.720 --> 00:09:49.080
+You know, and by the way, this is also happening for serious software.
+
+132
+00:09:49.080 --> 00:09:51.000
+People are a hundred times more productive.
+
+133
+00:09:51.000 --> 00:09:59.000
+I'm regularly talking to companies that are having this issue, which is like one coder is doing the work that 300 people were doing before, and they don't know what to do about that.
+
+134
+00:09:59.000 --> 00:10:05.080
+So I both I think you'd be amazed at your new capabilities with AI as as Russ is sort of talking about here.
+
+135
+00:10:05.080 --> 00:10:09.160
+I think that that's a really valuable thing to be doing, and you should just experiment with it.
+
+136
+00:10:09.160 --> 00:10:19.000
+And then and even the step you're doing, you can go one step further, which is what can you create for me that would help me given all our discussions that we've had is a completely reasonable prompt to give the AI.
+
+137
+00:10:19.000 --> 00:10:19.400
+Yeah.
+
+138
+00:10:19.400 --> 00:10:21.400
+I mean, I hate doing taxes.
+
+139
+00:10:21.400 --> 00:10:24.200
+So I said, you know, I hate doing taxes.
+
+140
+00:10:24.200 --> 00:10:29.960
+And I do, I start from scratch every year, which is insanely stupid because I don't like organizing it.
+
+141
+00:10:29.960 --> 00:10:31.000
+Help me organize it.
+
+142
+00:10:31.000 --> 00:10:32.520
+It's it's great.
+
+143
+00:10:32.840 --> 00:10:34.440
+So much better than what I did before.
+
+144
+00:10:34.760 --> 00:10:39.880
+I mean, you know, and by the way, as so one of the things we're still talking about is a world where AI is reactive, right?
+
+145
+00:10:39.880 --> 00:10:42.040
+Where you have to ask it to help me do taxes.
+
+146
+00:10:42.040 --> 00:10:46.880
+We are now starting to get to a place where you know I have a bunch of personal agents from different companies running.
+
+147
+00:10:47.040 --> 00:10:52.000
+And not only did you know, when I actually sent out my most recent tax form, right?
+
+148
+00:10:52.000 --> 00:10:54.560
+Or got from my, you know, I work with an accountant, right?
+
+149
+00:10:54.560 --> 00:11:08.000
+And I got it actually put it actually, without me asking, had read the PDF from the accountant and spotted an error the accountant made and spotted a couple opportunities and said, I've drafted an email from you for to the accountant pointing out this concern.
+
+150
+00:11:08.000 --> 00:11:09.440
+Do you want me to send it for you?
+
+151
+00:11:09.440 --> 00:11:09.840
+Right.
+
+152
+00:11:09.840 --> 00:11:15.280
+Now we're moving past I'm asking the AI, help me with my taxes, to the AI's reading everything I'm doing.
+
+153
+00:11:15.280 --> 00:11:18.240
+And you know, is my companion sitting on my shoulder?
+
+154
+00:11:18.240 --> 00:11:21.920
+You know, and and like, you know, on one hand, that's obviously much better.
+
+155
+00:11:21.920 --> 00:11:25.520
+On the other hand, you can see the walls start to change, right?
+
+156
+00:11:25.520 --> 00:11:28.960
+From I want this software to I see you're trying to learn a new language.
+
+157
+00:11:28.960 --> 00:11:31.760
+I built a cool tool for you to help you do this.
+
+158
+00:11:31.760 --> 00:11:31.920
+Yeah.
+
+159
+00:11:31.920 --> 00:11:36.960
+Uh, you know, to um, well, actually, I've adjusted the tool because you're, you know, to to make it better for you.
+
+160
+00:11:36.960 --> 00:11:39.200
+And like, you know, I don't know.
+
+161
+00:11:39.200 --> 00:11:44.160
+There's an interesting sort of progression here that that I see occurring.
+
+162
+00:11:44.240 --> 00:11:47.440
+Supervising coding agents can become its own workload.
+
+163
+00:11:47.440 --> 00:11:55.360
+This discussion explores moving beyond cloud code terminal tabs toward coordinating multiple projects.
+
+164
+00:11:55.440 --> 00:11:58.240
+I think for terminal tabs for me, it was six.
+
+165
+00:11:58.240 --> 00:11:58.960
+Six.
+
+166
+00:11:58.960 --> 00:12:02.320
+I think this was a product design problem, to be to be honest.
+
+167
+00:12:02.560 --> 00:12:12.800
+For for a while, what happened was so so we we launched quad code, it runs in the terminal, it's a quad that you talk to, and back then the model wasn't very good, so you had to really be there.
+
+168
+00:12:12.800 --> 00:12:15.120
+You had to really talk to it and be in that conversation.
+
+169
+00:12:15.120 --> 00:12:20.880
+And as the model got better, what people naturally started to do is okay, you're waiting for the model to work.
+
+170
+00:12:20.880 --> 00:12:22.880
+So you start a second quad.
+
+171
+00:12:22.880 --> 00:12:24.720
+And then oh, you're waiting for that one to work.
+
+172
+00:12:24.720 --> 00:12:26.120
+So you start a third quad.
+
+173
+00:12:26.120 --> 00:12:27.920
+And you just like keep starting these quads.
+
+174
+00:12:27.920 --> 00:12:36.520
+And then at some point you kind of like launch the maximum number of quads because by the time you start the sixth one, the first one needs your attention, and so you go back.
+
+175
+00:12:36.760 --> 00:12:43.320
+And I think we accidentally designed this product experience where it feels like TikTok or something.
+
+176
+00:12:43.320 --> 00:12:44.920
+Your attention is fragmented.
+
+177
+00:12:44.920 --> 00:12:46.280
+It's like scrolling through a feed.
+
+178
+00:12:46.280 --> 00:12:48.440
+It's like context, okay, new context.
+
+179
+00:12:48.440 --> 00:12:49.800
+Uh, what was that about again?
+
+180
+00:12:49.800 --> 00:12:50.920
+Oh, right, it's this.
+
+181
+00:12:50.920 --> 00:12:52.440
+Here here's the thing that quad needs.
+
+182
+00:12:52.440 --> 00:12:53.640
+Uh well what was the other one?
+
+183
+00:12:53.640 --> 00:12:53.960
+Okay.
+
+184
+00:12:53.960 --> 00:12:58.920
+And then you kind of keep going back through all this context and it's just very fragmented and it honestly feels bad.
+
+185
+00:12:58.920 --> 00:13:04.040
+So this is a place where I think projects are one of the answers.
+
+186
+00:13:04.040 --> 00:13:06.040
+Tag is another one of the answers.
+
+187
+00:13:06.040 --> 00:13:17.000
+And there there's a lot of ideas we're thinking about in the space about how to reduce this attention fragmentation problem such that it doesn't feel like you're jumping around a bunch of stuff.
+
+188
+00:13:17.000 --> 00:13:20.200
+And it feels like quad is a good communicator, a good collaborator.
+
+189
+00:13:20.200 --> 00:13:23.320
+It gives you the context it needs when when it needs something.
+
+190
+00:13:23.400 --> 00:13:29.400
+Can you explain uh projects and can can you actually just brainstorm about this space?
+
+191
+00:13:29.400 --> 00:13:47.720
+Because I I do find that to be my own experience that there's a kind of a manics switching between uh tasks and it's very hard to use the limited brain to get a s continued sense of the status of things where I'm needed.
+
+192
+00:13:48.040 --> 00:13:57.560
+It's is uh it does feel I think I think you uh put your finger on it is like it does feel like an interface challenge, like a that's maybe solvable.
+
+193
+00:13:57.560 --> 00:14:02.920
+And by that we don't mean there's definitely limitations in this interface in in the human brain.
+
+194
+00:14:02.920 --> 00:14:10.680
+But like given those limitations, it's it's also a UX almost challenge for Claude Code to solve.
+
+195
+00:14:10.680 --> 00:14:12.360
+There's a good feeling and a bad feeling.
+
+196
+00:14:12.360 --> 00:14:19.440
+I think the good feeling is focus and the uh flow getting into some kind of flow state.
+
+197
+00:14:19.440 --> 00:14:27.920
+I think the bad feeling is this totally fragmented attention where you just keep jumping around and tending to the quads and trying to figure out what's going on.
+
+198
+00:14:28.000 --> 00:14:32.400
+So the the idea with projects is essentially it's one abstraction layer up.
+
+199
+00:14:32.400 --> 00:14:36.960
+You start a project and the idea is it it's kind of like one area of work.
+
+200
+00:14:36.960 --> 00:14:40.800
+So a project might be for it's not for a feature, it's for an app.
+
+201
+00:14:40.800 --> 00:14:43.520
+So you kind of you always want to go like one way up.
+
+202
+00:14:43.520 --> 00:14:50.640
+You give quad stuff to do and you talk to quad in the project and quad will start other quads that will do this work.
+
+203
+00:14:50.640 --> 00:14:58.000
+The other quads will talk to each other, they'll talk to the project and only when it needs your attention will it surface stuff.
+
+204
+00:14:58.000 --> 00:15:05.840
+And it'll tell you here's what I did, here's the help that I need the thing that I interact with now is the project.
+
+205
+00:15:05.840 --> 00:15:10.320
+I'm no longer interacting with the quads under the project.
+
+206
+00:15:10.320 --> 00:15:21.040
+And it's funny, this is the same thing that programmers have always done it's the same abstraction thing, but now we're we're applying it to the to the UI and and to the product experience itself.
+
+207
+00:15:21.440 --> 00:15:29.520
+Yeah I think it's one of the things that I'd maybe say is when you think about what it takes to get something done.
+
+208
+00:15:29.520 --> 00:15:47.200
+Like you're building a new feature, you're building an app, you're iterating on some part of a system there's everything from what are we even going to build to what is the design of how we're going to build it to now we're going to implement to I'm going to talk to all the stakeholders who have to get aligned and like all of those different pieces.
+
+209
+00:15:47.200 --> 00:16:01.320
+And I think the thing that we've enabled people to do now is because you're so accelerated in especially the writing code implementation part, but also some of those other parts, you're able to parallelize more of those things at once.
+
+210
+00:16:01.320 --> 00:16:05.320
+And then think about a typical engineer who's also maintaining a system.
+
+211
+00:16:05.320 --> 00:16:11.800
+And so bugs are coming in or whatever it might be that you have to go and break your flow and deal with.
+
+212
+00:16:11.800 --> 00:16:17.560
+And we've also been able to get persistent agents running that deal with more of those parts of things.
+
+213
+00:16:17.560 --> 00:16:25.160
+So all these things that used to take up an engineer's time, you used to say, okay, an engineering team should be whatever, call it eight engineers.
+
+214
+00:16:25.160 --> 00:16:31.160
+And engineers always used to hate if you took on more than one project at a time.
+
+215
+00:16:31.160 --> 00:16:44.040
+I always used to say, I'm context switching and it's a frustrating feeling, and let's just all like work together and get that one project done quicker and then go do something else and fight that temptation to say, like, well, four of you could do this and four of you could do that.
+
+216
+00:16:44.040 --> 00:16:57.240
+But now I would say per engineer, the number of projects, and I don't necessarily mean I could map one to one to a project in Claude Code, but I just mean like a project that an engineering team would put on a roadmap to evolve a system in some way.
+
+217
+00:16:57.240 --> 00:17:02.280
+Each individual engineer is probably involved in a few at once.
+
+218
+00:17:02.280 --> 00:17:09.240
+And so the whole team is ultimately getting, you know, let's call it a five-person engineering team.
+
+219
+00:17:09.240 --> 00:17:17.320
+You might be talking about something like 10, 20 like projects that are happening at any given time.
+
+220
+00:17:17.320 --> 00:17:19.560
+So I think it's just a working model change.
+
+221
+00:17:19.560 --> 00:17:22.920
+I think people are just spending their time in pretty different ways.
+
+222
+00:17:22.920 --> 00:17:37.320
+And some of the things that still take a lot of wall clock time, like safely rolling out a change to a system or something like that, where you say, you know, we'll turn it on for one percent for a day and make sure nothing's going wrong, and then we'll slowly ramp it up.
+
+223
+00:17:37.320 --> 00:17:43.160
+These things still happen in that same kind of slow wall clock time sort of way.
+
+224
+00:17:43.160 --> 00:17:55.440
+Um, and there's just more that somebody can be doing in that given time, even while avoiding the kind of like, you know, context-switching, uncomfortable feeling that people don't like.
+
+225
+00:17:55.520 --> 00:17:58.320
+Who actually controlled the Nazi economy?
+
+226
+00:17:58.320 --> 00:18:08.080
+This archival research discussion follows steel allocations to examine where decision-making power lay beyond the organizational charts.
+
+227
+00:18:08.080 --> 00:18:16.880
+That was gonna be my question was whether or not you had the thesis in your mind before you started writing the book, or whether or not it unfolded through research.
+
+228
+00:18:16.880 --> 00:18:25.440
+Oh I guess to build on that, like, was there a moment in your archival research that you thought like this is actually the smoking gun, and I'm really on the right track here?
+
+229
+00:18:25.440 --> 00:18:28.000
+Oh, yeah, there were some there's some there's some stunning moments.
+
+230
+00:18:28.000 --> 00:18:43.760
+Like, so you know, it's kind of a that's kind of tricky questions for historians, you know, because the proper answer is of course I just went into the archive, clean mind, you know, what is it, clean hearts, whatever the Friday night lights thing is, you know, clean hearts, full hearts, can't lose, or whatever.
+
+231
+00:18:43.760 --> 00:18:48.720
+You just wander onto the field of play and the archive, and and there, no, and then it's bullshit.
+
+232
+00:18:48.720 --> 00:18:53.280
+Like, and furthermore, and it's a very you can't do anything in the archive you proceed like that.
+
+233
+00:18:53.280 --> 00:19:00.000
+So, no, I had a thesis, I had an idea, I knew there was a literature which had already worked, this archive, and then it began to consolidate.
+
+234
+00:19:00.000 --> 00:19:05.680
+But there was some A finding the Hitler second book, uh, which is, you know, I recommend it as reading.
+
+235
+00:19:05.680 --> 00:19:08.960
+You know, if you read Mein Kampf, Hitler's second book is a great follow-on.
+
+236
+00:19:08.960 --> 00:19:12.800
+If you're wanting more Adolf for Christmas, you know, get the second volume.
+
+237
+00:19:12.880 --> 00:19:15.200
+Second volume is great, it's far more interesting.
+
+238
+00:19:15.200 --> 00:19:19.520
+Because by the late 1920s, Hitler is realizing he's in the Weimar Republic.
+
+239
+00:19:19.520 --> 00:19:23.920
+The Weimar Republic is an American-centered, you know, part, it's it doesn't have sovereignty.
+
+240
+00:19:23.920 --> 00:19:26.000
+It has is partial sovereignty, and that's the key theme.
+
+241
+00:19:26.000 --> 00:19:36.040
+So there's all these amazing essays, well, not essays, they're speeches, excerpts from speeches by Hitler, where he's saying things like, unless we get ourselves together, we're going to end up like Switzerland, like totally pointless.
+
+242
+00:19:36.120 --> 00:19:42.360
+You know, the mission of national socialism is to rally the German race for the final struggle against your weighting Bolshevism.
+
+243
+00:19:42.360 --> 00:19:43.720
+He says, America.
+
+244
+00:19:43.720 --> 00:19:45.560
+Like it's so there's that.
+
+245
+00:19:45.560 --> 00:20:00.680
+And then you start looking, and you know, this is where we begin to overlap, because all of a sudden I find traces in the German armaments office of somebody saying, you know, there's these amazing new things which are called purchasing parity adjusted GBP measures.
+
+246
+00:20:00.680 --> 00:20:02.520
+This is in 3738.
+
+247
+00:20:02.520 --> 00:20:07.080
+And there's this Commonwealth statistician called Colin Clark who's doing these.
+
+248
+00:20:07.080 --> 00:20:10.440
+Can we get somebody to make a translation of these GDP numbers?
+
+249
+00:20:10.440 --> 00:20:12.120
+Like that would be amazing.
+
+250
+00:20:12.120 --> 00:20:20.680
+And then they'll go, well, if we did that, and then we looked at our military spending in America's and Britain's military spending, we could benchmark where we're at in the arms race against them.
+
+251
+00:20:20.680 --> 00:20:22.680
+Things like that in the archive.
+
+252
+00:20:22.680 --> 00:20:30.040
+Or this moment where the one I'll really never forget is looking at steel data, because a lot of the book revolves.
+
+253
+00:20:30.040 --> 00:20:32.280
+So you're saying, Joe, it has this three-dimensional feel.
+
+254
+00:20:32.280 --> 00:20:35.800
+It's very, it's very much your kind of, let's take a barrel of oil and chase it around.
+
+255
+00:20:35.800 --> 00:20:39.160
+So I take a ton of steel and see where it goes.
+
+256
+00:20:39.160 --> 00:20:43.880
+And what I realized is it was going to places that people weren't ever anticipating it going.
+
+257
+00:20:43.880 --> 00:20:58.920
+So if you read another monumental history of Nazi Germany, Ian Kerschel's two-volume biography of Adolf Hitler, one thing you would not find in like two and a half thousand pages of Hitler biography is any mention of the key raw material of the German war economy.
+
+258
+00:20:59.320 --> 00:20:59.800
+Steel.
+
+259
+00:20:59.800 --> 00:21:01.960
+It's simply not in the index.
+
+260
+00:21:01.960 --> 00:21:11.800
+So here's me going through stuff in the Imperial War Museum in London, actually, on rationing steel allocation decisions in 38-39, which is pivotal, I think, to the outbreak of the war.
+
+261
+00:21:11.800 --> 00:21:16.560
+And all of a sudden, I'm seeing telegraph comments which are going, we want this urgently.
+
+262
+00:21:14.840 --> 00:21:19.680
+Really, we wanted this yesterday, but if we could have this tomorrow, that would be great.
+
+263
+00:21:19.680 --> 00:21:24.560
+What they're asking for is assessments of the impact of steel on lightly armaments production.
+
+264
+00:21:24.560 --> 00:21:26.880
+And then you go, okay, who's this coming from?
+
+265
+00:21:26.880 --> 00:21:28.880
+And it's like, oh.
+
+266
+00:21:28.880 --> 00:21:42.560
+And I was finding traces in the archive of a bureaucratic hurry up where somebody in Hitler's office is saying the Fuhrer wants the estimates of the impact on ammunition production of this cut to steel allocation tomorrow.
+
+267
+00:21:42.720 --> 00:21:45.920
+And then you kind of go, oh, this is the mother load.
+
+268
+00:21:45.920 --> 00:22:01.520
+Like this is because then you realize, in fact, and it makes far more sense than Kerschel's account, not one single reallocation of the key raw material of the German war economy, which was steel, still, old school war economy, was ever made without the Ferris say so.
+
+269
+00:22:01.520 --> 00:22:02.800
+Not one single one.
+
+270
+00:22:02.800 --> 00:22:03.200
+Wow.
+
+271
+00:22:03.200 --> 00:22:08.240
+So he's actually driving this indirectly, and he has bad ideas about what the war are.
+
+272
+00:22:08.240 --> 00:22:10.640
+He thinks it's going to be rerun of World War One, unsurprisingly.
+
+273
+00:22:10.640 --> 00:22:12.080
+He's a veteran of World War One.
+
+274
+00:22:12.080 --> 00:22:14.400
+But nevertheless, not a single reallocation.
+
+275
+00:22:14.400 --> 00:22:26.960
+And so these are these moments where you go, okay, okay, okay, like this there's something that I'm tweaking and moving, and then you begin to assemble them, and it's like pulling on a thread, and all of a sudden these other pieces start moving in your archival jigsaw puzzle.
+
+276
+00:22:26.960 --> 00:22:28.960
+And that's exciting when that happens.
+
+277
+00:22:28.960 --> 00:22:31.840
+And then you really do begin to think, okay.
+
+278
+00:22:31.840 --> 00:22:41.760
+Other books I've written, like Deluge, somebody described it to me as picking a house up and moving it by five degrees and then plonking it back down again and wondering whether anyone will notice what you've done.
+
+279
+00:22:41.760 --> 00:22:45.280
+Because it's a crazy thing you've done, but that's what you've done, moved it by five degrees.
+
+280
+00:22:45.280 --> 00:22:49.440
+Whereas this one was more, no, the whole thing actually should look this way.
+
+281
+00:22:49.440 --> 00:22:55.680
+And that is a that's that's genuinely exciting.
+
+282
+00:22:55.760 --> 00:22:57.360
+That's the daily rundown.
+
+283
+00:22:57.360 --> 00:22:58.880
+Thanks for listening.
