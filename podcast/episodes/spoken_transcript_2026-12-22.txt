@@ -1,0 +1,176 @@
+Today on the daily rundown, chip supply, robots recovering from mistakes, and whether AI agents remove work or create it.
+Source credits and links are in the chapters and show notes.
+Can NVIDIA's scarcity profits last as chip supply expands?
+This discussion compares the investment risk with refineries and lumber.
+Uh well here's where I'll I'll give you the commonality between refineries and say NVIDIA.
+Okay.
+In the interim, say the next three months, how easy is it refiner capacity to change?
+And the answer is it's not.
+It's not.
+Now, over the next three years, much more easy.
+People could go out and build projects and plants.
+Lion Del Basil, they came out and said uh they'd sold a refinery, to your point, that was mothballed.
+And by the way, let's not talk about the refineries that are mothballed in California, for example, okay.
+That they're gonna that's gonna be sold and brought back online in 2027.
+So you think about it in that industry, you have this ability to adapt over 12 to 36 month periods.
+You don't have the ability to adapt inside of 12 months, okay.
+Um I actually like again, this will be a personal idea that I I think um we've been involved with a company called West Fraser uh uh timber.
+They're they're a lumber company, you know, they're in remodel uh business, but also they're in the single family home building business.
+They do two by fours, they're the largest lumber producer in the world.
+And I'll never forget like it's like 2022, and we're watching a supply squeeze go on in lumber.
+So what was the supply squeeze in lumber?
+Sixteen hundred dollars per thousand board feet.
+It was the highest number the industry had ever seen.
+That's a supply squeeze.
+Why?
+Too much demand meeting too tight a supply, and the only way to affect for those things is price.
+Okay.
+That's NVIDIA.
+You just explained NVIDIA.
+Well, so like if I look at the profitability of West Fraser, it'd never been higher, um, etc.
+Okay, now let's walk forward.
+Where are we at today on lumber?
+Six hundred dollars per thousand board feet.
+Okay.
+Uh less than 40% of the prior peak price.
+Now, why?
+Well, two things.
+We're bad at predicting demand.
+What is housing demand right now?
+It's very tepid, so that hasn't helped them.
+But then, secondly, in that business, all you can do is close mills, right?
+That's how you curtail supply.
+And so we we tend to be we tend to get wrong about demand over time, and we tend to be wrong about how to meet that with supply.
+And supply is the bigger lever.
+So this is a supply squeeze in chips, like Cisco had in the late 90s as we went to build out the internet.
+And the only way to affect for that stuff in the interim is through price.
+The problem is supply will grow because it's very exciting and there's abundant capital available.
+And what we're gonna find out is how cool was it to be in the router business in the end.
+It was good for everyone, but not really good for the router company then.
+They they called Microsoft Intel and Cisco the pickaxe companies because we were in Seattle, right?
+So the the gold rush out of Alaska caused the equipment and the clothing.
+The Nordstrom started selling uh uh uh uh clothing to people and in the gold risk.
+So you you you you came and you got the pickaxes, and that's the only people end up making money in the gold rush because when the gold rush dies, the only people that made any money was selling stuff.
+Except that if people don't keep going to the Klondike, guess what?
+You ain't gonna sell any pickaxes.
+So so here's interesting.
+What keeps a robot working through a long task?
+This discussion uses IKEA furniture assembly to examine why recovering from mistakes matters for general purpose robotics.
+I'm gonna slightly evade your question for the for the reason that I I honestly don't know the answer, but I do think I could say a few things about those examples and maybe something a little bit more satisfying to make it up to you.
+Um so for your two examples.
+Interestingly enough, the IKEA furniture example is probably infinitely easier than the Airbnb example.
+Why?
+Well, because with the IKEA furniture, you kind of know what you're getting, and all you have to do is deal with that's uh that domain, whereas with the Airbnb you could find anything in there.
+Yeah.
+And I think that example, it it's a very uh I think you gave two very nice examples.
+I think it kind of illustrates why there's so much uncertainty, because it's the unpredictable nature of the real world that results in the complexity.
+And there's a big difference here between, let's say, a coding agent and a robot, because with a coding agent, um, it is a uh to a large extent a human in the loop process.
+Even a very autonomous coding age, like if you're gonna delegate some some large thing to it, uh it's working with a person or a human team and things like that.
+Like, you know, there's a reason why coding agents haven't uh fully supplanted all human software engineers.
+But with a robot, the value really comes from letting it clean the Airbnb on its own, because uh if it requires you know a team of people there working with it, it sort of defeats the point.
+Yeah.
+So I think that IKEA furniture stuff will happen much sooner, the Airbnb thing will happen much later.
+Is the IKEA thing plausible to you in a year?
+Um Yeah, I think so.
+I think that there's uh there's a a lot of um asterisks attached to that, which is well, um is it like any IKEA item that you bring to your home and drop in front of a robot, or is it uh, you know, uh a fixed set of items?
+But I think in general, this is a much, much more manageable problem.
+Yeah.
+This is, I mean, that would be pretty wild.
+Because I think people are not anticipating that in a year or two you could have, I don't know, I've like a simple IKEA furniture.
+It's like it takes a human, it's like an hour-long task.
+Uh it's it like requires manipulating lots of things in subtle ways.
+I'm sorry, I'm I'm not bragging about a simple I can't furniture.
+I can believe you're excellent.
+There's a robot.
+But I I do want to double click on something there because I think what you're bringing up is a very that there's like a very interesting aspect of the robotics problem wrapped up in that, which is one would think that to do a task that takes an hour, you just need very good skills for each of the stages of that task.
+Yeah.
+That is not true.
+To do a task that takes an hour, you need a huge repertoire of skills to handle all the things that will go wrong.
+So, and and this is like little stuff that we hardly think about because people are so good at this.
+But uh, you know, uh if you you pick up the little screw and then you drop it and it rolls under the couch, right?
+What are you gonna do?
+Right?
+So, you know, generally people aren't too perturbed by this because you know how to move a couch out of the way and you know how to get the screw.
+But the point is that each of those little um each of the stages has this branching points with a million possibilities that need to happen.
+Yeah.
+And that's why general purpose models are so important.
+Because if you have a general purpose model that has a broad repertoire of motor skills, then it can correct all those mistakes and do tasks that take a really long time.
+But if it can only do the stages of the task, then you're exponentially less likely to finish the task the longer it is.
+Can personal agents save effort without creating more tasks to manage?
+This discussion examines Gemini's agent and the interface choices shaping everyday AI use.
+Should we talk about the Gemini agent a little bit?
+I'm really curious for I know you guys have both been close to it, your kind of take on the overall space.
+You know, how much do you think that this agent thing is?
+A new UI system, a new kind of product pattern?
+Do you think we'll live in a single or multi-agent world?
+What are your thoughts?
+This is, you know, I'm on the modeling side, and you know, I work with uh the product side because I you want I want to shipherd the model into the right products.
+This interface is the one that I was most excited about because this sort of text in a continuous stream is so natural and smooth and seamless.
+And the proactive bit of that, like every morning it tells me, hey, today you have to go to the Andreason office.
+It's a 25-minute commute.
+They sent you a QR code in the email, you know, keep that ready.
+Um, and then at uh you know, 1 p.m.
+you have your kids' school event.
+You actually read what they said.
+Yeah, no, but I mean the thing about yeah, but the thing about uh this agent, my agent is I just text back preferences.
+I say, hey, this is don't don't give me this.
+Right.
+And then it listens, it ha it updates its uh sort of my prioritization of what's important to me.
+And I feel like over time I've gotten to the right high-level bits.
+Like it's not spamming me for every email that I'm getting.
+It knows when to disturb me.
+Uh and I think it's a very seamless interface.
+Something that I think uh, you know, my parents I could get them to adopt, uh, right?
+Like uh because they love this text interface.
+Like they could just text with it, like, but going and opening Gemini app and then creating a new conversation, it's too much friction.
+Um I don't know what do you think?
+Yeah, I mean, it does feel like inning one still of this.
+Like I'm using all the products, they're great.
+Yeah.
+I do feel like Melvin, to this point, you and I were talking about this yesterday, like finding the balance of this proactivity piece, I think is the hardest thing.
+There's so much noise in the world.
+Um, and I actually, I think the amount of noise is only going up.
+And so I think the model and the agent and the product working in Symbiosis to like really find the right moment to notify me and and with our feedback and continual push.
+Um, but even with that, I think there's someone, and I forgot what meeting this was that I was in, where somebody made the comment about like a lot of these products have the propensity to like turn your personal life into work.
+And so I think the the the like the universal truth is like people are already busy and working hard, they don't want to work more.
+Um, and so I feel like now I'm like running a second part-time job running my personal life.
+It's how it's like the personal emails you would have ignored previously now being reminded to you.
+Yeah, exactly.
+And like it's the the tension is like in the you know, in the full space of my life, like, yeah, maybe I should do those things, but like got a lot of stuff going on.
+And so it is tough.
+And I think that's gonna be the thing that we actually grapple with the most is like, how do you how do these tools not just like turn your life into more work?
+How do they actually give you the space to like go and actually enjoy the life that you have and find find more time for you know entertainment and leisure and those things?
+And I feel like right now it feels like the agents are just turning your life into more work.
+And so I think that's why it feels like anyone.
+Like, I'm the moment that the agent is like, hey, actually, you should just ignore stuff and like go take a moment and like you know, go grab dinner with your fiance and do this thing.
+I'm gonna be like, that's the moment.
+But right now it's still like go answer that email, you know, go get productivity maxing.
+And it's tough.
+Um, it's tiring.
+Yeah, it's uh it's a really interesting dynamic.
+And but I think it's a common thread with all of the competitive agents.
+What does making AI a baseline workplace expectation look like?
+This clip examines Shopify's coding agent across Slack, putting assistance inside existing employee conversations.
+Everybody talks about his March 2025 memo on AI.
+That memo made being reflexive in AI, a baseline expectation for our employee base.
+What does that actually mean, right?
+And how do you actually encode that in a company, both from a systems perspective and a cultural perspective and how people work.
+We have this amazing tool called River.
+And River is basically an agent that lives within our Slack.
+And it can read code, it can run tests, and it lives in about 10,000 channels in the company.
+And it has this profound effect on how we work as a company.
+I do really think the velocity that a company moves at can be judged based on how quickly information is moving within the company.
+When I joined Shopify, we had this idea of the T-shaped person, right?
+So you have lots of breadth, but you still have this one vertical that you go deep in.
+But what I what I think we're starting to see is AI is really pushing towards what I'm calling X-shaped people, right?
+So you have multiple spikes of expertise, much faster being able to kind of absorb complexity, being able to learn new spaces.
+And one of the things I loved most about Shopify when I came in was this phrase, keep your identity lightweight.
+And it's this idea that you can wake up smarter, you can wake up better the next day.
+And, and you know, you don't have to get so attached to ideas, and you have to kind of keep things non personal in that way and almost irreverent.
+And I think that ability to separate and to say, okay, even if this was my idea, there's a better one out there.
+Or, you know, there's there's not just one path in life.
+I've internalized that as being fairly unsentimental.
+Um, and it's really allowed me to pivot a ton in my career.
+It's a very unsentimental um company in that respect, where you do, you know, you are able to kind of make change if there's a better trade off out there.
+That's the daily rundown.
+Thanks for listening.

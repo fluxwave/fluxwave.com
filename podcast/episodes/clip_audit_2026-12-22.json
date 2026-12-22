@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-22",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-22_20261222T215413Z_49094/clip_sources/5d185bc650243429/01_AI_vendor_financing_and_the_telecom_capital-cycle.mp3",
+      "source": "What Refineries Tell Us About What Ends the AI Boom | Bill and Cole Smead",
+      "start_time": 111.2,
+      "end_time": 336.6,
+      "topic": "AI vendor financing and the telecom capital-cycle warning"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-22_20261222T215413Z_49094/clip_sources/0cd79177d63cff31/01_Why_general_models_still_need_specialized_agent_co.mp3",
+      "source": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "start_time": 1402.92,
+      "end_time": 1548.8,
+      "topic": "Why general models still need specialized agent contexts"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-22_20261222T215413Z_49094/clip_sources/14e0af3d3c08b629/00_Why_convincing_simulations_are_not_the_same_as_suc.mp3",
+      "source": "Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
+      "start_time": 353.72,
+      "end_time": 484.56,
+      "topic": "Why convincing simulations are not the same as successful agents"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-22_20261222T215413Z_49094/clip_sources/34a5259865e381fe/00_AI_coding_gains_fail_the_shipped-product_test.mp3",
+      "source": "AI lessons of 2026, from Uber, IBM, and more",
+      "start_time": 254.64,
+      "end_time": 372.28,
+      "topic": "AI coding gains fail the shipped-product test"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "76424c9eb7c269d9cfe1d18d1e6df4824b503bcf27f0b8c8f0e20cab205a0e48",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "5d185bc65024342994480906a51bc86b14f301ffdb4d04e527135638b3b41d2d",
+      "selector_episode_key": "|What Refineries Tell Us About What Ends the AI Boom | Bill and Cole Smead|2026-12-22T13:46:22+00:00",
+      "credit": {
+        "title": "What Refineries Tell Us About What Ends the AI Boom | Bill and Cole Smead",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/What-Refineries-Tell-Us-About-What-Ends-the-AI-Boom--Bill-and-Cole-Smead-e3upent",
+        "audio_url": "https://traffic.megaphone.fm/APO9096727093.mp3",
+        "transcript_url": "",
+        "published": "2026-12-22T13:46:22+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/5d185bc650243429/metadata.json",
+        "sha256": "4e7b88fa811e7139d8c4e2a16566dcc67445c88a07c346c8c61585d17fa706a9"
+      },
+      "original_clip": {
+        "path": "clip_sources/5d185bc650243429/00_Why_chip_scarcity_profits_can_behave_like_lumber_p.mp3",
+        "sha256": "db85e8b7387849fed6438bef170b9ffc87e5c50340e814d1e5885ef2e3f5847e"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 2,
+      "source_id": "14e0af3d3c08b629926ddcf7c145019b33bbcddc1da810dde61287a1eebc3d9c",
+      "selector_episode_key": "|Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?|2026-12-22T17:17:06+00:00",
+      "credit": {
+        "title": "Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
+        "podcast": "Dwarkesh Podcast",
+        "link": "https://www.dwarkesh.com/p/sergey-levine-2",
+        "audio_url": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+        "transcript_url": "",
+        "published": "2026-12-22T17:17:06+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/14e0af3d3c08b629/metadata.json",
+        "sha256": "2144291de40ac02025a8d4b384d9e493e0cc0c700cd66f197825c6eddfa1e0c1"
+      },
+      "original_clip": {
+        "path": "clip_sources/14e0af3d3c08b629/01_Long-horizon_autonomy_is_a_recovery-skills_problem.mp3",
+        "sha256": "6bea2c5dcd51522aa38c58e97dffc5c06dfd434ce8b12e1e914b1d8e89815b9d"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 1,
+      "source_id": "0cd79177d63cff31b2ed33952c8c3c4c69c3358eba074b768684435701bcadbc",
+      "selector_episode_key": "|Gemini Is at the Frontier. Now Comes the Product Race.|2026-12-22T11:00:00+00:00",
+      "credit": {
+        "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/956e88a6-9a63-4864-adf9-5dfb8e34a794/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=956e88a6-9a63-4864-adf9-5dfb8e34a794&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-22T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/0cd79177d63cff31/metadata.json",
+        "sha256": "4c9e10a69069398205baa62213eb02b6f49e298f0a8ca652de03640a694c865d"
+      },
+      "original_clip": {
+        "path": "clip_sources/0cd79177d63cff31/00_The_personal-agent_trap_creating_work_instead_of_r.mp3",
+        "sha256": "e62e48c47e92d040abbc8b15a02e3c6643cbc95cbb81c0fea93577f8bec186cb"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "34a5259865e381fe19b077f652fca26ab30c0a87da1110794af83b2c8079234a",
+      "selector_episode_key": "|AI lessons of 2026, from Uber, IBM, and more|2026-12-22T10:00:00+00:00",
+      "credit": {
+        "title": "AI lessons of 2026, from Uber, IBM, and more",
+        "podcast": "Masters of Scale",
+        "link": "",
+        "audio_url": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/e494e517-2ba6-4e30-bf9f-f3be4d55c5a5.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-22T10:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/34a5259865e381fe/metadata.json",
+        "sha256": "06b5a69713d7d164f66ad8d218cdafd40261c14d80a330b82dd38a2753c244eb"
+      },
+      "original_clip": {
+        "path": "clip_sources/34a5259865e381fe/01_Shopify_embeds_a_coding_agent_across_Slack.mp3",
+        "sha256": "99fdd0460be5d40efdfdbb83e76cff6c67abeabe22327a80cee9ddee1b8acc34"
+      }
+    }
+  ]
+}
