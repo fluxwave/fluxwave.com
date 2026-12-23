@@ -1,0 +1,183 @@
+Today on the Daily Rundown, AI infrastructure cycles, virtual GOATs navigating real rooms, CUDA's origins, and products redesigned around tariffs.
+Source credits and links are in the chapters and show notes.
+Can an AI infrastructure shortage become a glut?
+This discussion considers how overbuilding could give later entrants an advantage over today's investors.
+Do you think we get a new innovation like this?
+Do you think a bubble is inevitable?
+I would just think about all your steps you walk through in terms of how this plays out.
+It does seem like it plays out in similar ways every time.
+Like, is that almost a requirement that we are going to go as far as we need to here?
+Like that a bubble's going to be created when you have this this much of an innovative technology.
+I think if if it's expensive enough as well, you know, if if it's if it's large enough.
+Because if you think of something like the digital tech that was built by um the likes of uh Apple and Alphabet um and all those companies, actually a lot of it was capital light.
+It didn't need to suck in a lot of investor capital in the same way.
+But when something is very expensive, you need to make it happen.
+You need to get the capital.
+And um, and and that's what then causes maybe the story to build the narrative to get to this this level where I mean if you look at it now, a lot of AI companies have raised eye-watering amounts of capital.
+I saw in the Financial Times this morning that there's now over 200 billion dollars of loans backed by GPUs.
+If you think of the kind of ideal collateral for a for a loan, you wouldn't think that microchips would be that they tend to depreciate quite fast.
+Um, and but yeah, that's what we've got.
+And so I I think in a way you're right that that these you need if you if the capex is very expensive to build, you need to have a big CapEx build to make it happen.
+And that requires a lot of investment.
+And the only way to get a lot of that investment is sometimes through a bubble.
+But then ultimately what happens is it's exactly that CapEx boom and the investment bubble that can turn what starts off as a shortage and ends up turning it into a glut.
+And that is the historical pattern.
+Because it takes time to put all that investment in, you never know what might be the at the end when that project comes due.
+You might be coming out to a point where there's already too much capacity.
+And that's when these early exciting economics about endless demand, you know, backed by insufficient capacity, actually flips on its head, and you get all these new data center projects potentially, yeah, a lot of new capital without maybe the demand behind it.
+And then suddenly you've gone from a shortage situation into a glut.
+So yeah, all these things are for investors to watch out for.
+Do you have any other thoughts on the differences between now and the dot-com?
+Like when we've asked people about this, you know, one thing that gets pointed out is maybe valuations are more reasonable now.
+You know, maybe now we're building out, like before we were building out in advance of demand, maybe now we're building out and demands already here.
+Do you have any other thoughts having invested through that on the differences?
+So we've tried to look at those parallels.
+I think every boom is a bit different.
+And so it's a bit tricky to do that.
+Um I think I think the points that you've raised are good.
+Obviously, what happened in the in the dot-com boom was a lot of fiber went down.
+And then each strand of fiber effectively turned out to be able to carry a lot more capacity than it was designed to do.
+And so we were actually putting far more capital into the ground than we've even realized we were doing.
+So that kind of accentuated the glut.
+But but but the the one of the similarities, I think maybe that these early stage companies, the ones that get there first, um, and you could you can name whoever you want to name in doing that, but are not necessarily the companies that end up coming out on top.
+If you look at the the dot-com boom, the early leaders, they were struggling in the environment where society maybe wasn't ready, the use cases were not well developed, and because we were just laying fiber for the first time, everything was quite expensive.
+You know, on the other side of the bubble, you had a bit more consumer acceptance, um, but at the same time you had this excess capacity, which now they could use much more cost-effectively.
+And so it was actually, if you think of the the likes of um the Googles and the Amazons, it was really in that second wave when all the competition had been cleared out.
+That's when they were given uh you know the red carpet to really thrive.
+And so, you know, you kind of wonder how that is going to play out this time.
+Maybe it's the same, maybe it's not.
+Yeah, that early leaders thing is so interesting because on one hand they're building out this infrastructure, so they have an advantage because they have that, but on the other hand, this is the technology that like allows people to catch up really, really quickly.
+So I do wonder how that'll play out.
+It's an advantage if, I mean, for you know, it's all about GPU prices at the moment.
+You know, if if you've tied up supply two years ago when compute was was a lot cheaper, and now you're sitting on stuff that you you committed to years ago and now you know that's appreciated in value, that's great.
+But if you're if you're buying now and then prices fall, then that's not so good.
+And so that whether the early leader wins or the early loser leader loses, I think depends a lot on what actually happens to the price of the of the capacity that they're all trying to use.
+Virtual baby goats navigating unfamiliar rooms offer a concrete example of autonomous planning in this 2022 discussion of building interactive augmented reality.
+You know, what I said magically very early was that I didn't just want to be a guru, navel gazing futurist, but I wanted to build something and looked around for a little bit at what was going on inside the company and decided that probably the most useful place for me to apply what I know would be in content creation.
+So there were a number of projects there, and presumably it still are that are aimed at, you know, specific industrial commercial type applications.
+And just like you said, 99% of my time was spent building applications that were aimed at just sort of a general audience and meant to be, you know, entertaining fun in some way, as opposed to the commercial industrial stuff.
+You do have to solve a lot of the same problems, regardless of whether you're making a commercial product or a an entertainment product.
+You're building a an experience in a game engine.
+We use both Unity and Unreal at different points for it to work.
+The game engine, the environment, the level has to be populated, not just by imaginary entities that drag into the scene, but by stuff that's actually in the user's environment that the system recognizes through machine vision and kind of creates in the world.
+So there's a loop that's running all the time where the cameras on the device are scanning cameras and other centers on the device, are scanning the environment and trying to figure out what's what.
+Like, okay, there's a flat thing down there, it's probably the floor.
+There's a flat thing over there, it's probably a wall.
+There's a window, there's a door.
+And, you know, building up from that, you can make these systems more and more sophisticated and capable of recognizing more objects.
+But each one has to lead or should lead to a mesh, an asset being put into the level that your AIs or whatever are navigating around in.
+So that kind of base layer of functionality is to a large extent built into the operating system of that device.
+Building on top of that, we had to kind of create our own stack that started with engineering and sort of worked its way up to creative, creative elements.
+A lot of the work that you did towards those creative endeavors for your project, how could you see those being applied to maybe some more commercial projects?
+I'm just trying to get the wheel spinning in terms of many people believing that these technologies are going to be applied to gaming, which is certainly true.
+And you know, maybe even they they might have a qualm with that idea, with a lot of this technology only being applied to this idea of gaming.
+But I think there's a lot of potential, as we see with many technologies, for them to be applied in several ways and ways that even the original creators didn't expect.
+I think one example that I've heard you give is that electricity was obvious to be applied to light, but electricity then generating electric guitars less obvious.
+So are there perhaps less obvious things that you've been exposed to or that you've started to think through, maybe even for a future book, in terms of some of these technologies being applied in ways that we might not expect?
+That's a that's a great question.
+So I may have to think about it for a second.
+So, for example, one of the one of the two main projects that my team worked on, and magically, it's called baby goats, and it simply populated your environment with baby goats that would run around, they would jump up on the furniture and kind of interact socially, but it wasn't a game game.
+It wasn't like you're not trying to score 10,000 goat points and kill the goat boss.
+It just was just an ambient kind of experience of these creatures running around.
+And so it had to do all those things I mentioned.
+I mean, the goats had to know where the furniture was.
+And they had to know, well, okay, I can jump one meter in the air, so I can, I can't jump directly to the top of the bookcase, but I could jump to the table, and then from there I could jump to the bookcase.
+So the furniture would be placed, you know, by the level designer, and the possible paths where the animal could move would be sort of pre-programmed.
+And so the animal's just making a decision to follow a certain pre-programmed path.
+And there you can use some AI there too, you know, if you want.
+In the AR version of this, you have no way of knowing what every person's living room is going to look like.
+And so you can't have any pre-programmed map of the room or plan.
+It's all got to be AIs kind of hatching their own plans on their own.
+You just push the code out into the world and hope it works.
+Typically, you see emergent behaviors that you might not have expected.
+And we're seeing this a lot with DALI and Mid-Journey and other AI-based image programs where, you know, those those things produce some images that are probably what the designers were envisioning or imagining.
+But there's also just crazy results that come out of these things that no one ever could have predicted.
+In the metaverse, I think we're gonna see virtual environments that are populated and brought to life by AI.
+In some cases, it's gonna be so what you might think, which is non-player characters that walk around and you know deliver the mail or whatever.
+But I think we're also going to see whole other categories of AI is being put to work to create experiences that have a kind of realistic texture about them and that make the environment seem convincing to the user.
+Building NVIDIA's CUDA computing platform meant accepting lower profit margins.
+This origin story traces the financial stakes behind technology now central to AI.
+The Ian Buck is setting up his PC gaming rig.
+Buck is studying computer graphics, and his rig is something special.
+It's a Frankenstein machine built out of 32 NVIDIA GForce GPUs that he's wired together and connected to eight projectors aimed at a wall.
+He starts the PC, and the cooling fans of all those GPUs begin to whirr.
+On the wall, the projectors display the menu screen for the first person shooter game, Quake 3 Arena.
+Buck starts the game and can't stop grinning.
+The game looks glorious.
+It's in 8K and is running smoothly at 30 frames per second.
+But he's not just enjoying the supersized spectacle.
+He's also making a breakthrough.
+Every second, the GPUs he's lashed together are doing calculations that would take a human 16,000 years to do by hand.
+That's NASA level computing, and Buck is doing it on a jerry-rigged PC that costs just $20,000.
+He's built a bargain price supercomputer.
+He knows if he can get these GPUs to perform tasks beyond video game graphics, they could do incredible things.
+So he gets a grant, assembles a team, and builds a programming language that turns NVIDIA GPUs into workhorses for any complicated computing task, from modeling nuclear explosions to weather forecasting.
+And in 2004, Huang takes notice and hires him.
+Huang pairs Buck with NVIDIA engineer John Nichols.
+Like Buck, Nichols believes that GPUs are the future, not just for graphics, but for computing itself.
+CPUs only carry out a few operations at once, but NVIDIA's parallel processing GPUs can perform thousands.
+Nichols and Buck launch a new project named CUDA, which is designed to give programmers the tools they need to link up NVIDIA GPUs and use them for advanced computing tasks.
+Huang believes it's the most important project of his career, even though he has no idea what CUDA's for.
+But he's not worried.
+He's confident that if NVIDIA creates CUDA.
+People will figure out what to do with it.
+After all, what they're really offering is more computing power, and that's always proven useful.
+Well, that's a pretty bold move.
+Building a product before knowing its purpose.
+But sometimes innovation is an invitation, not a prediction.
+Ask, I don't know, Steve Jobs, the co-founder of Apple.
+He's one of those who believe the world rarely knows what it needs next until it sees it working.
+Still, bets like this require deep conviction and seriously patient capital.
+Two resources not always in great supply.
+In November 2006, NVIDIA launches CUDA.
+Creating it cost 475 million dollars.
+But that's just the initial outlay.
+Huang insisted on putting it into every NVIDIA GPU, even though most customers will never use it.
+This slashes NVIDIA's profit margins from 46 to 35%.
+CUDA is met with apathy.
+In its first year, the free software needed to use it is downloaded just 13,000 times.
+Instead, it's just a drag on the company's finances.
+This discussion moves beyond Santa Suits to the business of designing around import duties.
+And where there are complicated rules and money at stake, there are people for hire who will help you figure out how to play the game.
+It's called tariff engineering.
+Tariff Engineering.
+Yes, that's a real thing.
+Oh, it's a huge thing.
+This is Michael Cohn, tariff engineer and trade lawyer.
+You are a tariff engineer.
+Sure, absolutely.
+And he says tariff engineering is not just suing the government, arguing that something should be in one category or another.
+It's figuring out how companies can build things differently.
+How they can actually tweak their products so that they get a better deal in the tariff code.
+There's one really famous example where a shoe company incorporated some kind of fabric into the sole of its shoe just to move the shoe from one tariff category to another.
+There's a similar kind of trick with costumes, and that is if you use a Velcro closure instead of a zipper or a button, it's less likely to be counted as clothing, more likely to be a festive article, duty-free.
+In fact, Cohn told me festive articles have been a big deal in his world.
+It's not just costumes.
+I mean, there have been cases for years over, you know, if you have a mug or a placemat or a tablecloth and you put a jack-o'-lantern or a Santa Claus on it, does it count as a mug or a placemat or a tablecloth?
+Or is it a festive article?
+And there are other things that you don't even see.
+One client came to Michael Cohn and wanted to import this big industrial machine.
+And Cohn figured out if you split up the machine into two separate parts.
+Basically take it apart, right?
+It's like hundreds of parts.
+Split it up into two separate shipments.
+Right, on two separate ships.
+Cohn figured out that the tariff would be a lot lower.
+It was a lot cheaper.
+I more than paid for myself.
+This is totally legal, and it is a totally logical response to a tariff code that has tens of thousands of line items and different tariffs for each one.
+Yeah, but obviously it doesn't feel good, right?
+It's logical.
+But if you step back, you know, and look at the work Cohn is doing here, it's not doing anything for our economy, right?
+I mean, we want a company spending time and money figuring out what is the best machine we can buy.
+Or would this costume actually be better with a zipper or with Velcro?
+Paying lawyers just to figure out how to minimize your tariff bill, it doesn't make our products better.
+And I, you know, I asked Cohn about this.
+Would we be better off if your job went away?
+The the very painful answer is yes.
+For real.
+You really think that?
+Sure.
+Most economists agree that the benefits of tariffs and trade barriers are greatly outweighed by the cost of them.
+That's the daily rundown.
+Thanks for listening.

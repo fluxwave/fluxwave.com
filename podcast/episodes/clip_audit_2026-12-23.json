@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-23",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-23_20261223T210356Z_68462/clip_sources/028c5ec0edc71d93/01_Experian_why_proprietary_financial_data_may_gain_v.mp3",
+      "source": "The AI Losers That Aren't | Ben Preston on Dot-Com Lessons, AI Debt and Finding Value Outside the US",
+      "start_time": 1696.88,
+      "end_time": 1942.32,
+      "topic": "Experian: why proprietary financial data may gain value as AI commoditizes software"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-23_20261223T210356Z_68462/clip_sources/e4811b5d02579dfe/01_Why_interoperability_works_for_mashup_games_but_fa.mp3",
+      "source": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "start_time": 557.88,
+      "end_time": 797.08,
+      "topic": "Why interoperability works for mashup games but fails for coherent worlds"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-23_20261223T210356Z_68462/clip_sources/ae737e4e17724d32/00_Buying_development_speed_with_a_million-dollar_emu.mp3",
+      "source": "Nvidia: The Rise and the Reckoning | Light Speed or Bust (Encore) | 1",
+      "start_time": 1265.24,
+      "end_time": 1460.2,
+      "topic": "Buying development speed with a million-dollar emulator"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-23_20261223T210356Z_68462/clip_sources/7d783f9fac1ea8bf/01_How_tariff_classifications_turn_better_constructio.mp3",
+      "source": "The Santa Suit (update)",
+      "start_time": 279.2,
+      "end_time": 456.08,
+      "topic": "How tariff classifications turn better construction into higher prices"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "23e3df756103c89418cd5ba2162d1beb3d81494f23a562bb174d15a820dd7c32",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "028c5ec0edc71d933b3e976a760670ae8c9a5da8038b2c6edda59fcf1e58b39f",
+      "selector_episode_key": "|The AI Losers That Aren't | Ben Preston on Dot-Com Lessons, AI Debt and Finding Value Outside the US|2026-12-23T16:54:03+00:00",
+      "credit": {
+        "title": "The AI Losers That Aren't | Ben Preston on Dot-Com Lessons, AI Debt and Finding Value Outside the US",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/The-AI-Losers-That-Arent--Ben-Preston-on-Dot-Com-Lessons--AI-Debt-and-Finding-Value-Outside-the-US-e3ut7a8",
+        "audio_url": "https://traffic.megaphone.fm/APO7450945230.mp3",
+        "transcript_url": "",
+        "published": "2026-12-23T16:54:03+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/028c5ec0edc71d93/metadata.json",
+        "sha256": "5bbaefb713a57d574ffa1a4c5e7b24990ddd29e9b1c0f147ebd3be96088e9920"
+      },
+      "original_clip": {
+        "path": "clip_sources/028c5ec0edc71d93/00_How_AI_infrastructure_shortages_can_become_glutsan.mp3",
+        "sha256": "cd06ddb5297cd54b95c40b2646195d272cc4e33799fbbc296b5b49cc840df094"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 1,
+      "source_id": "e4811b5d02579dfed49132107f32c7756c1cf5eae5f6f89b9a3f29a473f76c7c",
+      "selector_episode_key": "|REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)|2026-12-23T11:00:00+00:00",
+      "credit": {
+        "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-23T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/e4811b5d02579dfe/metadata.json",
+        "sha256": "11fc2c840a704571357e67d6e78ed2b00367ba717b0b2c2f8d683de9d97b3fae"
+      },
+      "original_clip": {
+        "path": "clip_sources/e4811b5d02579dfe/00_AR_baby_goats_demonstrate_autonomous_planning_in_u.mp3",
+        "sha256": "59dc531efefbebbb5749a64c47cc606b66d4873cab2071243fb326a889a5cb8b"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 2,
+      "source_id": "ae737e4e17724d3218ac94f916d04399cdb5074fc06a29c046e8ec83a7d17e45",
+      "selector_episode_key": "|Nvidia: The Rise and the Reckoning | Light Speed or Bust (Encore) | 1|2026-12-23T08:00:00+00:00",
+      "credit": {
+        "title": "Nvidia: The Rise and the Reckoning | Light Speed or Bust (Encore) | 1",
+        "podcast": "Business Wars",
+        "link": "",
+        "audio_url": "https://rss.art19.com/episodes/e87cb5bf-9613-4508-a786-90b86907630e.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-23T08:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/ae737e4e17724d32/metadata.json",
+        "sha256": "7f571bbd68bdaa4813b21ea33b3f3a66e9fd56638e32b55b6ed2f12232d29d44"
+      },
+      "original_clip": {
+        "path": "clip_sources/ae737e4e17724d32/01_CUDAs_origins_and_the_financial_cost_of_building_a.mp3",
+        "sha256": "c642b8642f06e8b80dc6e04d35f3c5a2528373296c03ae4c6a83414714879548"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "7d783f9fac1ea8bf2d2d249fb8d83f37e24f6ddb6b6f5ecc719f7bc971f58070",
+      "selector_episode_key": "|The Santa Suit (update)|2026-12-23T08:00:00+00:00",
+      "credit": {
+        "title": "The Santa Suit (update)",
+        "podcast": "Planet Money",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
+        "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+        "transcript_url": "",
+        "published": "2026-12-23T08:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/7d783f9fac1ea8bf/metadata.json",
+        "sha256": "b64f64bce745e0a96b61ac33741f5ea9c702897abdfedf3aee5a5d258aef2ec8"
+      },
+      "original_clip": {
+        "path": "clip_sources/7d783f9fac1ea8bf/00_Tariff_engineering_changes_products_and_shipping_w.mp3",
+        "sha256": "c729f3c7d00e92357027f355e25cc979a32bceea9b830dfbd3562d6fdeb4e728"
+      }
+    }
+  ]
+}
