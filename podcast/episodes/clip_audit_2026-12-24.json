@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-24",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-24_20261224T210322Z_1341/clip_sources/a38c960f5181b8dc/01_An_agent-maintained_engineering_dashboard_and_the.mp3",
+      "source": "From layoffs to Canva\u2019s AI \u201choly grail\u201d: Melanie Perkins on refounding",
+      "start_time": 804.6,
+      "end_time": 923.44,
+      "topic": "An agent-maintained engineering dashboard and the shift toward end-to-end ownership"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-24_20261224T210322Z_1341/clip_sources/5c7c3860c5f54949/01_Choosing_the_internet_by_eliminating_economically.mp3",
+      "source": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "start_time": 1519.84,
+      "end_time": 1732.56,
+      "topic": "Choosing the internet by eliminating economically impossible alternatives"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-24_20261224T210322Z_1341/clip_sources/861c001f66bdea58/01_An_agent-driven_attack_and_the_transparency_gap.mp3",
+      "source": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "start_time": 648.4,
+      "end_time": 860.64,
+      "topic": "An agent-driven attack and the transparency gap"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-24_20261224T210322Z_1341/clip_sources/33baf19f5609a204/01_How_unpredictable_prices_became_mistaken_for_proof.mp3",
+      "source": "At The Money: How Rational Are Markets\u00a0Really?",
+      "start_time": 288.0,
+      "end_time": 473.84,
+      "topic": "How unpredictable prices became mistaken for proof of rational markets"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "2f856e0342de3f71d46b8d0566cba45c9eeef3010b636e8e44338a707316cd6e",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 1,
+      "source_id": "5c7c3860c5f54949f5bf088a39dd84e1616574357f163b2d48d890f51d054d77",
+      "selector_episode_key": "|REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]|2026-12-24T11:00:00+00:00",
+      "credit": {
+        "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/37b3fbe5-2aae-4e09-b27a-de43cb179cbd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=37b3fbe5-2aae-4e09-b27a-de43cb179cbd&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-24T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/5c7c3860c5f54949/metadata.json",
+        "sha256": "ef8128de15bbea28b09ae0876d06138ad12e4abcd299453a001ba542da94221d"
+      },
+      "original_clip": {
+        "path": "clip_sources/5c7c3860c5f54949/00_Bootstrapping_the_webs_network_effectand_outgrowin.mp3",
+        "sha256": "f64d8c8a3be551043bfd42cb0173128e1e06187abd503ae82a6ed80855287180"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 2,
+      "source_id": "861c001f66bdea58ce5f6eeef033dac7e52876349c9c42a0f21daaceebbc0022",
+      "selector_episode_key": "|Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source|2026-12-24T04:08:00+00:00",
+      "credit": {
+        "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+        "podcast": "All-In with Chamath, Jason, Sacks & Friedberg",
+        "link": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+        "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+        "transcript_url": "",
+        "published": "2026-12-24T04:08:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/861c001f66bdea58/metadata.json",
+        "sha256": "292d53a0b9a020644d86592ee32cb96ddc6cf97a0e1aa4dc0ca87ba2251315a7"
+      },
+      "original_clip": {
+        "path": "clip_sources/861c001f66bdea58/00_The_recovery_capability_that_unlocked_a_robot_laun.mp3",
+        "sha256": "d6d309a947e5ede9cc315b4379b1116fcf10244babbeab4fd0e4fa13f555f495"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 3,
+      "source_id": "33baf19f5609a20454e23cd93baf7ab5b187d9fcbc75748fc91a22dcfdab344a",
+      "selector_episode_key": "|At The Money: How Rational Are Markets\u00a0Really?|2026-12-23T21:03:31+00:00",
+      "credit": {
+        "title": "At The Money: How Rational Are Markets\u00a0Really?",
+        "podcast": "Masters in Business",
+        "link": "https://omny.fm/shows/masters-in-business/at-the-money-how-rational-are-markets-really",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b4fcd1df-5e54-431a-a8a4-b52901583306/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+        "transcript_url": "",
+        "published": "2026-12-23T21:03:31+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/33baf19f5609a204/metadata.json",
+        "sha256": "9c9cc5c9d91a88c810cf312007f4e9b024b9dfd3e5071b07a57055cb9a023d6d"
+      },
+      "original_clip": {
+        "path": "clip_sources/33baf19f5609a204/00_Why_spotting_a_bubble_is_not_a_timing_strategyand.mp3",
+        "sha256": "4a4d6a208a5c9a78e6ac21924666611b46c705da52b8a33fcba64c293fe14cbd"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 0,
+      "source_id": "a38c960f5181b8dc65e893961723741cdbcfd5802efa744388e2b5aa93fa8a24",
+      "selector_episode_key": "|From layoffs to Canva\u2019s AI \u201choly grail\u201d: Melanie Perkins on refounding|2026-12-24T10:00:00+00:00",
+      "credit": {
+        "title": "From layoffs to Canva\u2019s AI \u201choly grail\u201d: Melanie Perkins on refounding",
+        "podcast": "Masters of Scale",
+        "link": "",
+        "audio_url": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/5e48638b-d970-4b43-aba5-fbab824a7c60.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-24T10:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/a38c960f5181b8dc/metadata.json",
+        "sha256": "3a3daf449b4842196607708274dc3731384ec11c144fa9a42a45a5075c65dedb"
+      },
+      "original_clip": {
+        "path": "clip_sources/a38c960f5181b8dc/00_How_editing_APIs_turned_an_internal_coding_agent_i.mp3",
+        "sha256": "768ec4f03fc436ed90c3fabea2572fbfa19b4d0e32cde96d61a3abe1df49aac6"
+      }
+    }
+  ]
+}

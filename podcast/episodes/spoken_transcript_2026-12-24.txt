@@ -1,0 +1,216 @@
+Today we trace the web's early growth, a robots recovery milestone, the limits of bubble spotting, and Canvas AI rebuild.
+Source credits and links are in the chapters and show notes.
+This replay explores why Mosaics builders developed both a browser and server to kickstart web adoption and where research funding hit its limits.
+So that what we needed to have was a network effect.
+We needed to have a flywheel kick in.
+We did the browser, we also did the web server at the same time.
+And that web server actually now is Apache is the modern descendant of that web server over the last uh 25, 30 years.
+What we needed was a with kind of a ping pong effect, right?
+Where because what you want is the flywheel where like more people reading with the browser, at least for more people wanting to publish with the server, the more people who publish this the server, the more incentive there is to read, and then you get the four-wheel effect.
+Um so what we needed for that.
+The advantage we had um is we, you know, we basically had a hack.
+Um things we say at our firm is if you're gonna start a new network effects are like the best businesses in the world, but to get a network effect going to get through the bootstrap phase, you need some hack.
+You need some strategy to kind of get you through that that initial phase to the to the flywheel catching.
+And so our hack actually was was actually uh was it was the fact well the internet is the it was the the you know, sort of the NSF net.
+The other hack actually was at the time um internet newsgroups.
+Um and so we're actually the care the carrier.
+Yep.
+Um and so it just like it turned out, and this is one of those kind of stroke of luck things, it just turned out there was like there was latent demand.
+There were enough people on this thing.
+There weren't so it kind of goes back to the list.
+They weren't online at the same time, but they were online.
+Yep.
+Um and so there were enough people online where you could um, you know, there was a big incentive to be able to share even to the number small number of people who were there.
+Um, and then there was a big incentive to consume if there was anything at all to read.
+Yep.
+Um and then this was like the prototypical or early adopter crowd where they just like to, you know, like to try new things.
+And so there were a set of internet news groups that were kind of actively debating and discussing, you know, all all these kinds of topics.
+Um and so we were basically able to, you know, just kind of use that as the carrier wave.
+One of the first blogs was a page I maintained.
+I wouldn't say it was the first one, not necessarily, but it was one of the first ones.
+So we had what was called the what's new page.
+Um and the what's new page literally, I would update it every you know, you didn't get into work and update it every morning, um, or say when I got into work late in the afternoon, as the case might be.
+It probably started out as just everything that's there.
+No, it's literally every new website, right?
+And it was literally like I would just get emailed, like, okay, you know, I launch a new website that's got the menu of my favorite Indian restaurant and you know, Cardiff.
+Um I've got a new website that has, you know, lyrics for the REM songs, right?
+It was just like random stuff like that.
+Yeah, a lot of it was just people experimenting.
+Um so it was literally, and you know, it started out being like one a day.
+I was like, okay, and then it started being two a day, and then it started being three a day, and then it went to five and ten, twenty, thirty a day.
+And so and you could you could just you could kind of there were two ways to see the flywheel.
+One was the incoming email.
+There were two incoming email boxes where you could see the flywheel kick in.
+One was entries for the what's new page, because the what's new page was the main distribution method.
+Yep.
+It was the main way people were finding out about new web pages, yeah.
+Because this is pre-Google and everything else for Yahoo.
+Um, but the other uh the other email was customer support email for the browser.
+Uh-huh.
+Um, which was the thing the thing that was.
+The ones you didn't want to get.
+The thing that almost killed me.
+Okay.
+Uh was providing customer support for the entire internet.
+Um but that's another part of this part of the story later on.
+So so basically, so literally what happened was so we this this whole thing started taking off.
+The more and more people at our at at Illinois started working on this, the team size started to expand.
+We became more ambitious.
+And then we went, we actually went for the second round of NSF National Science Foundation funding.
+This is all all this is happening.
+My, I mean, I was yeah, I was making minimum wage, six dollars twenty five cents an hour.
+But that six dollars and twenty-five cents an hour is being paid for by the National Science Foundation through a very generous, generous grant.
+And I'm grateful for that.
+At least you didn't get diluted.
+Uh no.
+It was hard to dilute six dollars and twenty five cents an hour, in fairness.
+Uh they say keep your burn rate low.
+Yeah, that's that's that's a good way to do it.
+Mission accomplished.
+Um so we actually went, we actually, so literally what was happening was we were we were just it was working.
+And so we had the, we were the dog that caught the bus, you know, kind of thing, where it's just like the low, like literally what happened was, you know, the number of customer support emails per day was like, you know, 100 and then 200 and then 300.
+Um, and then you know, kind of up into the right.
+So we went to uh NSF for grant number two to basically like you know, basically make this thing real, like and kind of fully build it out.
+And of course, they denied the grant.
+Right well, we we don't want to pay money to take all these support emails.
+Yeah, exactly, which is literally an and what I at the time I was like, well, that's kind of ear.
+It's kind of, you know, they have a thing that's working and they're shutting off the money.
+Like, okay, that seems kind of dumb.
+And then I realized actually later on, I was like, oh, that was actually smart.
+Like, so specifically, like it's it's a research institute.
+It's NSF, it's research, it's intended to fund scientific research.
+And so clearly, yeah, customer support emails are like, you know, the 14th version of the Mac client, like, is not.
+Yeah, so maybe that's uh uh an initial sign of product market fit is when the university says, you know what, we're we're done with you using our resources here.
+You've outgrown this university.
+Exactly.
+That happened kind of with Google, too, I think, later on.
+Right, yeah, right.
+At some point, Google would have taken over the entire computer science department.
+Yeah.
+Right, eating all the computers, and it was, yeah, you get kicked out of the nest.
+Yeah.
+So so they were kind of pushing you out of the nest.
+So I think so.
+In retrospect, they did exactly the right thing.
+They and they did exactly the right thing at exactly the right time.
+What makes a small robot ready to sell?
+This discussion examines how getting back up became a launch milestone for Hugging Face's robotics effort.
+Well, I don't want to, I don't want to leave without talking about physical robotics.
+10 years building, you know, software and LLMs, but right above your right shoulder there is the microduck.
+You bought this company that was making these little robots for kids to kind of play with, it seemed.
+I see it moving around.
+And now that's the more polished version.
+Are you going to be in the toy business?
+I don't know what his name is, what their name is.
+Or is there something bigger at play, as I as the audience might suspect?
+Is this a side quest or a real business?
+Is what everybody wants to know?
+No, it's it's uh it's it's quite uh an important um you know endeavor for us.
+Um the interesting data point is that robotics data sets are the second most popular data sets on Hugging Face now.
+Uh so we're really seeing an explosion in terms of usage uh for robotics AI.
+Yeah, obviously, the real world is kind of like the next frontier for AI.
+So we're starting to see uh builders using, so I have like uh Richimini here, which is like a which is like a $500 desktop robot that's not moving, and then Micro Ducks that is like an autonomous robot that can walk around your your house or your office.
+That's also $500.
+It's like the the first affordable uh real AI robots that you can train uh reinforcement learning models on.
+And we're seeing uh people doing very serious work on it.
+Uh, you know, building world models, validating world models, gathering data sets thanks thanks to it.
+So obviously, you know, it looks like a toy.
+Um, it's cute to look at.
+Uh, and I think that's part of the appeal.
+If uh as was telling you, I have two two baby girls, so just seeing them like falling around microduct is is kind of like uh a better vision than uh you know, some of the dystopian humanity.
+Yeah, the terminator, yeah, exactly.
+Stepping on people's skulls and crushing them, yes.
+But uh AI builders are doing uh serious work on it.
+We we sold um almost 50,000 of them this year.
+50,000 of them.
+Wow, that's quite a side hustle.
+25 million dollars worth.
+It's probably the most popular robot of the year.
+Uh unbelievable.
+Yeah, it's it's quite fun to see, and uh, you know, we'll we'll keep going.
+We have a lot of uh other things for for next year.
+Uh and we'll keep it.
+Right now, yeah.
+The interesting story is that we've had the design of the microdock for uh around three years, but the problem is that AI wasn't good enough for it to get back up each time it would fall on any surface.
+You know, you you have slopes behind you, but obviously we have carpets, you have like stairs, you have like different surfaces, and so before the beginning of this year, AI wasn't good enough for the robot to be able to get back up in any uh context.
+Uh and it reached this threshold uh early this year, and so we were like, okay, now that it can get back up, we're gonna sell it.
+And uh, and that's when we decided spotting a bubble isn't the same as profiting from it.
+This discussion uses the financial crisis and housing leverage to examine that gap.
+But but let's say with the GFC for a minute.
+It's obvious markets are sometimes irrational, prices occasionally become completely unmoored from reality.
+Bubbles are very obvious in the in hindsight and retrospect.
+Um, but exploiting what appears to be obvious inefficiencies and doing so profitably remains extremely difficult.
+How should the average investor reconcile the the ways that markets are occasionally irrational and how difficult it is to take advantage of them?
+Yeah, I think the I mean it is really hard.
+And and that's what Schiller, his basic idea that markets overshoot is really widely accepted in in finance now.
+Everybody and the and the idea that when valuations are really high relative to fundamentals that returns are gonna be lower going forward.
+When in a perfectly rational market, if valuations were really high, that should just mean earnings are gonna go up a lot more.
+Um and that it that is not what has happened over time.
+But yeah, timing it, and this was happened at the Nobel, Fama, you know, in general, they tried to get along and Schiller said nice things about Fama, but Fama couldn't quite bring himself to say that much nice about Schiller and brought up that, well, you know, when Schiller first sort of went public warning about the stock market being too high, that was in 1996.
+And it went up a whole lot more after that.
+It was Schiller and Alan Greenspan, whose famous irrational exuberance speech was December of that year.
+Yeah, which followed up a visit from Schiller and student John Campbell sharing this research about how high valuations lead to lower returns going forward.
+And then when Schiller's warnings about housing markets were at their peak, that was like three years before housing prices stopped going up.
+And I don't think Schiller was ever trying to say it's gonna fall tomorrow.
+He was just sort of pointing out we're in riskier times.
+But and and it's always that that's been part of this sort of people talking past each other.
+That all that Fama at this point is saying about markets being efficient is that it's hard to make money off their inefficiencies.
+He doesn't really defend the idea that they're perfectly rational anymore.
+Right.
+If prices reflect all the known information, unless you have some really specific unknown information, it's going to be really hard to beat that, at least from a market timing perspective, whether it's housing or or equities.
+And that was that was an issue with stock investors back in 1929, but less so in recent years, both because of margin requirements and because there just isn't that quite that level of margin investing.
+Although, I mean, people use options in ways that are sort of similar to that.
+Canva's eight-month rebuild offers a look at how editing AP has helped turn an internal coding agent into Cora, a platform-wide assistant.
+In the staff memo to about the layoffs, you refer to this as a refounding moment for Canva.
+The new product you announced this week, Cora, it's the result of an eight-month rebuild of your core product.
+Is Cora itself the refounding, or is it a byproduct of the refounding?
+Cora is a byproduct of the refounding.
+We'd been working on a number of streams for some years now.
+And then in April, we had to radically reduce costs on the on the way we're serving our AI products.
+Cora itself actually came about, there was a number of work streams that landed all just a few weeks ago, and they came together.
+It was able to interoperate with the system we'd been building for the last 13 years.
+The same thing we'd been tackling for a long time was like how to bring the full power of AI and intelligence and to be able to have it an affordable cost for everyone.
+And then we'd been like having a lot of bets and try, you know, a lot of work streams towards this.
+And then literally three weeks ago, it came together in like and literally blew our minds.
+So what were these two work streams?
+One was we were building there was something that we were calling Danny Code that was Canva with maximum intelligence built outside that we're using to um do a lot of our work that was in HTML.
+And at the Canva Design Format, which is the format that we've been building for 13 years, um, we didn't know that we were going to be able to get to the same intelligence as as what we were able to achieve with HTML.
+And so this thing called Danny Code, which was built by someone called Danny, um, was being built into Canva as our coding product.
+And then another work stream was um building out the APIs, the editing APIs, so taking all of Canvas capabilities and turning it into APIs.
+Those two things came together and meant that all of a sudden all of the pet 13 years of work could actually be at maximum intelligence and affordable and just work in a way that like was extraordinary.
+The first time I was using it was on my phone, and I was just like, create a website, create a doc.
+I was pretending I was a potato farmer, I needed to sell some potato potatoes.
+Potatoes.
+That's your default game.
+Okay, yeah.
+And it was just like it was literally just nailing it one after the other.
+And I was able to say, take my doc and turn it into social media posts and make it more Christmassy.
+And it was just this thing that was just working like unbelievably well.
+And then I write an email to the team each week that's called my Sunday Musings.
+And I just started to rely on it, I'd use it to go and fact check data to go and look across Slack and get statuses for things, and just like, you know, all sorts of different things that I would typically have to go to a variety of tools to do could all just happen inside Quora.
+And so, like by the end of that Sunday, my mind was just completely blown that this was absolutely the future of our AI products, and it was working exceptionally well.
+And so, within a very short space of time, realized that we needed to radically change the way we're doing things and towards this direction.
+And it would have been the thing that like the holy grail we've been working towards for some years, and then we started to share it with different cohorts of our community, and it was blowing their minds too.
+And so people were just throwing the hardest knowledge work that they had at it, and it was just like doing an extraordinary job.
+And it came together in a very short period of time.
+But after many years of investment, I must add.
+And so this agent was initially for internal work, it wasn't necessarily for customers, but once you could see what was possible with it, you're like, we got to get this out to our users.
+Yeah, that's exactly right.
+So it was starting off in internal, and then it was going to be just Canva code.
+And then it just became all of all of Canva.
+Because previously we had a number of agents, like a different agent for each of our design types in Canva.
+And then this one was just able to work extraordinarily well across all of all of the things.
+We'd been working so hard on a cost reduction.
+We'd reduce the cost by 90% since April.
+And then being able to have this work across everything for both ends of the cost spectrum was extraordinary.
+And the pace at which you've gone from sort of recognizing that, oh, this is an improvement to what you have to actually putting it out.
+Could you have done that if you had your old structure?
+I don't think so.
+I think one of the things that this new structure has really enabled is what we call goal squads.
+And so goal squads is bring people from across the company together to rally.
+And so what we had become was very like organizationally structured.
+And so it meant that people working on AI were in the AI group and people that were working on the editor in an editor group.
+And actually, Corey is a result of people coming from AI and people coming from the editor and people coming from all ends of the company.
+And then the that goal squad started off with a small team and now it's been hundreds of people helping to bring this to life in a really short order of time.
+That's the daily rundown.
+Thanks for listening.

@@ -1,0 +1,865 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:08.560
+Today we trace the web's early growth, a robots recovery milestone, the limits of bubble spotting, and Canvas AI rebuild.
+
+2
+00:00:08.560 --> 00:00:13.920
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:13.920 --> 00:00:24.800
+This replay explores why Mosaics builders developed both a browser and server to kickstart web adoption and where research funding hit its limits.
+
+4
+00:00:25.200 --> 00:00:27.200
+So that what we needed to have was a network effect.
+
+5
+00:00:27.440 --> 00:00:28.960
+We needed to have a flywheel kick in.
+
+6
+00:00:28.960 --> 00:00:31.280
+We did the browser, we also did the web server at the same time.
+
+7
+00:00:31.280 --> 00:00:38.560
+And that web server actually now is Apache is the modern descendant of that web server over the last uh 25, 30 years.
+
+8
+00:00:38.720 --> 00:00:41.040
+What we needed was a with kind of a ping pong effect, right?
+
+9
+00:00:41.040 --> 00:00:50.080
+Where because what you want is the flywheel where like more people reading with the browser, at least for more people wanting to publish with the server, the more people who publish this the server, the more incentive there is to read, and then you get the four-wheel effect.
+
+10
+00:00:50.080 --> 00:00:51.280
+Um so what we needed for that.
+
+11
+00:00:51.280 --> 00:00:54.400
+The advantage we had um is we, you know, we basically had a hack.
+
+12
+00:00:54.720 --> 00:01:03.120
+Um things we say at our firm is if you're gonna start a new network effects are like the best businesses in the world, but to get a network effect going to get through the bootstrap phase, you need some hack.
+
+13
+00:01:03.120 --> 00:01:08.160
+You need some strategy to kind of get you through that that initial phase to the to the flywheel catching.
+
+14
+00:01:08.160 --> 00:01:13.920
+And so our hack actually was was actually uh was it was the fact well the internet is the it was the the you know, sort of the NSF net.
+
+15
+00:01:14.000 --> 00:01:16.560
+The other hack actually was at the time um internet newsgroups.
+
+16
+00:01:16.560 --> 00:01:18.800
+Um and so we're actually the care the carrier.
+
+17
+00:01:18.800 --> 00:01:19.280
+Yep.
+
+18
+00:01:19.280 --> 00:01:25.920
+Um and so it just like it turned out, and this is one of those kind of stroke of luck things, it just turned out there was like there was latent demand.
+
+19
+00:01:25.920 --> 00:01:27.520
+There were enough people on this thing.
+
+20
+00:01:27.520 --> 00:01:29.200
+There weren't so it kind of goes back to the list.
+
+21
+00:01:29.200 --> 00:01:31.200
+They weren't online at the same time, but they were online.
+
+22
+00:01:31.200 --> 00:01:31.520
+Yep.
+
+23
+00:01:31.520 --> 00:01:39.600
+Um and so there were enough people online where you could um, you know, there was a big incentive to be able to share even to the number small number of people who were there.
+
+24
+00:01:39.600 --> 00:01:42.960
+Um, and then there was a big incentive to consume if there was anything at all to read.
+
+25
+00:01:42.960 --> 00:01:43.360
+Yep.
+
+26
+00:01:43.360 --> 00:01:47.920
+Um and then this was like the prototypical or early adopter crowd where they just like to, you know, like to try new things.
+
+27
+00:01:47.920 --> 00:01:53.280
+And so there were a set of internet news groups that were kind of actively debating and discussing, you know, all all these kinds of topics.
+
+28
+00:01:53.280 --> 00:01:56.680
+Um and so we were basically able to, you know, just kind of use that as the carrier wave.
+
+29
+00:01:56.680 --> 00:01:58.400
+One of the first blogs was a page I maintained.
+
+30
+00:01:58.400 --> 00:02:01.240
+I wouldn't say it was the first one, not necessarily, but it was one of the first ones.
+
+31
+00:01:59.840 --> 00:02:02.840
+So we had what was called the what's new page.
+
+32
+00:02:03.320 --> 00:02:11.160
+Um and the what's new page literally, I would update it every you know, you didn't get into work and update it every morning, um, or say when I got into work late in the afternoon, as the case might be.
+
+33
+00:02:11.400 --> 00:02:13.560
+It probably started out as just everything that's there.
+
+34
+00:02:13.560 --> 00:02:16.040
+No, it's literally every new website, right?
+
+35
+00:02:16.040 --> 00:02:23.000
+And it was literally like I would just get emailed, like, okay, you know, I launch a new website that's got the menu of my favorite Indian restaurant and you know, Cardiff.
+
+36
+00:02:23.400 --> 00:02:27.320
+Um I've got a new website that has, you know, lyrics for the REM songs, right?
+
+37
+00:02:27.400 --> 00:02:28.920
+It was just like random stuff like that.
+
+38
+00:02:28.920 --> 00:02:31.000
+Yeah, a lot of it was just people experimenting.
+
+39
+00:02:31.000 --> 00:02:35.080
+Um so it was literally, and you know, it started out being like one a day.
+
+40
+00:02:35.240 --> 00:02:40.280
+I was like, okay, and then it started being two a day, and then it started being three a day, and then it went to five and ten, twenty, thirty a day.
+
+41
+00:02:40.280 --> 00:02:43.320
+And so and you could you could just you could kind of there were two ways to see the flywheel.
+
+42
+00:02:43.320 --> 00:02:44.520
+One was the incoming email.
+
+43
+00:02:44.520 --> 00:02:47.320
+There were two incoming email boxes where you could see the flywheel kick in.
+
+44
+00:02:47.320 --> 00:02:50.920
+One was entries for the what's new page, because the what's new page was the main distribution method.
+
+45
+00:02:50.920 --> 00:02:51.160
+Yep.
+
+46
+00:02:51.160 --> 00:02:53.240
+It was the main way people were finding out about new web pages, yeah.
+
+47
+00:02:53.240 --> 00:02:55.640
+Because this is pre-Google and everything else for Yahoo.
+
+48
+00:02:55.640 --> 00:02:59.080
+Um, but the other uh the other email was customer support email for the browser.
+
+49
+00:02:59.080 --> 00:02:59.480
+Uh-huh.
+
+50
+00:02:59.560 --> 00:03:01.320
+Um, which was the thing the thing that was.
+
+51
+00:03:01.480 --> 00:03:02.440
+The ones you didn't want to get.
+
+52
+00:03:02.440 --> 00:03:03.480
+The thing that almost killed me.
+
+53
+00:03:03.480 --> 00:03:03.880
+Okay.
+
+54
+00:03:03.880 --> 00:03:06.760
+Uh was providing customer support for the entire internet.
+
+55
+00:03:06.760 --> 00:03:10.440
+Um but that's another part of this part of the story later on.
+
+56
+00:03:10.440 --> 00:03:13.960
+So so basically, so literally what happened was so we this this whole thing started taking off.
+
+57
+00:03:13.960 --> 00:03:18.520
+The more and more people at our at at Illinois started working on this, the team size started to expand.
+
+58
+00:03:18.520 --> 00:03:19.480
+We became more ambitious.
+
+59
+00:03:19.480 --> 00:03:23.640
+And then we went, we actually went for the second round of NSF National Science Foundation funding.
+
+60
+00:03:23.640 --> 00:03:24.920
+This is all all this is happening.
+
+61
+00:03:24.920 --> 00:03:28.360
+My, I mean, I was yeah, I was making minimum wage, six dollars twenty five cents an hour.
+
+62
+00:03:28.360 --> 00:03:33.400
+But that six dollars and twenty-five cents an hour is being paid for by the National Science Foundation through a very generous, generous grant.
+
+63
+00:03:33.400 --> 00:03:34.520
+And I'm grateful for that.
+
+64
+00:03:34.520 --> 00:03:35.880
+At least you didn't get diluted.
+
+65
+00:03:35.880 --> 00:03:36.360
+Uh no.
+
+66
+00:03:36.920 --> 00:03:40.840
+It was hard to dilute six dollars and twenty five cents an hour, in fairness.
+
+67
+00:03:40.840 --> 00:03:42.680
+Uh they say keep your burn rate low.
+
+68
+00:03:42.680 --> 00:03:44.280
+Yeah, that's that's that's a good way to do it.
+
+69
+00:03:44.560 --> 00:03:45.520
+Mission accomplished.
+
+70
+00:03:44.920 --> 00:03:49.600
+Um so we actually went, we actually, so literally what was happening was we were we were just it was working.
+
+71
+00:03:49.680 --> 00:03:58.400
+And so we had the, we were the dog that caught the bus, you know, kind of thing, where it's just like the low, like literally what happened was, you know, the number of customer support emails per day was like, you know, 100 and then 200 and then 300.
+
+72
+00:03:58.400 --> 00:04:00.320
+Um, and then you know, kind of up into the right.
+
+73
+00:04:00.320 --> 00:04:07.040
+So we went to uh NSF for grant number two to basically like you know, basically make this thing real, like and kind of fully build it out.
+
+74
+00:04:07.040 --> 00:04:09.280
+And of course, they denied the grant.
+
+75
+00:04:10.320 --> 00:04:13.760
+Right well, we we don't want to pay money to take all these support emails.
+
+76
+00:04:13.760 --> 00:04:16.720
+Yeah, exactly, which is literally an and what I at the time I was like, well, that's kind of ear.
+
+77
+00:04:16.800 --> 00:04:19.120
+It's kind of, you know, they have a thing that's working and they're shutting off the money.
+
+78
+00:04:19.120 --> 00:04:20.720
+Like, okay, that seems kind of dumb.
+
+79
+00:04:20.720 --> 00:04:23.600
+And then I realized actually later on, I was like, oh, that was actually smart.
+
+80
+00:04:23.600 --> 00:04:26.320
+Like, so specifically, like it's it's a research institute.
+
+81
+00:04:26.320 --> 00:04:29.520
+It's NSF, it's research, it's intended to fund scientific research.
+
+82
+00:04:29.520 --> 00:04:34.080
+And so clearly, yeah, customer support emails are like, you know, the 14th version of the Mac client, like, is not.
+
+83
+00:04:34.400 --> 00:04:42.400
+Yeah, so maybe that's uh uh an initial sign of product market fit is when the university says, you know what, we're we're done with you using our resources here.
+
+84
+00:04:42.400 --> 00:04:43.680
+You've outgrown this university.
+
+85
+00:04:43.920 --> 00:04:44.320
+Exactly.
+
+86
+00:04:44.320 --> 00:04:46.400
+That happened kind of with Google, too, I think, later on.
+
+87
+00:04:46.640 --> 00:04:47.280
+Right, yeah, right.
+
+88
+00:04:47.280 --> 00:04:49.520
+At some point, Google would have taken over the entire computer science department.
+
+89
+00:04:49.520 --> 00:04:49.840
+Yeah.
+
+90
+00:04:49.840 --> 00:04:52.400
+Right, eating all the computers, and it was, yeah, you get kicked out of the nest.
+
+91
+00:04:52.640 --> 00:04:52.880
+Yeah.
+
+92
+00:04:52.880 --> 00:04:55.200
+So so they were kind of pushing you out of the nest.
+
+93
+00:04:55.440 --> 00:04:56.240
+So I think so.
+
+94
+00:04:56.240 --> 00:04:57.680
+In retrospect, they did exactly the right thing.
+
+95
+00:04:57.680 --> 00:05:01.120
+They and they did exactly the right thing at exactly the right time.
+
+96
+00:05:01.600 --> 00:05:04.320
+What makes a small robot ready to sell?
+
+97
+00:05:04.320 --> 00:05:10.400
+This discussion examines how getting back up became a launch milestone for Hugging Face's robotics effort.
+
+98
+00:05:12.400 --> 00:05:15.840
+Well, I don't want to, I don't want to leave without talking about physical robotics.
+
+99
+00:05:16.080 --> 00:05:23.600
+10 years building, you know, software and LLMs, but right above your right shoulder there is the microduck.
+
+100
+00:05:23.600 --> 00:05:30.120
+You bought this company that was making these little robots for kids to kind of play with, it seemed.
+
+101
+00:05:29.680 --> 00:05:36.200
+I see it moving around.
+
+102
+00:05:30.120 --> 00:05:32.680
+And now that's the more polished version.
+
+103
+00:05:32.680 --> 00:05:35.160
+Are you going to be in the toy business?
+
+104
+00:05:36.280 --> 00:05:38.840
+I don't know what his name is, what their name is.
+
+105
+00:05:38.840 --> 00:05:42.440
+Or is there something bigger at play, as I as the audience might suspect?
+
+106
+00:05:42.440 --> 00:05:44.600
+Is this a side quest or a real business?
+
+107
+00:05:44.600 --> 00:05:45.640
+Is what everybody wants to know?
+
+108
+00:05:45.880 --> 00:05:51.240
+No, it's it's uh it's it's quite uh an important um you know endeavor for us.
+
+109
+00:05:51.240 --> 00:05:59.320
+Um the interesting data point is that robotics data sets are the second most popular data sets on Hugging Face now.
+
+110
+00:05:59.800 --> 00:06:07.000
+Uh so we're really seeing an explosion in terms of usage uh for robotics AI.
+
+111
+00:06:07.000 --> 00:06:12.120
+Yeah, obviously, the real world is kind of like the next frontier for AI.
+
+112
+00:06:12.120 --> 00:06:28.840
+So we're starting to see uh builders using, so I have like uh Richimini here, which is like a which is like a $500 desktop robot that's not moving, and then Micro Ducks that is like an autonomous robot that can walk around your your house or your office.
+
+113
+00:06:28.840 --> 00:06:30.520
+That's also $500.
+
+114
+00:06:30.520 --> 00:06:38.200
+It's like the the first affordable uh real AI robots that you can train uh reinforcement learning models on.
+
+115
+00:06:38.200 --> 00:06:41.720
+And we're seeing uh people doing very serious work on it.
+
+116
+00:06:42.120 --> 00:06:49.320
+Uh, you know, building world models, validating world models, gathering data sets thanks thanks to it.
+
+117
+00:06:49.320 --> 00:06:52.120
+So obviously, you know, it looks like a toy.
+
+118
+00:06:52.120 --> 00:06:54.040
+Um, it's cute to look at.
+
+119
+00:06:54.040 --> 00:06:56.200
+Uh, and I think that's part of the appeal.
+
+120
+00:06:56.200 --> 00:07:08.600
+If uh as was telling you, I have two two baby girls, so just seeing them like falling around microduct is is kind of like uh a better vision than uh you know, some of the dystopian humanity.
+
+121
+00:07:08.680 --> 00:07:10.360
+Yeah, the terminator, yeah, exactly.
+
+122
+00:07:10.600 --> 00:07:13.160
+Stepping on people's skulls and crushing them, yes.
+
+123
+00:07:13.160 --> 00:07:16.480
+But uh AI builders are doing uh serious work on it.
+
+124
+00:07:16.480 --> 00:07:20.640
+We we sold um almost 50,000 of them this year.
+
+125
+00:07:20.880 --> 00:07:21.920
+50,000 of them.
+
+126
+00:07:21.920 --> 00:07:23.360
+Wow, that's quite a side hustle.
+
+127
+00:07:24.480 --> 00:07:26.880
+25 million dollars worth.
+
+128
+00:07:26.880 --> 00:07:29.600
+It's probably the most popular robot of the year.
+
+129
+00:07:29.600 --> 00:07:31.120
+Uh unbelievable.
+
+130
+00:07:31.360 --> 00:07:35.440
+Yeah, it's it's quite fun to see, and uh, you know, we'll we'll keep going.
+
+131
+00:07:35.440 --> 00:07:39.760
+We have a lot of uh other things for for next year.
+
+132
+00:07:39.760 --> 00:07:40.960
+Uh and we'll keep it.
+
+133
+00:07:43.600 --> 00:07:44.640
+Right now, yeah.
+
+134
+00:07:44.640 --> 00:08:02.000
+The interesting story is that we've had the design of the microdock for uh around three years, but the problem is that AI wasn't good enough for it to get back up each time it would fall on any surface.
+
+135
+00:08:02.000 --> 00:08:20.000
+You know, you you have slopes behind you, but obviously we have carpets, you have like stairs, you have like different surfaces, and so before the beginning of this year, AI wasn't good enough for the robot to be able to get back up in any uh context.
+
+136
+00:08:20.000 --> 00:08:28.720
+Uh and it reached this threshold uh early this year, and so we were like, okay, now that it can get back up, we're gonna sell it.
+
+137
+00:08:29.200 --> 00:08:35.600
+And uh, and that's when we decided spotting a bubble isn't the same as profiting from it.
+
+138
+00:08:35.600 --> 00:08:42.560
+This discussion uses the financial crisis and housing leverage to examine that gap.
+
+139
+00:08:42.560 --> 00:08:45.680
+But but let's say with the GFC for a minute.
+
+140
+00:08:45.680 --> 00:08:53.760
+It's obvious markets are sometimes irrational, prices occasionally become completely unmoored from reality.
+
+141
+00:08:53.760 --> 00:08:58.480
+Bubbles are very obvious in the in hindsight and retrospect.
+
+142
+00:08:58.480 --> 00:09:09.560
+Um, but exploiting what appears to be obvious inefficiencies and doing so profitably remains extremely difficult.
+
+143
+00:09:09.560 --> 00:09:21.480
+How should the average investor reconcile the the ways that markets are occasionally irrational and how difficult it is to take advantage of them?
+
+144
+00:09:21.800 --> 00:09:25.000
+Yeah, I think the I mean it is really hard.
+
+145
+00:09:25.000 --> 00:09:33.800
+And and that's what Schiller, his basic idea that markets overshoot is really widely accepted in in finance now.
+
+146
+00:09:33.800 --> 00:09:42.520
+Everybody and the and the idea that when valuations are really high relative to fundamentals that returns are gonna be lower going forward.
+
+147
+00:09:42.520 --> 00:09:48.520
+When in a perfectly rational market, if valuations were really high, that should just mean earnings are gonna go up a lot more.
+
+148
+00:09:48.520 --> 00:09:53.160
+Um and that it that is not what has happened over time.
+
+149
+00:09:53.160 --> 00:10:14.280
+But yeah, timing it, and this was happened at the Nobel, Fama, you know, in general, they tried to get along and Schiller said nice things about Fama, but Fama couldn't quite bring himself to say that much nice about Schiller and brought up that, well, you know, when Schiller first sort of went public warning about the stock market being too high, that was in 1996.
+
+150
+00:10:14.280 --> 00:10:16.600
+And it went up a whole lot more after that.
+
+151
+00:10:17.160 --> 00:10:23.960
+It was Schiller and Alan Greenspan, whose famous irrational exuberance speech was December of that year.
+
+152
+00:10:24.200 --> 00:10:33.240
+Yeah, which followed up a visit from Schiller and student John Campbell sharing this research about how high valuations lead to lower returns going forward.
+
+153
+00:10:33.240 --> 00:10:41.160
+And then when Schiller's warnings about housing markets were at their peak, that was like three years before housing prices stopped going up.
+
+154
+00:10:41.160 --> 00:10:45.000
+And I don't think Schiller was ever trying to say it's gonna fall tomorrow.
+
+155
+00:10:44.960 --> 00:10:47.680
+He was just sort of pointing out we're in riskier times.
+
+156
+00:10:47.680 --> 00:10:52.160
+But and and it's always that that's been part of this sort of people talking past each other.
+
+157
+00:10:52.160 --> 00:10:59.280
+That all that Fama at this point is saying about markets being efficient is that it's hard to make money off their inefficiencies.
+
+158
+00:10:59.280 --> 00:11:02.800
+He doesn't really defend the idea that they're perfectly rational anymore.
+
+159
+00:11:02.800 --> 00:11:03.040
+Right.
+
+160
+00:11:03.040 --> 00:11:18.880
+If prices reflect all the known information, unless you have some really specific unknown information, it's going to be really hard to beat that, at least from a market timing perspective, whether it's housing or or equities.
+
+161
+00:12:02.720 --> 00:12:14.640
+And that was that was an issue with stock investors back in 1929, but less so in recent years, both because of margin requirements and because there just isn't that quite that level of margin investing.
+
+162
+00:12:14.640 --> 00:12:20.000
+Although, I mean, people use options in ways that are sort of similar to that.
+
+163
+00:12:20.400 --> 00:12:30.000
+Canva's eight-month rebuild offers a look at how editing AP has helped turn an internal coding agent into Cora, a platform-wide assistant.
+
+164
+00:12:31.240 --> 00:12:37.640
+In the staff memo to about the layoffs, you refer to this as a refounding moment for Canva.
+
+165
+00:12:37.640 --> 00:12:45.240
+The new product you announced this week, Cora, it's the result of an eight-month rebuild of your core product.
+
+166
+00:12:45.480 --> 00:12:52.120
+Is Cora itself the refounding, or is it a byproduct of the refounding?
+
+167
+00:12:52.120 --> 00:12:55.160
+Cora is a byproduct of the refounding.
+
+168
+00:12:55.160 --> 00:12:58.520
+We'd been working on a number of streams for some years now.
+
+169
+00:12:58.520 --> 00:13:05.560
+And then in April, we had to radically reduce costs on the on the way we're serving our AI products.
+
+170
+00:13:05.560 --> 00:13:12.040
+Cora itself actually came about, there was a number of work streams that landed all just a few weeks ago, and they came together.
+
+171
+00:13:12.040 --> 00:13:15.960
+It was able to interoperate with the system we'd been building for the last 13 years.
+
+172
+00:13:15.960 --> 00:13:25.880
+The same thing we'd been tackling for a long time was like how to bring the full power of AI and intelligence and to be able to have it an affordable cost for everyone.
+
+173
+00:13:25.880 --> 00:13:31.240
+And then we'd been like having a lot of bets and try, you know, a lot of work streams towards this.
+
+174
+00:13:31.240 --> 00:13:36.680
+And then literally three weeks ago, it came together in like and literally blew our minds.
+
+175
+00:13:36.680 --> 00:13:39.080
+So what were these two work streams?
+
+176
+00:13:39.080 --> 00:13:53.240
+One was we were building there was something that we were calling Danny Code that was Canva with maximum intelligence built outside that we're using to um do a lot of our work that was in HTML.
+
+177
+00:13:53.240 --> 00:14:04.680
+And at the Canva Design Format, which is the format that we've been building for 13 years, um, we didn't know that we were going to be able to get to the same intelligence as as what we were able to achieve with HTML.
+
+178
+00:14:04.680 --> 00:14:11.880
+And so this thing called Danny Code, which was built by someone called Danny, um, was being built into Canva as our coding product.
+
+179
+00:14:11.880 --> 00:14:19.040
+And then another work stream was um building out the APIs, the editing APIs, so taking all of Canvas capabilities and turning it into APIs.
+
+180
+00:14:19.280 --> 00:14:34.400
+Those two things came together and meant that all of a sudden all of the pet 13 years of work could actually be at maximum intelligence and affordable and just work in a way that like was extraordinary.
+
+181
+00:14:34.400 --> 00:14:38.880
+The first time I was using it was on my phone, and I was just like, create a website, create a doc.
+
+182
+00:14:38.880 --> 00:14:42.480
+I was pretending I was a potato farmer, I needed to sell some potato potatoes.
+
+183
+00:14:42.800 --> 00:14:43.280
+Potatoes.
+
+184
+00:14:43.280 --> 00:14:44.400
+That's your default game.
+
+185
+00:14:44.400 --> 00:14:45.200
+Okay, yeah.
+
+186
+00:14:45.200 --> 00:14:48.800
+And it was just like it was literally just nailing it one after the other.
+
+187
+00:14:48.800 --> 00:14:53.120
+And I was able to say, take my doc and turn it into social media posts and make it more Christmassy.
+
+188
+00:14:53.120 --> 00:14:56.960
+And it was just this thing that was just working like unbelievably well.
+
+189
+00:14:56.960 --> 00:15:01.040
+And then I write an email to the team each week that's called my Sunday Musings.
+
+190
+00:15:01.040 --> 00:15:15.040
+And I just started to rely on it, I'd use it to go and fact check data to go and look across Slack and get statuses for things, and just like, you know, all sorts of different things that I would typically have to go to a variety of tools to do could all just happen inside Quora.
+
+191
+00:15:15.040 --> 00:15:24.160
+And so, like by the end of that Sunday, my mind was just completely blown that this was absolutely the future of our AI products, and it was working exceptionally well.
+
+192
+00:15:24.160 --> 00:15:31.600
+And so, within a very short space of time, realized that we needed to radically change the way we're doing things and towards this direction.
+
+193
+00:15:31.600 --> 00:15:40.720
+And it would have been the thing that like the holy grail we've been working towards for some years, and then we started to share it with different cohorts of our community, and it was blowing their minds too.
+
+194
+00:15:40.720 --> 00:15:46.400
+And so people were just throwing the hardest knowledge work that they had at it, and it was just like doing an extraordinary job.
+
+195
+00:15:46.400 --> 00:15:48.480
+And it came together in a very short period of time.
+
+196
+00:15:48.480 --> 00:15:51.200
+But after many years of investment, I must add.
+
+197
+00:15:51.200 --> 00:16:03.320
+And so this agent was initially for internal work, it wasn't necessarily for customers, but once you could see what was possible with it, you're like, we got to get this out to our users.
+
+198
+00:15:59.840 --> 00:16:04.760
+Yeah, that's exactly right.
+
+199
+00:16:04.840 --> 00:16:09.240
+So it was starting off in internal, and then it was going to be just Canva code.
+
+200
+00:16:09.240 --> 00:16:11.960
+And then it just became all of all of Canva.
+
+201
+00:16:11.960 --> 00:16:16.840
+Because previously we had a number of agents, like a different agent for each of our design types in Canva.
+
+202
+00:16:16.840 --> 00:16:21.320
+And then this one was just able to work extraordinarily well across all of all of the things.
+
+203
+00:16:21.320 --> 00:16:24.680
+We'd been working so hard on a cost reduction.
+
+204
+00:16:24.680 --> 00:16:27.720
+We'd reduce the cost by 90% since April.
+
+205
+00:16:27.720 --> 00:16:34.520
+And then being able to have this work across everything for both ends of the cost spectrum was extraordinary.
+
+206
+00:16:34.840 --> 00:16:42.520
+And the pace at which you've gone from sort of recognizing that, oh, this is an improvement to what you have to actually putting it out.
+
+207
+00:16:42.520 --> 00:16:45.720
+Could you have done that if you had your old structure?
+
+208
+00:16:45.720 --> 00:16:46.920
+I don't think so.
+
+209
+00:16:46.920 --> 00:16:51.640
+I think one of the things that this new structure has really enabled is what we call goal squads.
+
+210
+00:16:51.640 --> 00:16:56.040
+And so goal squads is bring people from across the company together to rally.
+
+211
+00:16:56.040 --> 00:17:00.120
+And so what we had become was very like organizationally structured.
+
+212
+00:17:00.120 --> 00:17:05.560
+And so it meant that people working on AI were in the AI group and people that were working on the editor in an editor group.
+
+213
+00:17:05.560 --> 00:17:12.840
+And actually, Corey is a result of people coming from AI and people coming from the editor and people coming from all ends of the company.
+
+214
+00:17:12.840 --> 00:17:23.640
+And then the that goal squad started off with a small team and now it's been hundreds of people helping to bring this to life in a really short order of time.
+
+215
+00:17:23.640 --> 00:17:25.320
+That's the daily rundown.
+
+216
+00:17:25.320 --> 00:17:26.840
+Thanks for listening.
