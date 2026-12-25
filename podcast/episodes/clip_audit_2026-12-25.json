@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-25",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-25_20261225T210804Z_89552/clip_sources/024c321d9b4d52c5/01_Inside_a_systematic_equity_model_incremental_sizin.mp3",
+      "source": "He Wrote the Bible on Options Trading. Euan Sinclair's Warning Isn't the Crash People Expect",
+      "start_time": 3096.44,
+      "end_time": 3317.16,
+      "topic": "Inside a systematic equity model: incremental sizing and operational safeguards"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-25_20261225T210804Z_89552/clip_sources/43412a61d28b3794/00_Safaris_performance_ratchet_prevent_regressions_on.mp3",
+      "source": "REPLAY: Inside Apple Software Design [2019]",
+      "start_time": 680.96,
+      "end_time": 912.0,
+      "topic": "Safari's performance ratchet: prevent regressions on every check-in"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-25_20261225T210804Z_89552/clip_sources/2119efe9620619e4/01_Bitcoin_ETFs_change_the_intermediary_economics_not.mp3",
+      "source": "Eric Balchunas: ETFs Are Eating Asset Management | #663",
+      "start_time": 1759.52,
+      "end_time": 1867.56,
+      "topic": "Bitcoin ETFs change the intermediary economics, not the asset\u2019s risks"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-25_20261225T210804Z_89552/clip_sources/767730c4d5a213ce/01_Measure_management_fees_against_incremental_return.mp3",
+      "source": "Compounding and the Long Game: Masters in Business with Charles Ellis",
+      "start_time": 2099.4,
+      "end_time": 2256.52,
+      "topic": "Measure management fees against incremental returns"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "7fbee374309e06160095368bb88e60670e3a891d1fc4580e982af11ba87a5787",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "024c321d9b4d52c5064ffcac226f5c1ca280d6c80f3167db4506284356014304",
+      "selector_episode_key": "|He Wrote the Bible on Options Trading. Euan Sinclair's Warning Isn't the Crash People Expect|2026-12-24T19:00:00+00:00",
+      "credit": {
+        "title": "He Wrote the Bible on Options Trading. Euan Sinclair's Warning Isn't the Crash People Expect",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/He-Wrote-the-Bible-on-Options-Trading--Euan-Sinclairs-Warning-Isnt-the-Crash-People-Expect-e3uv50b",
+        "audio_url": "https://traffic.megaphone.fm/APO9894779786.mp3",
+        "transcript_url": "",
+        "published": "2026-12-24T19:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/024c321d9b4d52c5/metadata.json",
+        "sha256": "fc699b1635200398a24c52d8654ed6fd72f504fe0e35087d6e4e9a2c951061aa"
+      },
+      "original_clip": {
+        "path": "clip_sources/024c321d9b4d52c5/00_Risk_premium_versus_inefficiency_different_sources.mp3",
+        "sha256": "66c7e49b67fb748c0268f07674447fddae776ba13d726a929f2356d25d853d2c"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 2,
+      "source_id": "43412a61d28b37941b25040d3d496bf4696a0dae59cbcfad3fc4cabd04c64117",
+      "selector_episode_key": "|REPLAY: Inside Apple Software Design [2019]|2026-12-25T11:00:00+00:00",
+      "credit": {
+        "title": "REPLAY: Inside Apple Software Design [2019]",
+        "podcast": "a16z Podcast",
+        "link": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-25T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/43412a61d28b3794/metadata.json",
+        "sha256": "cd928138d73e55b6b641ef7ee1507f6dcb789778dc77d81cec8a533a18bf5ada"
+      },
+      "original_clip": {
+        "path": "clip_sources/43412a61d28b3794/01_Making_touchscreen_typing_work_by_correcting_inten.mp3",
+        "sha256": "3f21c499581e96408dbc42ee20187742e264d254b2f4ff765fafb16c842ec45b"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 3,
+      "source_id": "2119efe9620619e47c616f7628188017a7bb3cee08fa66a6d6913ec389fa65a7",
+      "selector_episode_key": "|Eric Balchunas: ETFs Are Eating Asset Management | #663|2026-12-25T09:30:00+00:00",
+      "credit": {
+        "title": "Eric Balchunas: ETFs Are Eating Asset Management | #663",
+        "podcast": "The Meb Faber Show - Better Investing",
+        "link": "",
+        "audio_url": "https://traffic.megaphone.fm/TIFM8353817644.mp3",
+        "transcript_url": "",
+        "published": "2026-12-25T09:30:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/2119efe9620619e4/metadata.json",
+        "sha256": "cb3022ba4675824e79703b96bebdd6ee996b79919cff63a52309f58d6fdae4e1"
+      },
+      "original_clip": {
+        "path": "clip_sources/2119efe9620619e4/00_The_bull-market_subsidy_hiding_mutual_funds_declin.mp3",
+        "sha256": "d68c05ca20700ed202a29dbbf0390ba6a4117a0addd58470132bc42e807033a4"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 4,
+      "source_id": "767730c4d5a213cea4f7476c2a55cddca7154644362daa0e67bec0e7c0c5012b",
+      "selector_episode_key": "|Compounding and the Long Game: Masters in Business with Charles Ellis|2026-12-25T10:00:00+00:00",
+      "credit": {
+        "title": "Compounding and the Long Game: Masters in Business with Charles Ellis",
+        "podcast": "Masters in Business",
+        "link": "https://omny.fm/shows/masters-in-business/compounding-and-the-long-game-masters-in-business-with-charles-ellis",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/4e4cd910-40a1-4619-a5f3-ae2b0012ffff/b7bd211d-738b-4bbd-8c4c-b52a010270bb/audio.mp3?utm_source=Podcast&in_playlist=5873a3cb-298f-40bc-b71f-ae2b0013000d",
+        "transcript_url": "",
+        "published": "2026-12-25T10:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/767730c4d5a213ce/metadata.json",
+        "sha256": "5594816cc4a6d8778cd4a3675f12febe41d076d1bbd9176eb169159b45ab6206"
+      },
+      "original_clip": {
+        "path": "clip_sources/767730c4d5a213ce/00_Why_better_investment_tools_erase_rather_than_crea.mp3",
+        "sha256": "63d1ab8a6850eaea34878b6d3d5bf74d19a10c16b8ebbf020390d28d1aa6ad54"
+      }
+    }
+  ]
+}
