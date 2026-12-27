@@ -1,0 +1,162 @@
+Today we explore the long bet behind AI computing, how currency markets and AI investment connect to borrowing costs, and using LLMs to test software designs.
+Source credits and links are in the chapters and show notes.
+This clip traces NVIDIA's six-year investment in CUDA before AI demand arrived, connecting parallel computing to the software foundation behind today's AI boom.
+Now, I need to explain one thing about a GPU because the whole story turns on it.
+A normal processor, a CPU, is like one brilliant mathematician.
+It solves one hard problem at a time really, really, really fast.
+A GPU is like 10,000 high school students, each doing simple arithmetic all at the same time.
+For drawing a video game where every pixel on the screen needs its own little calculation, the 10,000 high school students win.
+Gamers wanted that army to draw better explosions.
+Nobody, including NVIDIA, understood yet what else an army like that could do.
+By the mid-2000s, NVIDIA was a successful gaming company, successful, profitable, and if you asked Wall Street, basically done.
+A nice niche market.
+Make the graphics cards, ship the graphics cards, go home.
+But Jensen noticed something else.
+Scientists were hacking his gaming chips to run physics simulations, weather models, medical imaging.
+It turns out the chips were good for a lot more than modeling explosions in video games.
+So in 2006, NVIDIA launched CUDA, a software platform that lets anybody program a GPU to do any kind of math.
+And Jensen put it on every chip NVIDIA sold.
+Every graphics card a 15-year-old bought to play Call of Duty was now technically a tiny supercomputer.
+It was expensive and made the chips more complicated.
+For years almost nobody used it.
+Analysts kept asking why a graphics company was pouring billions of dollars into a science project.
+And for the better part of a decade, the stock went basically nowhere.
+Then came 2012.
+Three researchers at the University of Toronto, Alex Khrushchevsky, Ilya Sutzkeber, and their professor, Jeffrey Hinton, entered an image recognition contest.
+Their neural network, AlexNet crushed the field.
+They trained it on two NVIDIA gaming cards in Khrushchevsky's bedroom at his parents' house.
+Since Skever went on to co-found OpenAI, Hinton went on to win a Nobel Prize.
+That contest is the moment the modern AI revolution begins.
+The only platform on Earth ready to run it was the one Jensen Huang had been building at a loss for six years.
+One, who benefits by us buying Japanese yen, and who would be hurt if the yen continued to decline in value.
+Okay.
+So the to understand that and to answer that, we need to understand what's called the carry trade.
+And the carry trade is a funny thing where for the last 20 years, US hedge funds and funds generally have borrowed money in Japanese yen at pretty much zero interest.
+So it's free money.
+And then you take that money, and then you buy US government bonds with it, you buy US stocks with it, and now you're getting your 5%, your 10%, your your whatever.
+And so it's it's like a free lunch, basically, right?
+It's amazing.
+But what they then did, because the financial industry uh was a part of for a little while is very greedy, they leveraged that.
+So they borrowed on top of it, and that leverage can be 10 times, 20 times, maybe 40 times.
+So if you borrowed at 40%, 40x, and you then invested that money in, say, the US stock market.
+The US stock market goes down two percent, you've just lost 40 uh 80% of all your money.
+Whoa.
+So a single day down of two percent basically wipes out your fund.
+And that's a problem.
+So I would say it's a little bit of a problem, right?
+And we're talking estimates are it's trillions, nobody knows quite how much.
+It could be 10, it could be 30, nobody really knows, because it's sort of between institutions.
+So we saw this a couple of weeks ago on a Friday where the market dropped very rapidly in 40 minutes, and we lost a good part of a trillion dollars.
+And that's when the government was like, yeah, we need to have a plan B against us.
+Because they're worried that too many people will get wiped out and it will cause global recession.
+Like what's a 2008 banks will fail, right?
+Which is what happened in 2008.
+Because the banks themselves are borrowing on margin?
+It's either the banks or the funds are borrowing from the banks.
+Right.
+And so if they go under, debts become bad.
+And nobody knows where the debt stops, which is the same as 2008.
+Say it's 10 trillion, you don't really know who's ultimately on the hook for the 10 trillion, but it's too much money.
+So why is this happening?
+Because Japan wants to get out of this world where the yen keeps falling in value.
+And if the yen goes up in value, what's the problem with the carry trade?
+Well, you borrowed at no interest.
+But if you have to repay yen that are now worth more, so you need more dollars.
+So what are you going to do?
+The yen goes up if you are that fund.
+Well, you're going to close your trade, which means you have to sell US stocks and US bonds to pay back the yen, right?
+It sounds complicated really complicated, but it's really just like you're borrowing from your neighbor at zero percent interest, and you invested it somewhere, and now you need to pay it back.
+So you need to sell the thing that you invested in.
+So a lot of the stock market, and nobody knows quite how much is held up by this Japanese yen trade.
+Okay, so that's beat number one.
+So we see Besson is like, oh, I'm gonna help Japan out.
+But in reality, based on what you just said, he's certainly helping the US, maybe helping the broader world avoid the rapid unwind of all this.
+Uh, first of all, much of it borrowed on margin, those guys could collapse, and then just everybody sort of pouring back in to sell off their positions is gonna suck liquidity out of the overall system because everybody's selling stocks, that's gonna lower the value.
+You get into a desk, like like Korea just you get margin coal, the whole thing collapses and it's gonna goes fast, very fast.
+Mortgage rates don't simply follow the Fed.
+This discussion explores how different outcomes for AI investment could push borrowing costs in opposite directions heading into 2027.
+So you pointed out with with mortgage rates, even with the stance of the Fed where we might see more hikes, you think mortgage rates are probably close to being at a top.
+Why the divergence there?
+Explain the way you understand mortgage rates versus Fed funds.
+Uh so Fed funds is a very short-term borrowing rate, uh, essentially uh one bank borrowing from another bank to make their some cash, uh day-to-day cash requirement uh condition, which the Federal Reserve said, because if the banks cannot borrow from other bank, at least they can go to the Federal Reserve uh to borrow money.
+So it's not for UM Me for the consumers, uh while the mortgage rate uh generally would follow the directional impact of the Fed uh funds rate.
+So if the Federal Reserve drastically raised interest rate, which they did in 2022, mortgage rate going from 3% to 8%.
+Uh, and and then when the Federal Reserve was saying, well, that could be some rate decline, mortgage rate immediately adjusted to what?
+But aside from the Fed funds rate, there are other factors that impacts mortgage rates.
+For example, just general inflation.
+So if you're a lender and if you think the inflation will continue to be high, well, the money that is returned to you by the borrower would have lost in value.
+So you want to be compensated for that higher inflation.
+So therefore one has to charge a little higher.
+The federal debt, government is borrowing so much, and the federal government is always first in line to borrow the money, while the mortgage market is a step behind that.
+So when the government is eating up so much of the private saving, private capital, there's less mortgage money.
+And I would also introduce the technology company, especially data centers, uh AI-related investment, which just took off uh last couple of years.
+So one may say federal government is first in line, second in line is the technology companies who are borrowing money to build out data centers.
+And after that, maybe the mortgage market.
+Uh so uh that the fact that federal government is borrowing so much, and also the tech companies, at least up to the recent uh stock market correction, or maybe one can say blue wave election result may slow down in data center buildup.
+Uh so we have seen uh that maybe technology companies will not borrow as much.
+Uh so all these factors impact mortgage rate.
+So one cannot say mortgage rate is one-to-one relationship with the Federal Reserve, uh, or even say from the president of the United States said, oh, you have to cut the uh you know, Fed funds rate.
+Well, mortgage rate may not go down, even if the Fed uh if we have other factors like a national debt or ongoing inflation.
+How much is big tech capex spending on the AI build out?
+It often feels we have had many guests say that that is basically that type of capex is stealing energy, oxygen, and funding from things like the housing market.
+True false way.
+So it is just a uh, you know, people you you see people saving money in the bank, people purchasing CDs.
+So the banking industry, what do they lend it to?
+Uh somebody who they believe will return the money given the you know risk uh profile or the interest rate that is offered.
+So if to the degree that technology companies are just soaking up so much of uh national savings, uh, that means just less money uh to go for automobile loans uh for mortgage market.
+Uh so the technology company, you know, with their triple A ratings, or if you know people believe, well, there's no way that Google, Facebook, Amazon, or NVIDIA would go under, and therefore they're saying, well, they're safe customers.
+If they want to borrow money, here it is.
+You said that AI could bring mortgage rates down, whether it succeeds or fails.
+Explain what that means.
+Uh, so this is an interesting part.
+So, right now we have a little correction uh in the uh AI sector, you know, we see it in NVIDIA uh stock prices where the computer chip uh use or demand may slow down.
+So so the NVIDIA uh computer chip prices are falling along with the CEO issue, which is uh but but uh that that is indicating uh that if the tech companies borrow less money, more money available for the mortgage market.
+So sort of bad news on AI investment, uh slowdown, that's good for the mortgage market.
+But in the long term, as explained by Kevin Walsh, chair of the Federal Reserve, or you can hear from other people, maybe even Elon Musk, AI will be truly transformative for the economy.
+It will boost worker productivity in the long run.
+Maybe you know, even the robots will help on home construction.
+Uh all the increases in worker productivity, reaching the age of abundance.
+We know when to apply the fertilizer so we can maximize the crop yield and such.
+So age of abundance means we have so many stops, we're not gonna have inflationary pressure.
+No inflationary pressure.
+Well, the Federal Reserve, there should be cutting interest rate at that time.
+So in the short term, bad news on AI, that is to say stock market adjustment downward, I think that's good for mortgage rate.
+But in the long term, if AI technology truly boosts worker productivity, then age of abundance will lead to uh Federal Reserve cutting interest rate in the future.
+Before committing to a software design, what can a quick prototype teach you?
+This discussion considers using LLMs to uncover project scope and explore competing approaches.
+Like I think that the LLM episodes that we've had, and they're actually have not been that.
+I mean, in one sense, they're all LL episodes, in another sense, they're only a few that were really laser-focused on LLMs.
+Yeah.
+But that in that one, I feel like I I learned, and we were just talking about this, I learned the like value of knowing how far the horizon is.
+Just like letting an LLM kind of front-run you all the way to done.
+Don't like, don't care about the quality necessarily, but even just like just to get you there.
+And we had talked about it on the show.
+If we had known that resuscitating Battle Trist was always one weekend away, we would have done it.
+Yeah, right, right.
+Like a long time ago.
+Right, right.
+But the fact that you have no way of knowing.
+Right.
+It might be a weekend away, or it might be like the end of my marriage away because I get obsessed with doing it or whatever.
+You know, right.
+Presumably not one weekend away, but you have a bad weekend.
+One bad weekend it could be.
+No, absolutely.
+Absolutely.
+And I think that this is another thing where I just, yeah, I feel like we're gonna bifurcate into like how we think of these things.
+And one of the useful things is like I don't, this is a really ambitious thing, and I don't even know how to scope it.
+Yeah.
+And I can like just let this thing kind of go at it and get an idea of like, okay, at least this is technically possible.
+Yeah.
+Maybe this is not the way I would implement it, but now I've got something.
+Yeah, that's it.
+It gives me an order of magnetic uh along those lines.
+The other thing that has been a real change in the way I do software engineering, and back to the idea of like the the IBM PC paralysis.
+Some that like one of the toughest moments in software engineering for me is when it's like there's not going to be a good answer, and I have three answers that I know are going to be bad, and exploring all of them feels prohibitive.
+And like it doesn't now.
+Like putting the paralysis right back into analysis paralysis.
+Like I have definitely felt that.
+And now you're like, all right, just go like Claude, do them all.
+Do them all.
+And then maybe they're all done not in the way that I would have wanted them, but I can get a lot of the learning that I would have done from exploring them.
+Yeah, no, totally.

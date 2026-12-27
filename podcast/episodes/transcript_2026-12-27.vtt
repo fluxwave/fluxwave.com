@@ -1,0 +1,649 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:11.040
+Today we explore the long bet behind AI computing, how currency markets and AI investment connect to borrowing costs, and using LLMs to test software designs.
+
+2
+00:00:11.040 --> 00:00:16.400
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:16.400 --> 00:00:28.560
+This clip traces NVIDIA's six-year investment in CUDA before AI demand arrived, connecting parallel computing to the software foundation behind today's AI boom.
+
+4
+00:00:28.560 --> 00:00:32.960
+Now, I need to explain one thing about a GPU because the whole story turns on it.
+
+5
+00:00:32.960 --> 00:00:37.040
+A normal processor, a CPU, is like one brilliant mathematician.
+
+6
+00:00:37.040 --> 00:00:40.240
+It solves one hard problem at a time really, really, really fast.
+
+7
+00:00:40.240 --> 00:00:45.280
+A GPU is like 10,000 high school students, each doing simple arithmetic all at the same time.
+
+8
+00:00:45.280 --> 00:00:50.960
+For drawing a video game where every pixel on the screen needs its own little calculation, the 10,000 high school students win.
+
+9
+00:00:50.960 --> 00:00:53.680
+Gamers wanted that army to draw better explosions.
+
+10
+00:00:53.680 --> 00:00:57.680
+Nobody, including NVIDIA, understood yet what else an army like that could do.
+
+11
+00:00:57.680 --> 00:01:03.920
+By the mid-2000s, NVIDIA was a successful gaming company, successful, profitable, and if you asked Wall Street, basically done.
+
+12
+00:01:03.920 --> 00:01:05.200
+A nice niche market.
+
+13
+00:01:05.200 --> 00:01:08.160
+Make the graphics cards, ship the graphics cards, go home.
+
+14
+00:01:08.160 --> 00:01:10.000
+But Jensen noticed something else.
+
+15
+00:01:10.000 --> 00:01:14.800
+Scientists were hacking his gaming chips to run physics simulations, weather models, medical imaging.
+
+16
+00:01:14.800 --> 00:01:18.880
+It turns out the chips were good for a lot more than modeling explosions in video games.
+
+17
+00:01:18.880 --> 00:01:26.080
+So in 2006, NVIDIA launched CUDA, a software platform that lets anybody program a GPU to do any kind of math.
+
+18
+00:01:26.080 --> 00:01:28.720
+And Jensen put it on every chip NVIDIA sold.
+
+19
+00:01:28.720 --> 00:01:33.440
+Every graphics card a 15-year-old bought to play Call of Duty was now technically a tiny supercomputer.
+
+20
+00:01:33.440 --> 00:01:35.760
+It was expensive and made the chips more complicated.
+
+21
+00:01:35.760 --> 00:01:37.280
+For years almost nobody used it.
+
+22
+00:01:37.280 --> 00:01:41.600
+Analysts kept asking why a graphics company was pouring billions of dollars into a science project.
+
+23
+00:01:41.600 --> 00:01:44.720
+And for the better part of a decade, the stock went basically nowhere.
+
+24
+00:01:44.720 --> 00:01:46.400
+Then came 2012.
+
+25
+00:01:46.400 --> 00:01:54.880
+Three researchers at the University of Toronto, Alex Khrushchevsky, Ilya Sutzkeber, and their professor, Jeffrey Hinton, entered an image recognition contest.
+
+26
+00:01:54.880 --> 00:01:57.440
+Their neural network, AlexNet crushed the field.
+
+27
+00:01:57.440 --> 00:02:01.720
+They trained it on two NVIDIA gaming cards in Khrushchevsky's bedroom at his parents' house.
+
+28
+00:01:59.440 --> 00:02:05.640
+Since Skever went on to co-found OpenAI, Hinton went on to win a Nobel Prize.
+
+29
+00:02:05.800 --> 00:02:09.000
+That contest is the moment the modern AI revolution begins.
+
+30
+00:02:09.000 --> 00:02:15.160
+The only platform on Earth ready to run it was the one Jensen Huang had been building at a loss for six years.
+
+31
+00:02:27.960 --> 00:02:36.920
+One, who benefits by us buying Japanese yen, and who would be hurt if the yen continued to decline in value.
+
+32
+00:02:36.920 --> 00:02:37.640
+Okay.
+
+33
+00:02:37.640 --> 00:02:43.640
+So the to understand that and to answer that, we need to understand what's called the carry trade.
+
+34
+00:02:43.640 --> 00:02:55.960
+And the carry trade is a funny thing where for the last 20 years, US hedge funds and funds generally have borrowed money in Japanese yen at pretty much zero interest.
+
+35
+00:02:55.960 --> 00:02:57.160
+So it's free money.
+
+36
+00:02:57.160 --> 00:03:06.040
+And then you take that money, and then you buy US government bonds with it, you buy US stocks with it, and now you're getting your 5%, your 10%, your your whatever.
+
+37
+00:03:06.040 --> 00:03:08.680
+And so it's it's like a free lunch, basically, right?
+
+38
+00:03:08.680 --> 00:03:09.560
+It's amazing.
+
+39
+00:03:09.560 --> 00:03:16.760
+But what they then did, because the financial industry uh was a part of for a little while is very greedy, they leveraged that.
+
+40
+00:03:16.760 --> 00:03:23.080
+So they borrowed on top of it, and that leverage can be 10 times, 20 times, maybe 40 times.
+
+41
+00:03:23.080 --> 00:03:30.760
+So if you borrowed at 40%, 40x, and you then invested that money in, say, the US stock market.
+
+42
+00:03:30.840 --> 00:03:36.760
+The US stock market goes down two percent, you've just lost 40 uh 80% of all your money.
+
+43
+00:03:36.760 --> 00:03:37.800
+Whoa.
+
+44
+00:03:37.800 --> 00:03:42.360
+So a single day down of two percent basically wipes out your fund.
+
+45
+00:03:42.360 --> 00:03:44.040
+And that's a problem.
+
+46
+00:03:44.040 --> 00:03:46.960
+So I would say it's a little bit of a problem, right?
+
+47
+00:03:46.960 --> 00:03:51.200
+And we're talking estimates are it's trillions, nobody knows quite how much.
+
+48
+00:03:51.200 --> 00:03:56.000
+It could be 10, it could be 30, nobody really knows, because it's sort of between institutions.
+
+49
+00:03:56.000 --> 00:04:04.960
+So we saw this a couple of weeks ago on a Friday where the market dropped very rapidly in 40 minutes, and we lost a good part of a trillion dollars.
+
+50
+00:04:04.960 --> 00:04:08.560
+And that's when the government was like, yeah, we need to have a plan B against us.
+
+51
+00:04:08.880 --> 00:04:12.720
+Because they're worried that too many people will get wiped out and it will cause global recession.
+
+52
+00:04:12.720 --> 00:04:16.240
+Like what's a 2008 banks will fail, right?
+
+53
+00:04:16.240 --> 00:04:17.920
+Which is what happened in 2008.
+
+54
+00:04:17.920 --> 00:04:20.880
+Because the banks themselves are borrowing on margin?
+
+55
+00:04:20.880 --> 00:04:24.640
+It's either the banks or the funds are borrowing from the banks.
+
+56
+00:04:24.640 --> 00:04:25.040
+Right.
+
+57
+00:04:25.040 --> 00:04:27.200
+And so if they go under, debts become bad.
+
+58
+00:04:27.920 --> 00:04:31.360
+And nobody knows where the debt stops, which is the same as 2008.
+
+59
+00:04:31.680 --> 00:04:38.000
+Say it's 10 trillion, you don't really know who's ultimately on the hook for the 10 trillion, but it's too much money.
+
+60
+00:04:38.000 --> 00:04:39.760
+So why is this happening?
+
+61
+00:04:39.760 --> 00:04:45.520
+Because Japan wants to get out of this world where the yen keeps falling in value.
+
+62
+00:04:45.520 --> 00:04:50.640
+And if the yen goes up in value, what's the problem with the carry trade?
+
+63
+00:04:50.640 --> 00:04:53.200
+Well, you borrowed at no interest.
+
+64
+00:04:53.200 --> 00:04:59.200
+But if you have to repay yen that are now worth more, so you need more dollars.
+
+65
+00:04:59.200 --> 00:05:00.320
+So what are you going to do?
+
+66
+00:05:00.560 --> 00:05:03.120
+The yen goes up if you are that fund.
+
+67
+00:05:03.120 --> 00:05:11.120
+Well, you're going to close your trade, which means you have to sell US stocks and US bonds to pay back the yen, right?
+
+68
+00:05:11.120 --> 00:05:19.360
+It sounds complicated really complicated, but it's really just like you're borrowing from your neighbor at zero percent interest, and you invested it somewhere, and now you need to pay it back.
+
+69
+00:05:19.360 --> 00:05:21.760
+So you need to sell the thing that you invested in.
+
+70
+00:05:21.760 --> 00:05:28.160
+So a lot of the stock market, and nobody knows quite how much is held up by this Japanese yen trade.
+
+71
+00:05:28.480 --> 00:05:29.760
+Okay, so that's beat number one.
+
+72
+00:05:29.760 --> 00:05:33.560
+So we see Besson is like, oh, I'm gonna help Japan out.
+
+73
+00:05:33.560 --> 00:05:42.200
+But in reality, based on what you just said, he's certainly helping the US, maybe helping the broader world avoid the rapid unwind of all this.
+
+74
+00:05:42.200 --> 00:05:54.600
+Uh, first of all, much of it borrowed on margin, those guys could collapse, and then just everybody sort of pouring back in to sell off their positions is gonna suck liquidity out of the overall system because everybody's selling stocks, that's gonna lower the value.
+
+75
+00:05:54.600 --> 00:06:02.280
+You get into a desk, like like Korea just you get margin coal, the whole thing collapses and it's gonna goes fast, very fast.
+
+76
+00:06:02.360 --> 00:06:05.160
+Mortgage rates don't simply follow the Fed.
+
+77
+00:06:05.160 --> 00:06:15.080
+This discussion explores how different outcomes for AI investment could push borrowing costs in opposite directions heading into 2027.
+
+78
+00:06:15.080 --> 00:06:24.440
+So you pointed out with with mortgage rates, even with the stance of the Fed where we might see more hikes, you think mortgage rates are probably close to being at a top.
+
+79
+00:06:24.440 --> 00:06:25.960
+Why the divergence there?
+
+80
+00:06:25.960 --> 00:06:30.120
+Explain the way you understand mortgage rates versus Fed funds.
+
+81
+00:06:30.120 --> 00:06:47.160
+Uh so Fed funds is a very short-term borrowing rate, uh, essentially uh one bank borrowing from another bank to make their some cash, uh day-to-day cash requirement uh condition, which the Federal Reserve said, because if the banks cannot borrow from other bank, at least they can go to the Federal Reserve uh to borrow money.
+
+82
+00:06:47.160 --> 00:06:57.800
+So it's not for UM Me for the consumers, uh while the mortgage rate uh generally would follow the directional impact of the Fed uh funds rate.
+
+83
+00:06:57.800 --> 00:07:04.760
+So if the Federal Reserve drastically raised interest rate, which they did in 2022, mortgage rate going from 3% to 8%.
+
+84
+00:07:04.760 --> 00:07:11.640
+Uh, and and then when the Federal Reserve was saying, well, that could be some rate decline, mortgage rate immediately adjusted to what?
+
+85
+00:07:11.640 --> 00:07:16.800
+But aside from the Fed funds rate, there are other factors that impacts mortgage rates.
+
+86
+00:07:14.840 --> 00:07:19.120
+For example, just general inflation.
+
+87
+00:07:19.200 --> 00:07:28.480
+So if you're a lender and if you think the inflation will continue to be high, well, the money that is returned to you by the borrower would have lost in value.
+
+88
+00:07:28.480 --> 00:07:31.680
+So you want to be compensated for that higher inflation.
+
+89
+00:07:32.000 --> 00:07:34.720
+So therefore one has to charge a little higher.
+
+90
+00:07:34.720 --> 00:07:44.240
+The federal debt, government is borrowing so much, and the federal government is always first in line to borrow the money, while the mortgage market is a step behind that.
+
+91
+00:07:44.480 --> 00:07:50.880
+So when the government is eating up so much of the private saving, private capital, there's less mortgage money.
+
+92
+00:07:50.880 --> 00:07:59.680
+And I would also introduce the technology company, especially data centers, uh AI-related investment, which just took off uh last couple of years.
+
+93
+00:07:59.680 --> 00:08:07.280
+So one may say federal government is first in line, second in line is the technology companies who are borrowing money to build out data centers.
+
+94
+00:08:07.280 --> 00:08:09.760
+And after that, maybe the mortgage market.
+
+95
+00:08:09.760 --> 00:08:25.120
+Uh so uh that the fact that federal government is borrowing so much, and also the tech companies, at least up to the recent uh stock market correction, or maybe one can say blue wave election result may slow down in data center buildup.
+
+96
+00:08:25.120 --> 00:08:29.760
+Uh so we have seen uh that maybe technology companies will not borrow as much.
+
+97
+00:08:29.760 --> 00:08:33.360
+Uh so all these factors impact mortgage rate.
+
+98
+00:08:33.360 --> 00:08:44.560
+So one cannot say mortgage rate is one-to-one relationship with the Federal Reserve, uh, or even say from the president of the United States said, oh, you have to cut the uh you know, Fed funds rate.
+
+99
+00:08:44.560 --> 00:08:52.160
+Well, mortgage rate may not go down, even if the Fed uh if we have other factors like a national debt or ongoing inflation.
+
+100
+00:08:52.160 --> 00:08:58.080
+How much is big tech capex spending on the AI build out?
+
+101
+00:08:58.080 --> 00:09:06.680
+It often feels we have had many guests say that that is basically that type of capex is stealing energy, oxygen, and funding from things like the housing market.
+
+102
+00:09:07.160 --> 00:09:08.440
+True false way.
+
+103
+00:09:11.000 --> 00:09:17.640
+So it is just a uh, you know, people you you see people saving money in the bank, people purchasing CDs.
+
+104
+00:09:17.640 --> 00:09:20.360
+So the banking industry, what do they lend it to?
+
+105
+00:09:20.360 --> 00:09:27.400
+Uh somebody who they believe will return the money given the you know risk uh profile or the interest rate that is offered.
+
+106
+00:09:27.400 --> 00:09:40.920
+So if to the degree that technology companies are just soaking up so much of uh national savings, uh, that means just less money uh to go for automobile loans uh for mortgage market.
+
+107
+00:09:40.920 --> 00:09:54.600
+Uh so the technology company, you know, with their triple A ratings, or if you know people believe, well, there's no way that Google, Facebook, Amazon, or NVIDIA would go under, and therefore they're saying, well, they're safe customers.
+
+108
+00:09:54.600 --> 00:09:57.080
+If they want to borrow money, here it is.
+
+109
+00:09:57.160 --> 00:10:02.120
+You said that AI could bring mortgage rates down, whether it succeeds or fails.
+
+110
+00:10:02.120 --> 00:10:03.800
+Explain what that means.
+
+111
+00:10:03.800 --> 00:10:05.960
+Uh, so this is an interesting part.
+
+112
+00:10:05.960 --> 00:10:16.840
+So, right now we have a little correction uh in the uh AI sector, you know, we see it in NVIDIA uh stock prices where the computer chip uh use or demand may slow down.
+
+113
+00:10:16.840 --> 00:10:31.480
+So so the NVIDIA uh computer chip prices are falling along with the CEO issue, which is uh but but uh that that is indicating uh that if the tech companies borrow less money, more money available for the mortgage market.
+
+114
+00:10:31.480 --> 00:10:37.960
+So sort of bad news on AI investment, uh slowdown, that's good for the mortgage market.
+
+115
+00:10:37.960 --> 00:10:51.680
+But in the long term, as explained by Kevin Walsh, chair of the Federal Reserve, or you can hear from other people, maybe even Elon Musk, AI will be truly transformative for the economy.
+
+116
+00:10:51.840 --> 00:10:54.960
+It will boost worker productivity in the long run.
+
+117
+00:10:55.280 --> 00:10:58.640
+Maybe you know, even the robots will help on home construction.
+
+118
+00:10:58.640 --> 00:11:04.080
+Uh all the increases in worker productivity, reaching the age of abundance.
+
+119
+00:11:04.080 --> 00:11:09.040
+We know when to apply the fertilizer so we can maximize the crop yield and such.
+
+120
+00:11:09.040 --> 00:11:14.320
+So age of abundance means we have so many stops, we're not gonna have inflationary pressure.
+
+121
+00:11:14.320 --> 00:11:16.000
+No inflationary pressure.
+
+122
+00:11:16.000 --> 00:11:19.440
+Well, the Federal Reserve, there should be cutting interest rate at that time.
+
+123
+00:11:19.440 --> 00:11:28.000
+So in the short term, bad news on AI, that is to say stock market adjustment downward, I think that's good for mortgage rate.
+
+124
+00:11:28.000 --> 00:11:41.840
+But in the long term, if AI technology truly boosts worker productivity, then age of abundance will lead to uh Federal Reserve cutting interest rate in the future.
+
+125
+00:11:41.840 --> 00:11:46.480
+Before committing to a software design, what can a quick prototype teach you?
+
+126
+00:11:46.480 --> 00:11:54.480
+This discussion considers using LLMs to uncover project scope and explore competing approaches.
+
+127
+00:11:54.640 --> 00:11:58.640
+Like I think that the LLM episodes that we've had, and they're actually have not been that.
+
+128
+00:11:58.640 --> 00:12:04.480
+I mean, in one sense, they're all LL episodes, in another sense, they're only a few that were really laser-focused on LLMs.
+
+129
+00:12:04.480 --> 00:12:04.800
+Yeah.
+
+130
+00:12:04.800 --> 00:12:13.360
+But that in that one, I feel like I I learned, and we were just talking about this, I learned the like value of knowing how far the horizon is.
+
+131
+00:12:13.360 --> 00:12:19.360
+Just like letting an LLM kind of front-run you all the way to done.
+
+132
+00:12:19.360 --> 00:12:24.000
+Don't like, don't care about the quality necessarily, but even just like just to get you there.
+
+133
+00:12:24.000 --> 00:12:25.440
+And we had talked about it on the show.
+
+134
+00:12:25.440 --> 00:12:30.360
+If we had known that resuscitating Battle Trist was always one weekend away, we would have done it.
+
+135
+00:12:30.360 --> 00:12:30.920
+Yeah, right, right.
+
+136
+00:12:31.160 --> 00:12:31.880
+Like a long time ago.
+
+137
+00:12:31.880 --> 00:12:32.280
+Right, right.
+
+138
+00:12:32.280 --> 00:12:34.040
+But the fact that you have no way of knowing.
+
+139
+00:12:34.040 --> 00:12:34.280
+Right.
+
+140
+00:12:34.280 --> 00:12:40.360
+It might be a weekend away, or it might be like the end of my marriage away because I get obsessed with doing it or whatever.
+
+141
+00:12:40.360 --> 00:12:41.160
+You know, right.
+
+142
+00:12:41.160 --> 00:12:43.400
+Presumably not one weekend away, but you have a bad weekend.
+
+143
+00:12:43.400 --> 00:12:44.680
+One bad weekend it could be.
+
+144
+00:12:45.080 --> 00:12:46.040
+No, absolutely.
+
+145
+00:12:46.040 --> 00:12:46.440
+Absolutely.
+
+146
+00:12:46.440 --> 00:12:51.720
+And I think that this is another thing where I just, yeah, I feel like we're gonna bifurcate into like how we think of these things.
+
+147
+00:12:51.720 --> 00:12:57.240
+And one of the useful things is like I don't, this is a really ambitious thing, and I don't even know how to scope it.
+
+148
+00:12:57.240 --> 00:12:57.720
+Yeah.
+
+149
+00:12:57.720 --> 00:13:02.840
+And I can like just let this thing kind of go at it and get an idea of like, okay, at least this is technically possible.
+
+150
+00:13:02.840 --> 00:13:03.160
+Yeah.
+
+151
+00:13:03.160 --> 00:13:05.560
+Maybe this is not the way I would implement it, but now I've got something.
+
+152
+00:13:05.560 --> 00:13:06.120
+Yeah, that's it.
+
+153
+00:13:06.360 --> 00:13:08.600
+It gives me an order of magnetic uh along those lines.
+
+154
+00:13:08.600 --> 00:13:16.280
+The other thing that has been a real change in the way I do software engineering, and back to the idea of like the the IBM PC paralysis.
+
+155
+00:13:16.280 --> 00:13:26.520
+Some that like one of the toughest moments in software engineering for me is when it's like there's not going to be a good answer, and I have three answers that I know are going to be bad, and exploring all of them feels prohibitive.
+
+156
+00:13:26.520 --> 00:13:27.480
+And like it doesn't now.
+
+157
+00:13:28.520 --> 00:13:31.640
+Like putting the paralysis right back into analysis paralysis.
+
+158
+00:13:31.640 --> 00:13:32.760
+Like I have definitely felt that.
+
+159
+00:13:32.760 --> 00:13:35.320
+And now you're like, all right, just go like Claude, do them all.
+
+160
+00:13:35.320 --> 00:13:35.960
+Do them all.
+
+161
+00:13:35.960 --> 00:13:43.720
+And then maybe they're all done not in the way that I would have wanted them, but I can get a lot of the learning that I would have done from exploring them.
+
+162
+00:13:43.720 --> 00:13:47.400
+Yeah, no, totally.

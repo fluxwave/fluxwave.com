@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-27",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-27_20261227T210320Z_72801/clip_sources/b644a63806798a81/01_How_NVIDIA_combined_software_lock-in_with_full-sys.mp3",
+      "source": "Titans on Tomorrow Ep. 9 - How NVIDIA Became The Most Important Company In The World",
+      "start_time": 623.4,
+      "end_time": 725.36,
+      "topic": "How NVIDIA combined software lock-in with full-system sales"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-27_20261227T210320Z_72801/clip_sources/c43a6294a14cca80/01_Stablecoin_reserves_as_a_new_source_of_Treasury_de.mp3",
+      "source": "Nobody Is Coming To Save You: The 2026 Survival Blueprint",
+      "start_time": 204.2,
+      "end_time": 382.36,
+      "topic": "Stablecoin reserves as a new source of Treasury demand"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-27_20261227T210320Z_72801/clip_sources/2703e27235468edb/00_Mortgage_lock-in_why_low_sales_need_not_mean_falli.mp3",
+      "source": "Crash or Boom? The NAR's Chief Economist on Why His 2027 Housing Forecast Sees Neither",
+      "start_time": 899.68,
+      "end_time": 1156.88,
+      "topic": "Mortgage lock-in: why low sales need not mean falling prices"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-27_20261227T210320Z_72801/clip_sources/a233b3ec15b856d7/01_LLM-built_emulation_makes_otherwise_uneconomic_tes.mp3",
+      "source": "OxF 2026 Wrap-Up",
+      "start_time": 3613.76,
+      "end_time": 3721.4,
+      "topic": "LLM-built emulation makes otherwise uneconomic test infrastructure possible"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "4945838c8cd317cbf563ee5c7e560bc554a75353d89f6840c058bc334c528750",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "b644a63806798a81f7e1fc394f835daf21eed51546041c92590e96b728d7dccf",
+      "selector_episode_key": "|Titans on Tomorrow Ep. 9 - How NVIDIA Became The Most Important Company In The World|2026-12-27T15:00:00+00:00",
+      "credit": {
+        "title": "Titans on Tomorrow Ep. 9 - How NVIDIA Became The Most Important Company In The World",
+        "podcast": "The Ben Shapiro Show",
+        "link": "",
+        "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/2jSe3/claritaspod.com/measure/mgln.ai/e/121/traffic.megaphone.fm/BVDWV4950903185.mp3",
+        "transcript_url": "",
+        "published": "2026-12-27T15:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/b644a63806798a81/metadata.json",
+        "sha256": "4339c34b20e3fea618e4ddc86033be2db1d011ef5bf3faa605ede696b8633934"
+      },
+      "original_clip": {
+        "path": "clip_sources/b644a63806798a81/00_CUDAs_six-year_investment_before_AI_demand_arrived.mp3",
+        "sha256": "4999b6a55e6aeaf1ea1fcdeac4dfd5fc0cf21d71ba8a5c1a727c7b484b7b01c1"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 3,
+      "source_id": "c43a6294a14cca80374c41dc127cf01056c62f4dbbc0da36d827f4881ded52fb",
+      "selector_episode_key": "|Nobody Is Coming To Save You: The 2026 Survival Blueprint|2026-12-26T09:00:00+00:00",
+      "credit": {
+        "title": "Nobody Is Coming To Save You: The 2026 Survival Blueprint",
+        "podcast": "Tom Bilyeu's Impact Theory",
+        "link": "",
+        "audio_url": "https://pscrb.fm/rss/p/pdrl.fm/02d1c6/tracking.swap.fm/track/2TbQRMLORjx6LKLZ4L5i/mgln.ai/e/1047/pfx.veritonicmetrics.com/quj9/s.gum.fm/s-5e30860bfeb6de005a728351/rss.art19.com/episodes/0c9ae980-30be-49fe-9136-09b44de42ecb.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-26T09:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/c43a6294a14cca80/metadata.json",
+        "sha256": "61c7fc2cda11301ab7eec595ef7c642938ccf97e1f926a372a8c84c29de94621"
+      },
+      "original_clip": {
+        "path": "clip_sources/c43a6294a14cca80/00_How_a_strengthening_yen_can_force_US_asset_sales.mp3",
+        "sha256": "011770621670565078c3acd92f3f25564164afbe3cd927e98643efc9a61462c8"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 1,
+      "source_id": "2703e27235468edba822162a95d8a0d5241145ad2e65673330780f383fb44566",
+      "selector_episode_key": "|Crash or Boom? The NAR's Chief Economist on Why His 2027 Housing Forecast Sees Neither|2026-12-26T15:33:20+00:00",
+      "credit": {
+        "title": "Crash or Boom? The NAR's Chief Economist on Why His 2027 Housing Forecast Sees Neither",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/Crash-or-Boom--The-NARs-Chief-Economist-on-Why-His-2027-Housing-Forecast-Sees-Neither-e3v30ac",
+        "audio_url": "https://anchor.fm/s/9a1dfac/podcast/play/132267788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F440591699-44100-2-05f201f0af89c.mp3",
+        "transcript_url": "",
+        "published": "2026-12-26T15:33:20+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/2703e27235468edb/metadata.json",
+        "sha256": "ab76a1283894d6e514de1651d73ae84e84f7e53172978a4a9f4a4b5a05c47e23"
+      },
+      "original_clip": {
+        "path": "clip_sources/2703e27235468edb/01_How_AI_investment_could_affect_mortgage_rates_in_o.mp3",
+        "sha256": "9f93e067cd2346e6552ac26692c694c97ec5fd195f707eb7e4afd44b2fc8adf3"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 2,
+      "source_id": "a233b3ec15b856d7265b0735342eeecb0ee8391a0b151ce35f8887d5ef32348e",
+      "selector_episode_key": "|OxF 2026 Wrap-Up|2026-12-23T07:00:00-08:00",
+      "credit": {
+        "title": "OxF 2026 Wrap-Up",
+        "podcast": "Oxide and Friends",
+        "link": "https://share.transistor.fm/s/d8c9cf8f",
+        "audio_url": "https://media.transistor.fm/d8c9cf8f/18137420.mp3",
+        "transcript_url": "",
+        "published": "2026-12-23T07:00:00-08:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/a233b3ec15b856d7/metadata.json",
+        "sha256": "5d005674fe059055f16b780ae503fd90bf7204057d251168267c42d57a3d5824"
+      },
+      "original_clip": {
+        "path": "clip_sources/a233b3ec15b856d7/00_Use_LLM_prototypes_to_discover_project_scope_and_e.mp3",
+        "sha256": "6f7add74b1dc383397f341578defe99f1cb8c5c6a8efaf836c9256a642e0c675"
+      }
+    }
+  ]
+}
