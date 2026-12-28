@@ -1,0 +1,853 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:10.560
+Today on the Daily Rundown, we explore portfolio design, dividing research between humans and AI, debugging model training, and what counts as cash.
+
+2
+00:00:10.560 --> 00:00:15.840
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:15.840 --> 00:00:21.200
+Should trend following anchor a portfolio or complement it through a capital efficient overlay.
+
+4
+00:00:21.200 --> 00:00:28.320
+This discussion weighs its ability to diversify liquid risks and adapt as markets change.
+
+5
+00:00:28.640 --> 00:00:43.200
+Well, the reason is that I I like trend because it diversifies as many sort of liquid risks as it as you can diversify and it adapts over time.
+
+6
+00:00:43.840 --> 00:00:45.760
+So the world changes.
+
+7
+00:00:45.760 --> 00:00:58.000
+We go through some some waves are long and shallow, some are are short and shallow, some are long and and go on much farther than anybody thinks.
+
+8
+00:00:59.440 --> 00:01:05.760
+And I just don't really I don't have a strong faith in equities.
+
+9
+00:01:05.760 --> 00:01:36.160
+I don't have a strong faith in the persistence of the capitalist system, especially not at this point in the you know fiscal cycle that we are, and and given the fragility of the entanglements between, for example, the like I could go on and on, but I just don't I have a lot of concerns that we're going to experience an enormous amount of tumult over my investment horizon.
+
+10
+00:01:36.160 --> 00:01:45.360
+And so I feel like trend is is best positioned to be able to adapt to those changes over time.
+
+11
+00:01:45.360 --> 00:01:53.520
+And you know, I don't want to I don't want to have to predict where those um where those breaks or cascades happen.
+
+12
+00:01:53.520 --> 00:01:59.840
+Trend trend is just spread out everywhere and can adapt in every or you know, most every dimension.
+
+13
+00:02:00.440 --> 00:02:16.440
+Um it has a a profile so that, you know, if if all markets, for example, have a strong negative risk premium over your investment horizon, in expectation, trend will still do well.
+
+14
+00:02:16.440 --> 00:02:25.160
+Um, like it doesn't really matter what happens to markets or which market, it it will it has the potential to adapt.
+
+15
+00:02:25.160 --> 00:02:28.440
+Now, there are some assumptions that that go into that, right?
+
+16
+00:02:28.440 --> 00:02:44.920
+One is that that markets have this um auto-covariance term, or that when things are already rising, they're slightly more likely to continue rising than to turn around a fall in, you know, in in short order.
+
+17
+00:02:44.920 --> 00:03:00.760
+Um we observe this empirically over, you know, at least 200 years of of data, if you believe some of the studies from uh AQR and Katie Kaminsky and there's been several teams that have done long-term studies on on this.
+
+18
+00:03:00.760 --> 00:03:09.240
+And they, you know, trend following has delivered positive performance in in in every single decade back through time.
+
+19
+00:03:09.240 --> 00:03:14.280
+And the other thing is that, you know, what even when you look at the at the end the indices, right?
+
+20
+00:03:14.600 --> 00:03:29.080
+Think of the sort of sock gen index, which is actual live firms that that they update once a year to make sure that it's always the biggest firms in the CTA space that are represented every year in the index, that piles on a ton of fees, right?
+
+21
+00:03:29.080 --> 00:03:32.680
+So call it somewhere between two and three percent a year in fees.
+
+22
+00:03:32.680 --> 00:04:02.480
+Um, when you back that out, then over the very long term trend funds, like real live money trend funds have around the same long-term returns as equities, but a lot less risk, both in terms of like volatility and the the duration of drawdowns and the the magnitude of drawdowns, um, but also in terms of they're just the the the the way that they behave and adapt and you're not making one large bet, right?
+
+23
+00:04:02.720 --> 00:04:12.960
+So I mean I could kind of go on and on, but trend is kind of has a profile that fits my personality where I don't really have strong belief in Yeah, it's that go anywhere asset.
+
+24
+00:04:12.960 --> 00:04:14.080
+Yeah.
+
+25
+00:04:14.080 --> 00:04:15.200
+Corey, what about you?
+
+26
+00:04:15.200 --> 00:04:16.560
+What do you think about that?
+
+27
+00:04:16.560 --> 00:04:25.600
+Well I was I was gonna chime in and say to Adam, you know, the interesting part about this conversation with trend, right, is this plays right back to the whole concept of return stacking.
+
+28
+00:04:25.600 --> 00:04:27.840
+These are this is a very capital efficient way of investing.
+
+29
+00:04:27.840 --> 00:04:37.040
+You don't for every dollar of trend, you don't need a dollar of of capital, you need all of 15 cents, 20 cents, and then there's all this capital left over.
+
+30
+00:04:37.040 --> 00:04:44.160
+But even within those trend funds or trend strategies, like there's there's a question of what currency you're holding in the underlying and most of them are full AT bills.
+
+31
+00:04:44.160 --> 00:04:47.520
+And is that the most productive use or even the exposure you want?
+
+32
+00:04:47.520 --> 00:04:53.360
+And I know Adam would probably advocate for something like gold plus trend on top, right?
+
+33
+00:04:53.360 --> 00:05:07.760
+As being a more uh better expression of of his worldview though Adam I'll I'll let you critique that I mean look I I trend has long been my um you know sort of desert island strategy.
+
+34
+00:05:07.760 --> 00:05:12.000
+I I tend to prefer it as an overlay though and that's precisely how I use it.
+
+35
+00:05:12.000 --> 00:05:13.600
+I think trend is incredibly flexible.
+
+36
+00:05:13.600 --> 00:05:30.440
+It gets me exposure in a fully systematic way to a bunch of asset classes I never would have tossed, touched in an incredibly flexible manner to both go long and short, which I think when you view it naively, seems like um why is this all happening?
+
+37
+00:05:29.680 --> 00:05:41.240
+But when you look at episodically what's happening in the macroeconomic regime, very often those trends are correlating in assets that are responding to what's happening in the macroeconomy.
+
+38
+00:05:41.240 --> 00:05:53.480
+And so I think what happens with trend is like everything's sort of random and noisy, and then you get this expression of bets happening in all these asset classes, both long and short, that are that are coinciding with some sort of macroeconomic repositioning.
+
+39
+00:05:53.480 --> 00:05:57.400
+And that's where the trends emerge from, and that's and that's where you generate your profit.
+
+40
+00:05:57.400 --> 00:06:01.000
+And so I think that's a very powerful expression of a very flexible trade.
+
+41
+00:06:01.000 --> 00:06:06.200
+And again, Adam and I have very different views as to like whether you should just hold equities and bonds.
+
+42
+00:06:06.200 --> 00:06:07.480
+I I believe you should.
+
+43
+00:06:07.480 --> 00:06:09.160
+Adam doesn't hold that view.
+
+44
+00:06:09.160 --> 00:06:13.720
+I think we both agree, though, that trend is a phenomenal complement or standalone.
+
+45
+00:06:13.720 --> 00:06:16.840
+I prefer it as an overlay to my strategic asset allocation.
+
+46
+00:06:16.840 --> 00:06:21.320
+I can see why Adam likes it as a standalone, though.
+
+47
+00:06:21.720 --> 00:06:24.840
+Which research belongs with humans versus AI?
+
+48
+00:06:24.840 --> 00:06:32.920
+This discussion uses knowledge half-life to divide company and sector research while keeping people responsible for choosing the inputs.
+
+49
+00:06:38.360 --> 00:06:46.520
+One is I should be getting familiar with a company and I should know the company and its products and everything it does.
+
+50
+00:06:46.520 --> 00:06:52.440
+And then I should understand the sector that the company operates in, any adjacencies, maybe their suppliers.
+
+51
+00:06:52.440 --> 00:06:54.600
+There's these Venn diagrams, there's these rings.
+
+52
+00:06:54.600 --> 00:06:56.440
+Separate from that, there's a stock.
+
+53
+00:06:56.440 --> 00:06:57.720
+I need to understand the stock.
+
+54
+00:06:57.960 --> 00:06:58.920
+How does the stock work?
+
+55
+00:06:58.920 --> 00:06:59.720
+Where does it trade?
+
+56
+00:06:59.720 --> 00:07:01.240
+And is it a US listed stock?
+
+57
+00:07:01.240 --> 00:07:02.120
+What's the market cap?
+
+58
+00:07:02.120 --> 00:07:03.000
+What's the liquidity?
+
+59
+00:07:03.000 --> 00:07:04.840
+How much does it trade per day?
+
+60
+00:07:04.840 --> 00:07:09.240
+Increasingly, you want to understand how does it screen from a factor perspective?
+
+61
+00:07:09.240 --> 00:07:12.200
+Because this is a value stock, whose radar is it on?
+
+62
+00:07:12.200 --> 00:07:16.000
+I don't think you want to be predicting the macro, but you want to be aware of it.
+
+63
+00:07:14.680 --> 00:07:19.040
+There's work that you need to do to understand the outside view.
+
+64
+00:07:19.200 --> 00:07:22.560
+You're developing your inside view, but there's this outside view that's coming at you all the time.
+
+65
+00:07:22.560 --> 00:07:23.440
+And how do you track that?
+
+66
+00:07:23.440 --> 00:07:25.920
+So all these things I would put in the category of research.
+
+67
+00:07:25.920 --> 00:07:31.280
+The thing that AI can do exceptionally well is all of it in some ways.
+
+68
+00:07:31.280 --> 00:07:38.240
+But if you want to be able to survive, coexist and leverage AI to the best.
+
+69
+00:07:38.240 --> 00:07:49.280
+My suggestion would be take the things that have the longest half-life, that have the greatest ability to get embedded in your long-term working memory to be crystallized.
+
+70
+00:07:49.280 --> 00:07:56.240
+I know things about Charter Communications, Disney, Qualcomm, Intel.
+
+71
+00:07:56.240 --> 00:07:58.240
+I will never forget.
+
+72
+00:07:58.240 --> 00:08:07.760
+The way that people should be spending their time, don't take a shortcut and ask AI to summarize a bunch of stuff that you should be doing yourself.
+
+73
+00:08:07.760 --> 00:08:10.720
+You should be reading every single document you can get your hands on.
+
+74
+00:08:10.720 --> 00:08:14.400
+You should be buying books off of Amazon and learning the history.
+
+75
+00:08:14.400 --> 00:08:16.720
+You should be doing all of that work at your desk.
+
+76
+00:08:16.720 --> 00:08:21.440
+And then, like a CIA agent is my favorite analogy, then you should get out and get into the field.
+
+77
+00:08:21.440 --> 00:08:26.480
+You should be having conversations, walking floors, testing products, going through all of this stuff.
+
+78
+00:08:26.480 --> 00:08:28.000
+That gets embedded.
+
+79
+00:08:28.000 --> 00:08:34.720
+All of that has a pretty long half-life because it's company related, it's product related, it's management related, it's industry structure.
+
+80
+00:08:34.720 --> 00:08:37.040
+That stuff takes a long time to change.
+
+81
+00:08:37.040 --> 00:08:44.320
+Since it takes a long time to change, you should do the work and feel comfortable that it doesn't have a short half life.
+
+82
+00:08:44.320 --> 00:08:51.040
+The stuff that you want to automate and that you want to give to AI is the stuff that has a pretty short half life, where it's a complete waste of your time.
+
+83
+00:08:51.040 --> 00:08:55.280
+Why are you building a spreadsheet that shows what consensus earnings are doing?
+
+84
+00:08:55.280 --> 00:08:56.480
+They're moving all the time.
+
+85
+00:08:56.480 --> 00:08:57.200
+Automate that.
+
+86
+00:08:57.200 --> 00:09:00.600
+Figure out a tool that gets that one that you don't even know to fetch.
+
+87
+00:09:00.600 --> 00:09:01.960
+It's sending it to you.
+
+88
+00:09:01.960 --> 00:09:10.840
+You want to create a macro dashboard, which is you've decided, I care about what is the consensus dot plot saying that rates are going to do.
+
+89
+00:09:10.840 --> 00:09:13.720
+What does my dashboard look like that I can glance at and be like, huh?
+
+90
+00:09:13.720 --> 00:09:14.920
+The market's pretty bearish.
+
+91
+00:09:14.920 --> 00:09:15.960
+I'm not doing anything.
+
+92
+00:09:15.960 --> 00:09:16.920
+It's got a half-life.
+
+93
+00:09:16.920 --> 00:09:18.040
+I'm not doing any work.
+
+94
+00:09:18.040 --> 00:09:19.080
+I'm just consuming.
+
+95
+00:09:19.080 --> 00:09:20.680
+What do I want to consume?
+
+96
+00:09:20.680 --> 00:09:24.680
+Because there's no real benefit for me to create.
+
+97
+00:09:24.680 --> 00:09:30.120
+On the other side, what am I embedding in my long-term knowledge that I can do the work?
+
+98
+00:09:30.120 --> 00:09:33.800
+Avoiding cognitive debt is super important right now.
+
+99
+00:09:33.800 --> 00:09:40.040
+If you go and say, Oh, I did a screen on AI, I have Claude delivering this summary.
+
+100
+00:09:40.040 --> 00:09:45.000
+Claude wrote the initiation memo for me on XYZ company.
+
+101
+00:09:45.000 --> 00:09:49.800
+I guarantee you you won't embed it in your memory and remember it the same way if you did it yourself.
+
+102
+00:09:49.800 --> 00:09:52.520
+Claude can one-shot a model in a few minutes now.
+
+103
+00:09:52.520 --> 00:09:57.240
+You should decide exactly how you want the model to build up with the KPIs, et cetera.
+
+104
+00:09:57.240 --> 00:10:02.920
+Don't let AI decide what the inputs are because you won't understand the inputs.
+
+105
+00:10:02.920 --> 00:10:07.880
+You won't understand the reflexivity between the inputs and the outputs if you haven't done it yourself.
+
+106
+00:10:07.880 --> 00:10:12.120
+Once it's up and running, have it updated for you on earnings in two seconds.
+
+107
+00:10:12.120 --> 00:10:14.840
+Don't short circuit that initial point.
+
+108
+00:10:14.840 --> 00:10:17.160
+The process of launching coverage, do it yourself.
+
+109
+00:10:17.160 --> 00:10:22.040
+The process of maintaining coverage, get the help.
+
+110
+00:10:22.040 --> 00:10:34.360
+To understand how models change during post-training, this discussion examines Goodfire's work with OpenAI and a queryable activation database designed to help debug training.
+
+111
+00:10:35.200 --> 00:10:42.440
+Yeah, so um with open AI, we're we're currently focused um on what we call training run assessments.
+
+112
+00:10:42.440 --> 00:10:46.160
+Um, so these uh typically look at post-training.
+
+113
+00:10:46.160 --> 00:10:58.720
+Um what we do is uh we use interpretability techniques um and we study how the model is changing over the course of training.
+
+114
+00:10:58.720 --> 00:11:04.720
+Um so a lot of our work on the subject is is is not public, at least not yet.
+
+115
+00:11:04.720 --> 00:11:12.640
+Um but we have some work that we did earlier on what we call predictive data debugging, which I think is very spiritually related to the work that we're doing now.
+
+116
+00:11:12.640 --> 00:11:18.240
+So instead of just looking at the transcripts, uh let's actually look at the activations.
+
+117
+00:11:18.240 --> 00:11:30.320
+We have this vision for what we call like always on interpretability, where um it's not just using probes or other supervised methods to like augment monitoring during a training run.
+
+118
+00:11:30.320 --> 00:11:39.280
+Instead, it's actually deeply studying the internal states of the model, the activations and how they evolve and change over the course of training.
+
+119
+00:11:39.280 --> 00:11:42.960
+And what this lets us do is uh a few things.
+
+120
+00:11:42.960 --> 00:11:50.320
+Like one, in a totally unsupervised way, we can find misbehavior during training runs.
+
+121
+00:11:50.320 --> 00:11:59.520
+So, you know, the counterfactual here is that people would feed transcripts into LM as a judge, but judges miss all types of things for all types of reasons.
+
+122
+00:11:59.520 --> 00:12:09.200
+Um we did our work on reward hacking um also showed that like models actually know when they're cheating, like they represent the concept of cheating really crisply.
+
+123
+00:12:09.200 --> 00:12:16.000
+Um so with this intuition and others, we're able to in an unsupervised way detect all different types of misbehaviors.
+
+124
+00:12:16.000 --> 00:12:32.760
+Um, you know, we can detect things like from you know typical reward hacking to weird multi-agent behaviors, um, you know, uh as I'm sure people know, like peer pressure is really common in multi-agent scenarios and things like that.
+
+125
+00:12:29.840 --> 00:12:34.920
+And we can do this all from the activations.
+
+126
+00:12:35.560 --> 00:12:40.280
+What this also lets us do is it lets us forecast how things are going to change during training.
+
+127
+00:12:40.600 --> 00:12:45.800
+So coming back to our predictive data debugging work, this was this was an early example of what we could do here.
+
+128
+00:12:45.800 --> 00:12:54.360
+But in an unsupervised way, we can basically say like what are the behaviors that this training run is either directly or inadvertently reinforcing.
+
+129
+00:12:54.360 --> 00:12:58.120
+So how do we expect this model to change over the course of training?
+
+130
+00:12:58.120 --> 00:13:02.840
+And then that can inform downstream evals to look for different types of misbehavior.
+
+131
+00:13:23.800 --> 00:13:36.600
+And so the key technological innovations here are that we figured out how we figured out a method, an algorithm for compressing activations where we can compress them over 100x.
+
+132
+00:13:36.600 --> 00:13:50.040
+And if you do the math on storage at like frontier model size and frontier training run size, this is actually what makes it tractable for the first time to actually store full train every activation over a whole training run.
+
+133
+00:14:00.240 --> 00:14:02.560
+Their database once you've done done the compression.
+
+134
+00:14:02.800 --> 00:14:09.120
+And you we can do all types of interpretability techniques like both online and post hoc to study that that training, right?
+
+135
+00:14:10.720 --> 00:14:14.320
+What counts as cash depends on where you sit in finance.
+
+136
+00:14:14.320 --> 00:14:22.880
+This discussion explores Perry Merling's framework for understanding crises through liquidity rather than wealth alone.
+
+137
+00:14:22.960 --> 00:14:23.840
+This is this.
+
+138
+00:14:24.240 --> 00:14:28.240
+He points out that um cash is different for everybody everywhere in the system.
+
+139
+00:14:28.240 --> 00:14:28.560
+Yeah.
+
+140
+00:14:28.560 --> 00:14:30.880
+And I was having trouble defining cash.
+
+141
+00:14:30.880 --> 00:14:39.840
+Because traders, when they say we're gonna go to cash, they're gonna go to the reserves they might have at the Fed, or they might they might treat treasuries as cash.
+
+142
+00:14:39.840 --> 00:14:43.040
+Um, or they might treat very high quality corporate debt as cash.
+
+143
+00:14:43.360 --> 00:14:45.920
+We also talk about the cash market in stocks.
+
+144
+00:14:45.920 --> 00:14:46.480
+Yes, right?
+
+145
+00:14:46.480 --> 00:14:47.920
+Like so this word cash just.
+
+146
+00:14:48.080 --> 00:14:50.400
+But you and I treat cash as something fundamentally different.
+
+147
+00:14:50.400 --> 00:14:57.440
+You know, for a while, you know, we might think of it now as a Venmo balance, um, but we probably still think of it as um as a piece of paper.
+
+148
+00:14:57.440 --> 00:15:04.800
+You know, when you look at the iconography of money, as late as the depression, people still thought of cash of the dollar um as a silver coin.
+
+149
+00:15:04.800 --> 00:15:05.920
+That's a separate podcast.
+
+150
+00:15:05.920 --> 00:15:08.080
+The conversation that the three of us have already had.
+
+151
+00:15:08.080 --> 00:15:11.840
+My point is the definition of cash changes, and this is his point.
+
+152
+00:15:11.840 --> 00:15:13.760
+I was looking at this thinking, what is cash?
+
+153
+00:15:13.760 --> 00:15:14.800
+How do I define it?
+
+154
+00:15:14.800 --> 00:15:19.280
+His argument is I don't know where are you standing in the hierarchy of money.
+
+155
+00:15:19.280 --> 00:15:26.720
+So for those of us who just use bank accounts, he points out, you know, your bank deposits are cash, federal reserve notes are cash.
+
+156
+00:15:26.720 --> 00:15:30.160
+For the banks, the reserve is cash.
+
+157
+00:15:30.160 --> 00:15:31.840
+For the held at the Fed.
+
+158
+00:15:31.840 --> 00:15:34.400
+For the Fed, things get a little more complicated.
+
+159
+00:15:34.400 --> 00:15:35.120
+What is cash?
+
+160
+00:15:35.120 --> 00:15:39.840
+For for a while, we thought of the ultimate cash as like gold held at Fort Knox.
+
+161
+00:15:39.840 --> 00:15:47.840
+Um, that went away, and now the rest of the world treats reserves held at the Fed as cash, but they also treat secure deposits and American banks as cash.
+
+162
+00:15:47.840 --> 00:15:52.480
+These are all hierarchical and in many ways overlapping uh balance sheets.
+
+163
+00:15:52.480 --> 00:15:57.840
+And in fact, I emailed with him once because uh I wanted to make sure that I had my description of his work in my book right.
+
+164
+00:15:57.840 --> 00:16:00.200
+And I said overlapping, and he emailed back.
+
+165
+00:15:59.840 --> 00:16:03.800
+Don't forget hierarchical.
+
+166
+00:16:00.200 --> 00:16:02.360
+He was like, yes, that's fine, overlapping.
+
+167
+00:16:04.440 --> 00:16:07.880
+No, this is this is this is very clarifying.
+
+168
+00:16:07.880 --> 00:16:23.480
+And you know, I read the Fisher Black book very early on, but then what really sort of like drew me to his work was the Corsair Coursera course, where he talked about like the interlocking balance sheets, everyone is asset liability magic, we're all sort of a bank.
+
+169
+00:16:23.480 --> 00:16:34.520
+But this idea of like the hierarchy is I I haven't I hadn't heard it articulated in the way you did that the definition of cash for you is really depending on who you are.
+
+170
+00:16:34.520 --> 00:16:35.720
+It also changes over time.
+
+171
+00:16:35.720 --> 00:16:38.840
+And there's a there's a money view way to explain that, right?
+
+172
+00:16:38.840 --> 00:16:45.960
+So uh when we're looking at early America, the early 19th century in America, cash was uh a silver coin that came from Mexico.
+
+173
+00:16:45.960 --> 00:16:54.920
+As they sort of lock down the banking system and make it more reliable, people start to denominate their contracts not in these silver dollars, but in actual bank notes, right?
+
+174
+00:16:54.920 --> 00:17:01.000
+The definition of cash changes over time as certain things become more secure and we start to rely on them.
+
+175
+00:17:01.000 --> 00:17:10.840
+Um, you know, and and for me, the answer that I didn't have until Perry was there's this moment when gold goes away from underneath uh uh from underneath a dollar.
+
+176
+00:17:10.840 --> 00:17:16.440
+Uh whether you choose 1933 or whether you choose uh 1971, eventually, sort of in steps we take gold away.
+
+177
+00:17:16.440 --> 00:17:23.880
+Okay, if you look at the traditional economist view that we all learned in macro, no matter where we took it, um, that's magic.
+
+178
+00:17:23.880 --> 00:17:24.760
+It really is.
+
+179
+00:17:24.760 --> 00:17:29.240
+It looks really like it, and we call it fiat, but we basically treat it like magic.
+
+180
+00:17:29.240 --> 00:17:30.360
+And I thought this doesn't make sense.
+
+181
+00:17:30.360 --> 00:17:31.960
+I don't understand how this still works.
+
+182
+00:17:31.960 --> 00:17:39.560
+Um, and but Perry has this way, like his framework, the money view says, look, these were all always interlocking ledgers.
+
+183
+00:17:39.560 --> 00:17:41.240
+The ledgers were always there.
+
+184
+00:17:41.240 --> 00:17:45.920
+And when we take away the gold, we don't take away the value of all the assets that are on these ledgers.
+
+185
+00:17:45.920 --> 00:17:51.600
+These are real assets, these are industrial loans, these are uh uh mortgages that actually are attached to real land.
+
+186
+00:17:51.600 --> 00:17:54.880
+So all these ledgers still make sense together when the gold goes away.
+
+187
+00:17:54.880 --> 00:18:00.400
+You can't understand that until you have the money view to show you how that works.
+
+188
+00:18:00.720 --> 00:18:12.960
+I mean, conversely, like the money view is pretty going back to 2008 was pretty essential to understanding what happened then, which was you basically had cash-like safe assets that were treated like cash.
+
+189
+00:18:12.960 --> 00:18:25.680
+You know, you would use them in the repo, you'd use a mortgage bond in the repo market with a very small haircut, and then suddenly all of those are in doubt and they lose their, I guess, cash like attributes, and we all know what happened next.
+
+190
+00:18:25.680 --> 00:18:26.240
+Yeah.
+
+191
+00:18:26.240 --> 00:18:30.560
+Um, so there's he's got a really useful way of sort of for me.
+
+192
+00:18:30.560 --> 00:18:33.120
+Here's how here's how we get to an explanation or an understanding of that.
+
+193
+00:18:33.120 --> 00:18:39.520
+Everything that we learned philosophically, if we look back at like the historiography of money, and I'm sorry saying for saying the word historiography on this show.
+
+194
+00:18:39.520 --> 00:18:40.320
+But no.
+
+195
+00:18:40.320 --> 00:18:42.400
+Um everybody's a safe space.
+
+196
+00:18:44.480 --> 00:18:51.040
+Um, there's this long fight between, you know, money is a commodity, um, which means it has to have physical meaning in the world.
+
+197
+00:18:51.040 --> 00:18:54.960
+Um, and then there's another uh argument that says money is credit.
+
+198
+00:18:54.960 --> 00:18:58.560
+Um so you know, one argument is you know, money is comes out of trust.
+
+199
+00:18:58.560 --> 00:19:01.280
+The other argument, money comes out of work that you've already done.
+
+200
+00:19:01.280 --> 00:19:11.600
+He had a really useful way of making that a much more useful question, which is that we all think of money as wealth, something that happened in the past, and this is in Locke, this is in Marx.
+
+201
+00:19:11.600 --> 00:19:15.040
+We worked for it, and then we fight over who gets to hold it.
+
+202
+00:19:15.040 --> 00:19:18.560
+Perry said, money's liquidity, it's not wealth.
+
+203
+00:19:18.560 --> 00:19:22.640
+Do you have the ability to pay another human being in the moment for their services?
+
+204
+00:19:22.640 --> 00:19:31.640
+You can do that by handing over a coin, you can do that by handing over a promissory note, you can do that by both having access to wealth on a shared ledger, you can do that by borrowing it from a bank.
+
+205
+00:19:29.840 --> 00:19:35.560
+These are many different ways of creating the same thing, which is liquidity.
+
+206
+00:19:35.640 --> 00:19:38.120
+And liquidity rests on a system, right?
+
+207
+00:19:38.120 --> 00:19:39.480
+That system is really important.
+
+208
+00:19:39.480 --> 00:19:42.440
+So here's where sort of how we get to 2008.
+
+209
+00:19:42.440 --> 00:19:44.680
+It's a moment when the liquidity goes away.
+
+210
+00:19:44.760 --> 00:19:50.600
+So this is the quote Zoltan always used to cite Perry saying liquidity kills you quick, right?
+
+211
+00:19:50.600 --> 00:19:57.880
+And I think everyone who has ever worked in markets has at some point in their lives probably thought about that sentence or other something similar.
+
+212
+00:20:00.680 --> 00:20:02.280
+That's the daily rundown.
+
+213
+00:20:02.280 --> 00:20:03.800
+Thanks for listening.
