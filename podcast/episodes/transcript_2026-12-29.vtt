@@ -1,0 +1,745 @@
+WEBVTT
+
+1
+00:00:00.080 --> 00:00:09.840
+Today we explore fast prototyping, the cost of preventing every mistake, small cap valuation risks, and AI tools that remember your context.
+
+2
+00:00:09.840 --> 00:00:15.200
+Source credits and links are in the chapters and show notes.
+
+3
+00:00:15.200 --> 00:00:19.120
+How do you prototype quickly inside a thousand engineer company?
+
+4
+00:00:19.120 --> 00:00:27.200
+This discussion examines Max Levchin's dedicated team at a firm and its approach to building new products.
+
+5
+00:00:42.240 --> 00:00:48.640
+It's a my own sort of prototyping group that builds different new unexpected things.
+
+6
+00:00:48.640 --> 00:00:52.480
+So some of them are kind of touches on what we have today.
+
+7
+00:00:52.480 --> 00:00:57.360
+We just don't think we're doing it right or don't do aren't doing it well enough or aggressively enough.
+
+8
+00:00:57.360 --> 00:01:01.280
+And then some of it is dedicated to like, let's do that crazy thing.
+
+9
+00:01:01.280 --> 00:01:14.480
+And no right-minded affirm product manager or leader would invest scarce human resources or token resources into building this thing because it's just like so far off.
+
+10
+00:01:14.640 --> 00:01:15.600
+And this is inside of a firm.
+
+11
+00:01:15.680 --> 00:01:16.720
+It's entirely inside of a firm.
+
+12
+00:01:16.960 --> 00:01:20.080
+And are the people on that team totally independent of the rest of the company?
+
+13
+00:01:20.080 --> 00:01:22.080
+Do they rotate like have you?
+
+14
+00:01:22.240 --> 00:01:23.680
+It's a little bit of everything.
+
+15
+00:01:23.680 --> 00:01:30.160
+Uh some people rotate, some people realize that this is exactly what they want to do, and sort of they they stick around longer.
+
+16
+00:01:30.160 --> 00:01:32.320
+It it's it's sort of a volunteer service.
+
+17
+00:01:32.320 --> 00:01:46.720
+Like you you can raise your hand and say, I want to go work at ZT1, and you sort of the downside is you have a manager that sometimes has a board meeting to prepare for and is unavailable and like not really going to be there when you have a moment.
+
+18
+00:01:46.720 --> 00:01:48.880
+And it there's enough support infrastructure.
+
+19
+00:01:48.880 --> 00:01:54.480
+There's more than just me running the team, but it it's definitely occasionally sporadic access.
+
+20
+00:01:54.480 --> 00:01:55.840
+How big is that team?
+
+21
+00:01:55.840 --> 00:01:58.840
+It's on the order of a dozen right now, but it it's kind of it's small.
+
+22
+00:01:58.720 --> 00:02:00.600
+It's yeah, exactly.
+
+23
+00:02:00.680 --> 00:02:20.440
+It's the yeah, one of my uh HR truisms is every company starts out as a bunch of pirates, and the goal of a successful engineering team, team in general, is to slowly convert your pirate ship into a navy.
+
+24
+00:02:20.440 --> 00:02:29.480
+I think every Navy eventually wants to have its SEAL team because like you just sometimes need to like get back to that piracy mode, but it's really inappropriate.
+
+25
+00:02:29.480 --> 00:02:39.400
+And in fact, you don't actually want to slash and burn and get into like extreme amount of trouble, but you do need the aggression and kind of like the focus and like less care about the formal procedure.
+
+26
+00:02:39.400 --> 00:02:47.000
+And so like we we're definitely a naval structure at the core of a firm, but ZT1 is sort of the the SEAL teams.
+
+27
+00:02:47.000 --> 00:02:55.880
+And then the the terrifying collapse of a potential uh Navy is everybody becomes a member of a yacht club and they just kind of want to chill and relax.
+
+28
+00:02:55.880 --> 00:03:01.560
+And so my job is to prevent the Navy from becoming a yacht club and maintain a really well-trained SEAL team.
+
+29
+00:03:01.560 --> 00:03:05.240
+Has anything really big and critical come out of ZT1 for a firm?
+
+30
+00:03:05.240 --> 00:03:06.280
+Yeah, a firm card.
+
+31
+00:03:06.520 --> 00:03:07.880
+A firm card came out of there.
+
+32
+00:03:08.120 --> 00:03:09.160
+Yeah, interesting.
+
+33
+00:03:09.160 --> 00:03:12.840
+And what what have you learned about running that a team like that effectively?
+
+34
+00:03:13.080 --> 00:03:14.600
+And what are the failure modes?
+
+35
+00:03:14.600 --> 00:03:18.440
+One of the many failure modes is you can do too many things concurrently.
+
+36
+00:03:18.440 --> 00:03:32.760
+So if you decide that all the shiny objects imagine for a founder who's been sort of running a company for um teen years, and suddenly I have my own small stable of brilliant engineers, people who are willing to work weekends, like I'm I'm gonna try everything.
+
+37
+00:03:32.760 --> 00:03:35.480
+Like nothing looks like something we're gonna do later.
+
+38
+00:03:35.480 --> 00:03:36.920
+We're gonna do everything right now.
+
+39
+00:03:36.920 --> 00:03:46.320
+And so one of the failure modes is to say, Well, I I won this and this and this and this, and it it so you you have to prioritize, just like any other business.
+
+40
+00:03:44.840 --> 00:03:49.680
+But I think I've gotten a little bit better about it for for a little while.
+
+41
+00:03:49.840 --> 00:03:54.560
+I really was just sort of a kid in a candy store and probably eating too much sugar.
+
+42
+00:03:54.560 --> 00:04:01.280
+You have to have a degree of connectivity to the mothership.
+
+43
+00:04:01.280 --> 00:04:16.720
+Like the reason it's not a pirate ship, it's in fact a Navy SEAL team, is SEALs still have to go back to kind of the core naval infrastructure and make sure that they're not acting outside of the main mission.
+
+44
+00:04:16.720 --> 00:04:22.640
+And so you you have to maintain connectivity to the core code base, core product roadmap, etc.
+
+45
+00:04:22.800 --> 00:04:38.960
+And if you're if you're doing it well, you can be this amazing tool for the main team can't get to this for the next 12 months, but we can get it done this quarter and like help them with something, or sometimes like they just don't believe in this is too much risk, too complicated, too weird.
+
+46
+00:04:38.960 --> 00:04:42.000
+Like, great, we'll take it on, we'll we'll we'll we'll do it ourselves.
+
+47
+00:04:42.000 --> 00:04:44.400
+The failure mode is we built this thing, it's amazing.
+
+48
+00:04:44.400 --> 00:04:45.280
+You guys should do it.
+
+49
+00:04:45.280 --> 00:04:47.520
+Like, oh, you already built it yourselves.
+
+50
+00:04:47.520 --> 00:04:52.880
+Oh man, or that that's like a lesser evil, a particularly bad one is we built this thing, it's amazing.
+
+51
+00:04:52.880 --> 00:04:54.480
+We think the metrics are great.
+
+52
+00:04:54.480 --> 00:04:59.120
+Oh, you've redesigned that entire product, so there's not even a place to plug this in.
+
+53
+00:04:59.120 --> 00:04:59.920
+Oh, okay.
+
+54
+00:04:59.920 --> 00:05:01.360
+Well, that that's wasted effort.
+
+55
+00:05:01.360 --> 00:05:18.680
+So you have to coordinate well, and you have to know when to do it, and you need to make sure people actually are motivated to see you succeed because you're you're creating you know, I'm sure Navy SEALs are respected by everyone in the real Navybe, but I imagine there's some degree of who do you think you are?
+
+56
+00:05:18.680 --> 00:05:20.000
+Like what made you so special?
+
+57
+00:05:20.000 --> 00:05:24.800
+Yeah, and and so so all those all the human you know human interaction stuff is applies.
+
+58
+00:05:24.800 --> 00:05:45.400
+But generally it's been a blast, and uh a bunch of my motions as a CEO over the last couple of years has been kind of positioning myself to take more and more time within ZT1 and allow my core leadership team to run a firm day to day more and more without having to have me at the very center.
+
+59
+00:05:45.560 --> 00:05:46.680
+Last question on ZT1.
+
+60
+00:05:46.680 --> 00:05:51.160
+What have you learned about incentives and structuring incentives for the people on that team?
+
+61
+00:05:51.160 --> 00:05:55.320
+A big part of it is you actually want to select for people for whom incentives are kind of a secondary thing.
+
+62
+00:05:55.320 --> 00:05:57.000
+They want the work, they want exciting work.
+
+63
+00:06:03.640 --> 00:06:14.600
+Like the a huge part of the compensation is no matter how no matter how technical and well built and well managed you are as an engineering team.
+
+64
+00:06:14.600 --> 00:06:28.840
+If you have a thousand engineers, which is roughly what we have at a firm, is just really, really hard to cut the line and throw your PRs in and just get it out there and see what happens, unless you were specifically structured for that.
+
+65
+00:06:28.840 --> 00:06:37.800
+And we're constantly working on making our core engineering team move faster, sort of tightening the inner loop, tightening the outer loop, getting more AI into the mix, all of that.
+
+66
+00:06:37.800 --> 00:06:45.400
+ZT1 definitely can move still meaningfully faster, which is, I mean, it's exciting for me, but I think that's part of the compensation.
+
+67
+00:06:45.800 --> 00:06:49.240
+Preventing repeat mistakes can create its own problems.
+
+68
+00:06:49.240 --> 00:06:57.800
+In this 2020 discussion, Purify's Creator recounts how engineering style safeguards left his software company less able to adapt.
+
+69
+00:06:59.800 --> 00:07:03.320
+So I was uh uh first-time uh manager.
+
+70
+00:07:03.320 --> 00:07:09.400
+Uh I had invented the first product Purify, which was a C debugging tool.
+
+71
+00:07:09.400 --> 00:07:13.240
+And I was an inexperienced CEO would be an understatement.
+
+72
+00:07:13.240 --> 00:07:15.840
+And that manifests itself in several ways.
+
+73
+00:07:14.680 --> 00:07:26.480
+But one in particular was every time something went wrong, I didn't want that to go wrong again, which is typically how an engineer approaches a problem.
+
+74
+00:07:26.480 --> 00:07:35.120
+So if you find an error in software, you try to build a regression suite or test for it that runs to make sure that that error doesn't come back.
+
+75
+00:07:35.120 --> 00:07:35.520
+Right.
+
+76
+00:07:35.520 --> 00:07:38.960
+And that's, you know, good design and good engineering.
+
+77
+00:07:38.960 --> 00:07:46.480
+So I viewed the organization as a big software puzzle, which I know is laughably simplistic, um, but that's how I viewed it.
+
+78
+00:07:46.800 --> 00:07:54.640
+And uh every time there was an error, um, we put a process in place to make sure that error didn't happen.
+
+79
+00:07:54.640 --> 00:07:58.880
+And indeed, generally that particular error didn't happen.
+
+80
+00:07:58.880 --> 00:08:04.640
+But what I missed was what's the cultural effects of that uh year after year?
+
+81
+00:08:04.640 --> 00:08:11.920
+And the cultural effect was that the people who prospered were the people who could develop and follow process well.
+
+82
+00:08:11.920 --> 00:08:13.440
+And that was the value system.
+
+83
+00:08:13.440 --> 00:08:18.480
+And if you followed the process well, you were rewarded in all kinds of ways.
+
+84
+00:08:18.480 --> 00:08:25.600
+And over time it slowly drove out the kind of creative mavericks who didn't really want to deal with all that crap.
+
+85
+00:08:25.600 --> 00:08:33.200
+And the subtle thing is in the short term, the business ran better, not worse, because it was, you know, very highly optimized.
+
+86
+00:08:33.200 --> 00:08:36.800
+And so there was no negative feedback really about it.
+
+87
+00:08:36.800 --> 00:08:38.480
+And then the market shifted.
+
+88
+00:08:38.640 --> 00:08:43.360
+In that case, it was C to Java, but the details don't really matter.
+
+89
+00:08:43.600 --> 00:08:45.840
+And we were unable to adapt.
+
+90
+00:08:45.840 --> 00:08:52.960
+We ended up buying a bunch of companies that try to have new products for our Salesforce because we weren't coming up with them ourselves.
+
+91
+00:08:52.960 --> 00:08:55.360
+I guess, you know, all the core signs.
+
+92
+00:08:55.360 --> 00:09:01.160
+And then to do more acquisitions, it gets more complex because you got this other company full of process.
+
+93
+00:09:01.160 --> 00:09:03.640
+Uh, and eventually we drowned.
+
+94
+00:09:03.640 --> 00:09:12.280
+And so I think of a process is it all feels good, um, but it builds up like barnacles uh on a boat.
+
+95
+00:09:12.280 --> 00:09:20.760
+And if you don't uh every now and then with a boat scrape off the barnacles, then eventually a storm comes and it sinks the boat.
+
+96
+00:09:20.760 --> 00:09:27.400
+And so you just, you know, we always think about it as going in a little like technical debt and other software metaphor.
+
+97
+00:09:27.400 --> 00:09:33.400
+Um, but you gotta go in and scrape the barnacles and really try to get rid of process.
+
+98
+00:09:33.400 --> 00:09:40.600
+And this is why, you know, because I failed in that way in the past, I at least want to fail in a novel with this time.
+
+99
+00:09:41.000 --> 00:09:42.120
+All new mistakes.
+
+100
+00:09:42.280 --> 00:09:43.160
+That's it.
+
+101
+00:09:43.160 --> 00:09:53.960
+You know, so we're pushing super hard into employee freedom, pushing uh the anti-process orientation, you know, as hard as we can.
+
+102
+00:09:53.960 --> 00:09:59.880
+Small cap valuation averages can hide differences between profitable and unprofitable businesses.
+
+103
+00:09:59.880 --> 00:10:07.720
+This discussion examines why those calculations matter when investors bet against individual stocks.
+
+104
+00:10:07.800 --> 00:10:12.920
+So in the small cap space on the short side, you know, not all small caps are expensive.
+
+105
+00:10:12.920 --> 00:10:20.920
+I've seen research recently that shows that maybe 30% or so of the Russell 2,000 or 3,000 is unprofitable.
+
+106
+00:10:20.920 --> 00:10:25.640
+There are in our minds issues with the way index averages are calculated.
+
+107
+00:10:25.800 --> 00:10:27.960
+I'm going to talk about, we're talking about indices now.
+
+108
+00:10:27.960 --> 00:10:31.160
+We're talking about the NASDAQ or SP or small caps.
+
+109
+00:10:31.160 --> 00:10:37.800
+That's not really how we do our research, but I am giving it to you as background to frame kind of the setting, right?
+
+110
+00:10:37.800 --> 00:10:44.960
+Overall, small caps in the US are cheap, relative to large caps, but again, it's a function of your relative comparison.
+
+111
+00:10:44.600 --> 00:10:47.040
+On a relative basis, they are cheap.
+
+112
+00:10:47.120 --> 00:10:55.680
+And they're about on average, small caps are about the same discount to large caps as they traded right before the 2000.com bubble burst.
+
+113
+00:10:55.680 --> 00:10:59.200
+However, I think there are some nuances there that are worth noting.
+
+114
+00:10:59.200 --> 00:11:09.040
+There are um methodology questions about the way indices are calculated and how they handle, like, for example, how do they handle companies that lose money?
+
+115
+00:11:09.040 --> 00:11:21.440
+So you've got an index, and say you had an index that was, you know, the mark two, and you had one company that was profitable that traded at 10 times earnings, and one traded at effectively negative at negative earnings.
+
+116
+00:11:21.440 --> 00:11:30.240
+Well, what a lot of the indices do is they just discard that company that trades at negative earnings, or they cap it at a certain number.
+
+117
+00:11:30.240 --> 00:11:40.720
+I was looking at something again recently, thinking about preparing for this, and uh a research piece someone else put out, and they said that a lot of uh the indices cap their PEs at 40.
+
+118
+00:11:40.720 --> 00:11:42.560
+Now, it makes no sense to me.
+
+119
+00:11:42.560 --> 00:11:52.640
+So, and I think the the big concern in my mind is that people look at the index and say it's trading at 30 times earnings, for example, and say that's high, but not that high.
+
+120
+00:11:52.640 --> 00:12:07.440
+Well, if half the companies or a third to half of the companies are unprofitable, and they just remove them from the index, I think it does distort your perception of of the opportunity set, and you could be taking a lot more risks than you think.
+
+121
+00:12:07.440 --> 00:12:17.760
+So, in the short, you know, on the short side, and you know, one of the areas and one of the things we look at on the short side, we are focused highly on both sides on competitive advantage.
+
+122
+00:12:17.760 --> 00:12:25.280
+So, this is the the Columbia Business School, Warren Buffett, Bruce Greenwald influence on me and the firm and the way we think about things.
+
+123
+00:12:25.280 --> 00:12:30.000
+We believe you want longs that have competitive advantage, and we want shorts that have no evidence of competitive advantage.
+
+124
+00:12:30.920 --> 00:12:39.880
+We also are looking for companies that are expensive, that haven't earned their cost of capital, that have may have financing issues, that may have high expectations.
+
+125
+00:12:39.880 --> 00:12:43.560
+Lots of other things make you make a better short.
+
+126
+00:12:43.560 --> 00:12:58.200
+But from our research, what we would tell you today is the universe of small caps, again, primarily in the US, is well, first of all, there's about half as many public companies today as there were 25 years ago at the peak of the dot com bubble.
+
+127
+00:12:58.200 --> 00:13:03.480
+But the percentage of those that trade at very high valuations is considerably higher.
+
+128
+00:13:03.480 --> 00:13:06.200
+Post 2000, there was a quote that kind of went around.
+
+129
+00:13:06.200 --> 00:13:13.560
+Scott McNeely, the founder of some microsystems, talked about how absurd it was to buy a company at 10 times enterprise value to sales.
+
+130
+00:13:13.560 --> 00:13:15.320
+I'm you familiar with that.
+
+131
+00:13:15.960 --> 00:13:17.400
+And again, think about it, right?
+
+132
+00:13:17.400 --> 00:13:22.840
+So today it would be a company that does 10 million in revenue that trades for a billion dollars enterprise value.
+
+133
+00:13:22.840 --> 00:13:27.160
+And maybe ignore the capital structure for a second, but you know, quite a high valuation.
+
+134
+00:13:27.160 --> 00:13:38.680
+For you to get a good return as an investor, they have to be able to grow that business quite a lot for a long period of time within their franchise, generate your high returns on capital for you to get your money back, right?
+
+135
+00:13:38.680 --> 00:13:41.080
+The expectations are quite high at that point.
+
+136
+00:13:41.080 --> 00:13:50.760
+Well, what we look at today and say there are a substantial amount of companies out there today that trade at very high valuations, above 10 times enterprise five sales.
+
+137
+00:13:50.760 --> 00:13:53.160
+The estimate's probably about 30% of the market.
+
+138
+00:13:53.160 --> 00:13:55.880
+That's similar to what it was in 2000.
+
+139
+00:13:55.880 --> 00:14:03.640
+And again, that's the highest it's been in kind of financial history that we're aware of, going back at least 50, maybe, maybe you know, gonna say 50 years.
+
+140
+00:14:03.640 --> 00:14:07.880
+Going back longer, the data is a little bit more sketchy and probably not that helpful.
+
+141
+00:14:07.880 --> 00:14:11.160
+There's been a long period of time where there haven't been that many expensive companies.
+
+142
+00:14:11.160 --> 00:14:13.880
+But there are there are today a similar percentage.
+
+143
+00:14:13.880 --> 00:14:17.200
+However, there is a nuanced difference that we think people should be aware of.
+
+144
+00:14:17.200 --> 00:14:24.320
+Those companies today that traded over 10 times enterprise value sales trade with a lot, they have a lot more leverage in the balance sheet than they did 25 years ago.
+
+145
+00:14:24.320 --> 00:14:28.240
+And again, that's great when interest rates are low and the economy is doing well.
+
+146
+00:14:28.240 --> 00:14:40.320
+But one thing we think is a risk for small caps, especially is when the cycle gets difficult and the capital markets get hard and maybe they are no longer able to finance themselves, then that leverage becomes a bigger problem, right?
+
+147
+00:14:40.320 --> 00:14:44.720
+And it can exacerbate obviously the downside if things go poorly.
+
+148
+00:14:44.720 --> 00:15:00.080
+And perspective, the companies that traded over 10 times sales in March of 2000s, the median return from the peak of the bubble in March of 2000 to just one year later, March 0, the median return of the basket that we've looked at was minus 79%.
+
+149
+00:15:00.080 --> 00:15:02.320
+So when things go bad, they go really bad.
+
+150
+00:15:02.320 --> 00:15:06.000
+And I think three years later, over 90% of them went to zero, right?
+
+151
+00:15:06.000 --> 00:15:13.200
+So it was a pretty good fertile hunting ground for potential stocks that would underperform or lose absolute dollars.
+
+152
+00:15:13.200 --> 00:15:17.040
+Now, the other factor that matters today is as I said, they're more levered.
+
+153
+00:15:17.040 --> 00:15:19.520
+They also traded a much higher valuation.
+
+154
+00:15:19.520 --> 00:15:25.120
+We've got a basket of shorts that doesn't trade at 10 times EV to sales or 12 or 15.
+
+155
+00:15:25.120 --> 00:15:27.120
+It trades well over 100 times.
+
+156
+00:15:27.120 --> 00:15:32.240
+So again, expectations are extremely expensive, extremely, you know, skewed.
+
+157
+00:15:32.240 --> 00:15:41.360
+And we think it's just for those businesses that are expensive like that, that have high valuations, um, and maybe worsening business prospects.
+
+158
+00:15:41.360 --> 00:15:45.600
+Um, it's an opportunity to look at on the short side.
+
+159
+00:15:45.680 --> 00:15:49.120
+AI tools increasingly manage context for you.
+
+160
+00:15:49.120 --> 00:15:58.800
+This discussion considers how that convenience can make switching applications harder when your accumulated context stays behind.
+
+161
+00:15:58.800 --> 00:16:16.040
+One change that I think will in some ways have been much to the chagrin of the AI talk fluencers who are constantly posting their best practices for using AI, often by the way, just as a sincere attempt to help others, is that I believe that we've gone from a period of careful context management to something that can be generously called YOLO.
+
+162
+00:16:16.040 --> 00:16:29.960
+There were so many techniques and tricks and tactics for files and systems to help transport your context, and now everything is just aggregated over time, learned through projects, managed by these coordinator agents, and living inside the harness.
+
+163
+00:16:29.960 --> 00:16:40.440
+And while yes, there are still some very advanced users, I can feel Nufar cringing over here as she listens to me talk about this one, who actually do sophisticated context management and I'm sure get gains from it.
+
+164
+00:16:40.440 --> 00:16:45.320
+For a lot of the rest of us, the natural settings of the harness are kind of just taking care of this.
+
+165
+00:16:45.320 --> 00:16:50.360
+Which brings us to our next change, the privacy of models versus the primacy of harnesses.
+
+166
+00:16:50.360 --> 00:16:56.440
+Even up to the end of last year, the big question for folks was about which models they were using for things.
+
+167
+00:16:56.440 --> 00:17:02.360
+And while that hasn't fully changed, obviously we care a lot, like I said before, about which models are good at different tasks.
+
+168
+00:17:02.360 --> 00:17:10.920
+The harness has in many ways started to become an even more important consideration, or at least one that has more implications for how we absorb new opportunities, tools, and models.
+
+169
+00:17:10.920 --> 00:17:22.920
+What I mean by this is that if you are primarily a codex user versus a claude user, the cost of switching between those two is going to be higher than the cost of transitioning out models within one of those.
+
+170
+00:17:22.920 --> 00:17:34.120
+You will very frequently hear at this point people talking about how when a new model comes out from the company that doesn't make their harness, rather than going and using that company's native harness, that just pipe into that model via API.
+
+171
+00:17:34.120 --> 00:17:44.920
+Even someone like me who uses both Codecs and Claude, I still have set up Claude to interact with OpenAI models via API because it is my primary workspace, and so I needed to just have access to everything.
+
+172
+00:17:45.200 --> 00:17:54.000
+And for as much as I was just saying that careful context management has shifted to YOLO, part of why it has shifted to YOLO is the amount that we've simply handed over to the harnesses.
+
+173
+00:17:54.000 --> 00:17:57.360
+One implication of that though is a bit more harness lock-in.
+
+174
+00:17:57.360 --> 00:18:01.040
+Because I don't manage my context as carefully as I might have six months ago.
+
+175
+00:18:01.040 --> 00:18:05.120
+I'm a little bit more stuck where all that context lives, which in my case is going to be Claude.
+
+176
+00:18:05.120 --> 00:18:08.320
+I don't know exactly how I think the whole harness scene evolves.
+
+177
+00:18:08.320 --> 00:18:11.760
+I don't know whether it's good advice, for example, to just pick one and really stick with it.
+
+178
+00:18:11.760 --> 00:18:19.440
+I do know that the selection of harness and dialing in that harness for your use matters a lot more than it used to, and I think that that's going to continue.
+
+179
+00:18:19.440 --> 00:18:25.920
+The next one is one that I don't necessarily want to overstate because it certainly reflects my experience, but I'm not sure how broad it is.
+
+180
+00:18:25.920 --> 00:18:29.680
+And that I would call moving from many services to consolidation.
+
+181
+00:18:29.680 --> 00:18:36.880
+At the beginning of this year, I was frequently using Midjourney and Manus and GenSpark and all sorts of different tools.
+
+182
+00:18:36.880 --> 00:18:44.960
+And increasingly, most of the things that I'm interacting with are coming in through the avenue of APIs and MCPs into my core harness.
+
+183
+00:18:44.960 --> 00:18:54.240
+For example, I am a big Phoul.ai user, but I don't think other than setting it up for the first time or managing token budgets and auto refills, I've ever signed in to Phoul.
+
+184
+00:18:54.240 --> 00:19:00.240
+I think in general we are seeing a bit of a consolidation around the core experiences of the harnesses that the labs have provided.
+
+185
+00:19:00.240 --> 00:19:18.680
+And I would anticipate that continuing, which is going to be a hard road to hoe for a lot of the services out there, although I do hope that they figure out ways to continue to provide differentiation such that competitive pressure keeps up just for the Daily Rundown.
+
+186
+00:19:16.720 --> 00:19:19.960
+Thanks for listening.

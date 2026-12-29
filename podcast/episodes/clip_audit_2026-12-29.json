@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-29",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-29_20261229T210324Z_6082/clip_sources/f188fec736a4c336/00_Late_fees_as_a_business-model_bet_against_the_cust.mp3",
+      "source": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "start_time": 2406.64,
+      "end_time": 2726.2,
+      "topic": "Late fees as a business-model bet against the customer"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-29_20261229T210324Z_6082/clip_sources/3a3dde15c06acf8a/01_AI_infrastructure_bottlenecks_and_an_alternative_i.mp3",
+      "source": "What If AI Works and Stocks Go Nowhere? Mark Cooper on Lessons From Market History",
+      "start_time": 906.64,
+      "end_time": 1183.64,
+      "topic": "AI infrastructure bottlenecks and an alternative investment exposure"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-29_20261229T210324Z_6082/clip_sources/37f088f875f48a14/01_Why_token-maxing_incentives_gave_way_to_task-speci.mp3",
+      "source": "How I Use AI Now vs. a Year Ago",
+      "start_time": 309.76,
+      "end_time": 455.52,
+      "topic": "Why token-maxing incentives gave way to task-specific model routing"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-29_20261229T210324Z_6082/clip_sources/8f9081f1779d8455/01_Beating_Blockbuster_through_a_two-percentage-point.mp3",
+      "source": "REPLAY: Designing a Culture of Reinvention [2020]",
+      "start_time": 2085.96,
+      "end_time": 2233.88,
+      "topic": "Beating Blockbuster through a two-percentage-point reliability improvement"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "4e04fdab9ea873fe1f196b246583e3d136a8870024f3a633286484d897bef21c",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "f188fec736a4c3366e8b079e0c2297e1c8d27264cf911467f414d7161b6afe15",
+      "selector_episode_key": "|Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]|2026-12-29T13:00:00+00:00",
+      "credit": {
+        "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+        "podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+        "link": "https://colossus.com/episode/return-on-ideas/",
+        "audio_url": "https://traffic.megaphone.fm/CLS5739266872.mp3",
+        "transcript_url": "",
+        "published": "2026-12-29T13:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/f188fec736a4c336/metadata.json",
+        "sha256": "88a622ca7bf659097c3548f5edda6383b525df3584287e4be440d78c19632951"
+      },
+      "original_clip": {
+        "path": "clip_sources/f188fec736a4c336/01_Running_a_fast_prototyping_team_inside_a_thousand-.mp3",
+        "sha256": "6c85339614be0394070eb62d8e61bb6dfff76765f51802761aa3c792a30921ee"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 3,
+      "source_id": "8f9081f1779d8455ba4fe849353507aa4337426684ad233be814198d0b85da81",
+      "selector_episode_key": "|REPLAY: Designing a Culture of Reinvention [2020]|2026-12-29T11:00:00+00:00",
+      "credit": {
+        "title": "REPLAY: Designing a Culture of Reinvention [2020]",
+        "podcast": "The a16z Show",
+        "link": "https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv",
+        "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/517cea1e-8490-451b-b281-6a6e46982ecd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=517cea1e-8490-451b-b281-6a6e46982ecd&feed=JGE3yC0V",
+        "transcript_url": "",
+        "published": "2026-12-29T11:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/8f9081f1779d8455/metadata.json",
+        "sha256": "cd1e37559e596f400871fc744b3c966c4f70cd7e11647380379e77bd1f33a29f"
+      },
+      "original_clip": {
+        "path": "clip_sources/8f9081f1779d8455/00_How_engineering-style_error_prevention_made_a_soft.mp3",
+        "sha256": "66ad9c2e73df78bca1acffb345170d238cf25fb2919cbc7d59120641f4ac0ec7"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 1,
+      "source_id": "3a3dde15c06acf8aab474705b779653defac0de4e519fd3ddcad2bf6be46788e",
+      "selector_episode_key": "|What If AI Works and Stocks Go Nowhere? Mark Cooper on Lessons From Market History|2026-12-29T15:27:56+00:00",
+      "credit": {
+        "title": "What If AI Works and Stocks Go Nowhere? Mark Cooper on Lessons From Market History",
+        "podcast": "Excess Returns",
+        "link": "https://podcasters.spotify.com/pod/show/excess-returns/episodes/What-If-AI-Works-and-Stocks-Go-Nowhere--Mark-Cooper-on-Lessons-From-Market-History-e3vb3u5",
+        "audio_url": "https://traffic.megaphone.fm/APO5098091008.mp3",
+        "transcript_url": "",
+        "published": "2026-12-29T15:27:56+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/3a3dde15c06acf8a/metadata.json",
+        "sha256": "10c1f5c4cfb011c1e130f21209a0c690816b0b42862a56f29349c8f1c2090ecb"
+      },
+      "original_clip": {
+        "path": "clip_sources/3a3dde15c06acf8a/00_Why_small-cap_valuation_averages_can_conceal_short.mp3",
+        "sha256": "25eb80ba330bc18a1494ae75737d588dc0980de772e63875d75997dc1ef4d503"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 2,
+      "source_id": "37f088f875f48a14848fc6be17acb45a6ec5c3668a18332cda3d74bb30e6861e",
+      "selector_episode_key": "|How I Use AI Now vs. a Year Ago|2026-12-29T18:00:00+00:00",
+      "credit": {
+        "title": "How I Use AI Now vs. a Year Ago",
+        "podcast": "The AI Daily Brief: Artificial Intelligence News and Analysis",
+        "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27",
+        "audio_url": "https://anchor.fm/s/f7cac464/podcast/play/132528647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440931246-44100-2-b94cffd0500ce.mp3",
+        "transcript_url": "",
+        "published": "2026-12-29T18:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/37f088f875f48a14/metadata.json",
+        "sha256": "2b72d61a615fa7654824cbff48b48c7453f361ffe9cc013afcfdf9de9cab3277"
+      },
+      "original_clip": {
+        "path": "clip_sources/37f088f875f48a14/00_Automatic_context_management_creates_harness_lock-.mp3",
+        "sha256": "5d71a8e9102cd22db2ada0db40cb2e1abfb4d2a32162b5b2eead248ad0dc6d50"
+      }
+    }
+  ]
+}
