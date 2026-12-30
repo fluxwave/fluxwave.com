@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-30",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-30_20261230T210312Z_14372/clip_sources/9ba57658c210ba77/01_Build_versus_buy_depends_on_competitive_advantage.mp3",
+      "source": "A 2027 AI Strategy Playbook for Your Team",
+      "start_time": 1885.56,
+      "end_time": 2171.12,
+      "topic": "Build versus buy depends on competitive advantage and organizational size"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-30_20261230T210312Z_14372/clip_sources/b1774a774437ff30/00_The_nonblocking_architecture_behind_real-time_agen.mp3",
+      "source": "The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
+      "start_time": 2212.0,
+      "end_time": 2311.24,
+      "topic": "The nonblocking architecture behind real-time agents"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2026-12-30_20261230T210312Z_14372/clip_sources/c906554acfcd9379/01_Why_AI_engineering_became_a_separate_labor_market.mp3",
+      "source": "Creating your own luck in the tech industry with swyx",
+      "start_time": 1891.64,
+      "end_time": 2191.52,
+      "topic": "Why AI engineering became a separate labor market"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "64b8b49f6ca92f736151f03cb37cf0c677577bbd0da3c7fe8d916180895b9486",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 0,
+      "source_id": "b1774a774437ff30736d86e866a10770f706c17ef57a318cb6cbd7861333a8b3",
+      "selector_episode_key": "|The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram|2026-12-29T21:57:06+00:00",
+      "credit": {
+        "title": "The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
+        "podcast": "Latent Space: The AI Engineer Podcast",
+        "link": "https://latent.space/p/dailygram",
+        "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3",
+        "transcript_url": "",
+        "published": "2026-12-29T21:57:06+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/b1774a774437ff30/metadata.json",
+        "sha256": "a5a1bb464d123d74419fcca9fecce74227f919bcc4a336bbe4d390434e51eda9"
+      },
+      "original_clip": {
+        "path": "clip_sources/b1774a774437ff30/01_Scheduling_local_inference_around_what_a_human_nee.mp3",
+        "sha256": "997eaf0fcef72a60d599faef3a244c37e6e2d49619665a244db4583e388f31e2"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 1,
+      "source_id": "c906554acfcd937957efeadc5a266b524c80cfa56aa01d0386506fa83c3150df",
+      "selector_episode_key": "|Creating your own luck in the tech industry with swyx|2026-12-30T16:11:37+00:00",
+      "credit": {
+        "title": "Creating your own luck in the tech industry with swyx",
+        "podcast": "The Pragmatic Engineer",
+        "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+        "audio_url": "https://api.substack.com/feed/podcast/230637830/dc1d21070c6ef94eaea5a1fb30a2ace5.mp3",
+        "transcript_url": "",
+        "published": "2026-12-30T16:11:37+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/c906554acfcd9379/metadata.json",
+        "sha256": "5c6df9cd3a49449a1832e53affa3285097ae9f4502cda0d5696c02c85a4d8ed4"
+      },
+      "original_clip": {
+        "path": "clip_sources/c906554acfcd9379/00_Making_agent_usage_visible_to_improve_team-wide_AI.mp3",
+        "sha256": "32291e9bef75f5bb3e68499e0a6408016f4416557b54235eb164839564225d6f"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 2,
+      "source_id": "9ba57658c210ba7702218f6b3654eded44ed478718640f314f198c47e6724749",
+      "selector_episode_key": "|A 2027 AI Strategy Playbook for Your Team|2026-12-30T19:42:23+00:00",
+      "credit": {
+        "title": "A 2027 AI Strategy Playbook for Your Team",
+        "podcast": "The AI Daily Brief: Artificial Intelligence News and Analysis",
+        "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n",
+        "audio_url": "https://anchor.fm/s/f7cac464/podcast/play/132650455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441090167-44100-2-35d6e25b512988.mp3",
+        "transcript_url": "",
+        "published": "2026-12-30T19:42:23+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/9ba57658c210ba77/metadata.json",
+        "sha256": "ed0eb552fbd1292c859c55728a44ceb10b6c53664c16a2a6d7fc2a2ceb7d54cb"
+      },
+      "original_clip": {
+        "path": "clip_sources/9ba57658c210ba77/00_AI_budgets_distinguish_productive_heavy_users_from.mp3",
+        "sha256": "0f5e99a6bd1be76cc46ae062f47a13c0cda942ad942368b05e9aca966f1832d4"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "5d3a136d49d052f969bd45858c6567239934d79387980802fc3179a85a42789d",
+      "selector_episode_key": "|Ordinal Data and Extended Reality|2026-12-29T16:47:00+00:00",
+      "credit": {
+        "title": "Ordinal Data and Extended Reality",
+        "podcast": "Data Skeptic",
+        "link": "https://dataskeptic.com/blog/episodes/2026/ordinal-data-and-extended-reality",
+        "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/35/traffic.libsyn.com/secure/dataskeptic/Brandon_No_ads_V1.mp3?dest-id=201630",
+        "transcript_url": "",
+        "published": "2026-12-29T16:47:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/5d3a136d49d052f9/metadata.json",
+        "sha256": "abf60c8cce384ef09b5d32dbe4dae09b33cc0aa7916d48407706ad7bfea84ebf"
+      },
+      "original_clip": {
+        "path": "clip_sources/5d3a136d49d052f9/00_Why_averaging_ordinal_ratings_can_mislead.mp3",
+        "sha256": "a94614af233749474429b3d1c4eee3ab4a21310835982b000992f6407725571d"
+      }
+    }
+  ]
+}

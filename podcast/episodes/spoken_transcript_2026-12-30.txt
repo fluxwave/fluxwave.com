@@ -1,0 +1,211 @@
+Today we explore local voice AI, team adoption and budgets, and why averaging ordered ratings can mislead.
+Source credits and links are in the chapters and show notes.
+Running voice and language models on shared hardware creates scheduling trade-offs.
+This discussion explores prioritizing what a person needs next to make local conversations responsive.
+So talk about talk a little bit about the scheduling.
+Uh you are sharing between the voice and the LLM.
+Yes.
+So one of the things that I think is probably going to unlock a bunch more local model use is the you know improvements in kind of availability of unified memory architecture machines and software running on them.
+So like the Mac is a unified memory.
+Like at Mac has very good GPU capabilities, but not great memory bandwidth.
+Same thing is true for these machines, NVIDIA shipping, the DGX Spark, their licensing HP HP, and other folks have a version of it.
+So memory bandwidth is the bottleneck.
+What do you do with that?
+Well, you if you know which tokens you need now and which tokens you don't need for a few seconds, you can schedule the movement over the memory bus and then ultimately the use of the GPU units in a different way than if you're just sort of making an inference call to the LLM.
+So it's a scheduling problem.
+And I love scheduling problems.
+So on that demo, what I'm doing is groping towards perfect scheduling that balances transcription, LLM inference calls that are in the voice loop, LLM inference calls that are not in the voice loop, and voice generation.
+And we're actually running voice generation in that demo on CPU to free up the memory bandwidth for GPU.
+So that's like Gradium's phonon model, which is like an amazing on CPU voice model.
+The other thing is even in the voice loop, I don't care about all the tokens all the time.
+What I want is to pre-fill for voice generation one sentence of LLM output.
+I want that to be absolutely as fast as possible.
+And then I only need to generate subsequent voice output text tokens at a very slow rate because human speech is like much slower.
+So I need the pre-fill to be super fast because I need time to first answer audio to be super fast.
+So how do I tag all of those input and output tokens so that a scheduler knows which ones to prioritize?
+Like that's that's the fun optimization stuff.
+Yeah, you need a different tokenizer, maybe.
+Stuff you guys will differ dictionary.
+You basically need to rewrite VLLM to take a streaming input with metadata attached, and then unpack that and use that in schedule.
+Which like the voice has this whole thing, right?
+Like uh there is more channels of information, more bits of information than just the text.
+Yeah.
+You have disfluencies and tone and pitch and what have you.
+You even in production voice agents, and this is back to that real-time context standard, you have things you care about, like there's an ambulance going by.
+I know A, that the user didn't hear what I said, and B, that any transcription I got is low confidence.
+What I want to do is just wait.
+And then when the ambulance is done, I want to say, sorry, I didn't hear that.
+Can you say it again?
+Boy, that ambulance was loud, wasn't it?
+So there's all of this interesting stuff, like when you're building production systems, you're trying to figure out how to solve.
+For teams adopting AI agents, this discussion examines making usage visible.
+So engineers can explore whether more agent activity actually improves team throughput.
+One last thing on the constraints, which I'm thinking about a lot, which is the overall throughput of a team or like an individual team company, right?
+And uh this is maybe the correct way to think about token maxing, which is that you have uh through a throughput that is baseline of people kind of using LLMs for individual queries that they have.
+But actually, if you can increase that maximum throughput of productive AI usage in your individual usage to your team, to your company, your overall productivity will be enormous.
+That that is like what people aim to do.
+And so it is actually your job as a company leader to figure out whether you're currently intelligence context or throughput bound.
+Usually is actually throughput.
+This is why, despite like despite knowing the downsides of having a token leaderboard, people still do it.
+It's not like they're idiots, like they know Goodhardt's law, like they know that a lot of it's gonna be wasted.
+The point is that 90% of engineers, knowledge workers are still not using enough AI.
+And actually, well, I think what you're saying is they haven't learned how to use it because it takes time, it takes practice, it takes uh so your your org is throughput bound on intelligence right now.
+And actually, your job is to inspire them which by whatever means necessary.
+Well, I guess carrot and stick, right?
+Yeah, care um and positive demonstration.
+Yeah, I'm shocked that more people have not adopted the mid journey approach of like put all your LM usage in public in your team, right?
+Because once people like the the most baseline instinct of a human is monkey see monkey do.
+It's like, oh, you're doing that and you're getting stuff done faster.
+I'm gonna do that, or like I'm gonna adapt it to my use case because we don't work in the same team.
+And so it's like very like inherently social, inherently viral.
+Uh this is what drew me to cognition in the first place.
+We can talk about that because they they launched in an interesting fashion that I know you're you're you're still thinking about.
+But like not enough people are social.
+So like I banned in my company, I banned people using Devin individually.
+Like you have to use it in a Team Slack.
+So that everyone see it.
+And there's some people that even more you uh brutal than me, no DMs in Slack, right?
+Like you you must do it in public, right?
+That that is like the most transparent form, which is also very noisy uh form of doing everything.
+And I I do think there's something there.
+Anyway, these are all tactics to try to overall uh solve the problem of is your company currently context bound, intelligence bound, throughput bound, you're probably throughput bound.
+You you can probably do a lot more in your context.
+Most people don't have their context wrangled in their company knowledge brain.
+But like when you put that engineering mindset from like the system that you're trying to create or the task you're trying to do into actually the the task I'm trying to do is just make my company efficient and grow and be smart.
+You're applying the engineering mindset to running a company.
+And I guess, do I understand correctly the reason you're saying it's important to do this if if you're let's say uh engineering leader, company leader, or in the leadership position is if you're not doing this, your competition is.
+And right now, you might not see any difference for now and for the next month or for the next two months.
+It's gonna compound, but it will compound, and at some point they will leapfrog you, they will respond much faster to when the market changes, they'll copy you faster or or just jump ahead and you'll be kind of stuck.
+No, you you you might see a little bit like what happened with let's say cursor and and well, GitHub Copilot, right?
+Like they were just this was not necessarily because of AI, but they were out-executed many times by better execution.
+But but that will be easier to do that, the faster execution in other any other field.
+It'll be it'll compound.
+Plus, I guess hiring will also be a thing.
+Like when you have the people, like some of these people, you will struggle a similar way to like let's say traditional companies always struggle to hire people who have been at like modern companies, not just because of compensation, but like it was so slow, so lame, so like you have to use Java, you never was using Go and you know, Rust and so on.
+And so now they they they they kind of face this challenge of like, oh, we cannot get the talent that we need.
+And even when we get it, we get the the people who are not very good from those places.
+Yeah.
+Uh well, you know, the the good news is that you can vibe code the entire anthropic backend from Go to Rust in uh you know two months, which is uh what Caitlin, who was sitting in your chair was uh doing that's the currently viral clip from Dayton Space.
+Uh or Jared Sumner, who viped it from Zig to Rust, and uh we're having him at AIE as well.
+So like there's all these examples which I think, okay, yeah.
+So compounding differences is good, right?
+But like I do think that this is essentially the my message for engineers who are now becoming founders or becoming company leaders is like, yeah, you can bring your engineering concepts or mental models into managing people, managing like the overall way that you work.
+It is not just about you punching a few things into cloud code or codecs or whatever.
+No, like you are engineering system, my guy.
+And and like you know, you're you're managing agents and humans, and and actually they have an in a defined interaction, and the ratio of interaction is shifting a lot.
+And some of it's bad.
+Steve Yagee went on a very bad path.
+And he he acknowledges that, which is why I can say it now.
+But like a lot of people were like privately saying it, you know.
+And so like I think that's why you need communities of practice to teach about all these things.
+But like this is why I went from pitching AI engineering in 2023, the individual, like, oh, the broad investment thesis of like people who can code with LMs are going to outperform people who cannot code with LLMs.
+Yep.
+Very fucking simple.
+Yeah.
+And then now it's like, well, people who can run teams like this at the same mentality that they can that they used to do with LLMs, that's the that's my current like push that people don't get yet.
+You can see this in revenue efficiency.
+Uh the uh just by one metric, which is very current.
+Uh so probably by the time this comes out, Anthropic will have IPO'd.
+Um the you know, revenue efficiency, uh, revenue per employee of Anthropic went from roughly one million per employee to six in one year.
+Yeah.
+And so that's that's with employee growth, right?
+And so like uh my definition of tiny teams is just getting people to that very minimum baseline of one million in revenue per employee.
+Most people are not there.
+We should all get there, and here are the systems to get there with uh by increasing your your uh your throughput, your context, whatever, in order to take a better advantage of Asians.
+With 2027 budgets approaching, this discussion separates productive heavy AI use from waste, including how token caps can discourage useful work.
+So I think that as you said, the budget for 2027, you need to decide what it covers beyond the individual tools.
+A few thoughts from what I've seen.
+First of all, in companies with token caps and budget limits, I've seen people over-censoring themselves.
+So be sure that the budget does not handicap your people or get them to go backwards instead of forward with what they're building using and the value.
+And that's something that I've seen repeatedly.
+People are starting to go back to using AI only when they have to, or as an extended Google, rather than being ambitious with their experimentation and building and what they're doing because they're afraid of meeting their budget and the token cap.
+I think that every time someone reaches their budget cap, if you have them, it's a very meaningful conversation.
+Because if they ran out of AI budget because they misused the tools or they did uh work that does not move the needle, definitely you should teach them how to get more of the out of their tokens.
+But if they reach their cap because they build amazing things, that's great.
+Let's encourage them and make sure that others are doing so as well.
+So find a way to give this more delicate messaging, even if you are more budget constrained with AI.
+The other thing is that because the technology's hunger for tokens is growing, even if you're a bit behind, I think that you should factor in easily at least 50% more perhaps than what you spent in 2026.
+And some people will sweat with what I'm saying here.
+The other thing that I want to make sure that you are including as part of the budget the cost for the people who build, enable and support AI.
+My rough marker, again, and I'm trying to project here is that unless about between 5 to 10% of your headcount is invested in building, maintaining supporting AI capabilities and infrastructure, it's probably not going to be sufficient in 2027 to move as fast as what we're uh saying that you should.
+You can probably get there with flat headcount by just moving people around from other jobs.
+There are many roles that perhaps are no longer needed now that AI can do a large portions of the work, so you can just allocate more people for being an AI builders for their company or for their team.
+And because individuals spend very a lot by role, I've looked at the data.
+It's around $15.
+Currently, what I'm saying is that the median per employee is ridiculously low.
+But once you go into coding agents or people who are actually using and building agents, the numbers go around to $150 per employee.
+And for the heavy users, we're talking $1,500 per employee give or take.
+So some numbers to give you a ballpark of where it is.
+I want you to avoid the trap from policing the caps so tightly or setting the budget so tightly that you stifle innovation and you go backward, as we said before.
+Feels like one on this budget front, one area of easy alpha to use an overly reductive and silly term, is a skill that is not as hard to develop as some other AI skills is matching model and effort level with task.
+And I think one thing a lot of organizations have already put this in place, but it is so standard, I think still for people to just crank whatever model they have to the highest setting, the newest model every time for every task.
+And one of the ways to make budget go way farther is to just not do that, right?
+To actually understand.
+And last year at this time, I think that advice would have rung a little hollow because we were just at the frontier of models like Opus 4.5 unlocking new capabilities.
+Now it really is a meaningful portion of tasks that can be done on medium or sometimes low, or sometimes a model that's one generation ago.
+Even I'm thinking, even in the context of a firm that hasn't done any sort of routing or anything like that, but just we're deciding like which model to use for what.
+Again, of all the things that are hard, getting people to take the time to run a couple tests.
+Write this document, make this deck with that model versus this model is the difference worth the cost.
+I think that could be a valuable use of time.
+Ordered ratings don't necessarily have equal gaps between them.
+This discussion introduces ordinal data and why averaging those scores can distort comparisons.
+And for listeners not familiar, could you give an overview of what ordinal regression is?
+I guess before I go into ordinal regression, I'll go into briefly about what ordinal data looks like.
+Sounds good.
+So ordinal data is categorical data that has some kind of ordering to it.
+Now, when I talk about categorical data, I'm talking about things that have some names but nothing else to it.
+So types of animals could be a category: cats, dogs, bears, fish.
+These are all categories of animals, but there's no real ordering to it.
+Now, if I wanted to give an example of ordinal data, let's say I wanted to ask people about how easy it is to raise different types of these animals.
+So how easy is it to raise a dog or a bear or a fish?
+I'd probably have a survey that says they're impossible, very hard, hard, easy, and very easy.
+And this has an inherent ordering to it.
+We know that very hard is probably better than impossible.
+We'd say that hard is better than very hard in this case.
+I'd say easy is better than hard and so on and so forth.
+But the issue with ordinal data is that they don't have any particular magnitude.
+So I can say that easy is better than hard, but I can't say by how much.
+And that's the main problem with using metric models for analyzing ordinal data, is because metric models assume that the interval space between different values are the same.
+So one thing I guess I could do is just if it is ordinal, put them in some sort of numbered scheme, you know, one to five, one to ten, whatever it is.
+And maybe then I just want to take a simple average of that data, and there's my metric.
+What could go wrong in that scenario?
+So again, it has a lot to do with the interval spacing between these numbers.
+So for example, try to verbalize this.
+When you ask me, how easy is it to raise a cat and a dog?
+I'd say, ah, very easy.
+I've raised these before.
+How about a fish?
+Well, I'd say, uh, I think it's very easy, but I don't know much about how to take care of aquariums.
+So I'll probably put it at easy.
+Maybe if I learn about aquariums more, I'll put it at very easy.
+And then you say snakes and spiders, I go, uh, maybe not for me, probably hard, because I know some people raise these as pets as well.
+And then you say to bear, how easy is it to raise a bear?
+I'd be like, well, that's almost impossible.
+But I I see these videos on YouTube of people with years of experience working with bears and probably with rescue bears.
+So that's almost impossible.
+But I have seen some people raise bears as pets, so I'll say very hard.
+But when I verbalize this, you can see how different these spacings are.
+So fish and cats and dogs, I say, I just need to learn about aquariums, and I can probably go from easy to very easy.
+But when I say bears and spiders and snakes, I say bears are almost impossible.
+Whereas snakes, they're possible, but they're hard, and but they're not next to impossible.
+So the ordinal levels are kind of the same.
+So going from fish to cat and dog for me is just one ordinal level away.
+And going from bear to spiders is one ordinal level away.
+But when I verbalize it, you can tell that it is a very vast difference.
+So a 50% increase from very hard to hard might be a very different numerical number if we can even make a numerical number from this from going from easy to very easy.
+So I guess someone could have the perspective that this is really a data collection problem.
+That had you better articulated the question, you'd have exactly the quantitative data you were looking for.
+How do you feel about an argument like that?
+There is, of course, an element of how you frame the questions, but I think there's also elements of how people interpret the questions.
+Different people will interpret the questions differently as well.
+And it's hard to control for that.
+It might be that people might not be reading the questions in their first language, for example.
+That might cause some confusion.
+It might be that some people are just more prone to giving very high scores.
+Some people might be very reserved for giving high scores.
+It's it's very different, of course.
+So I think that is really an important element of data collection as well.
+But I think that the method of analysis is also an important aspect of it.
+And we need to we need to look at both, and it's not just one or the other.
+That's the daily rundown.
+Thanks for listening.
