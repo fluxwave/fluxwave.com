@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-01",
+  "selected_clips": 4,
+  "dropped_for_overlap_or_proximity": [
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2027-01-01_20270101T210321Z_21618/clip_sources/9d8f9674b5e744e8/00_Why_interest-rate_hikes_can_worsen_inflation_witho.mp3",
+      "source": "John Cochrane: Why AI Could Push Interest Rates Higher | #664",
+      "start_time": 961.72,
+      "end_time": 1130.32,
+      "topic": "Why interest-rate hikes can worsen inflation without fiscal backing"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2027-01-01_20270101T210321Z_21618/clip_sources/aa79f985de155d6c/01_Hospital_acquisitions_as_control_of_patient_lead_g.mp3",
+      "source": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "start_time": 735.28,
+      "end_time": 889.6,
+      "topic": "Hospital acquisitions as control of patient lead generation"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2027-01-01_20270101T210321Z_21618/clip_sources/0720b20e648150d0/01_How_reserve_targeting_became_a_disguised_interest-.mp3",
+      "source": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+      "start_time": 646.56,
+      "end_time": 937.44,
+      "topic": "How reserve targeting became a disguised interest-rate target"
+    },
+    {
+      "clip_path": "/Volumes/ssd9100pro/artifacts/audio-digest-runs/2027-01-01_20270101T210321Z_21618/clip_sources/4ce32c1f98bac558/00_AI_lateral_thinking_consumer_gasoline-price_hedgin.mp3",
+      "source": "Lessons from launching 175 startups, with Bill Gross",
+      "start_time": 458.24,
+      "end_time": 557.08,
+      "topic": "AI lateral thinking: consumer gasoline-price hedging"
+    }
+  ],
+  "same_source_spacing_findings": [],
+  "schema_version": 2,
+  "editorial_contract": "topic-bridges-v1",
+  "selected_episodes_sha256": "6b694546f1d5168c46338a8561d57ead17fe1be5c2e7ea6b3eeea25da5230420",
+  "clips": [
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_1",
+      "selection_index": 2,
+      "source_id": "0720b20e648150d032cfff77ec243e177fe1416c6c6601d0aa1dc96416eadd89",
+      "selector_episode_key": "|What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career|2026-12-31T09:00:00+00:00",
+      "credit": {
+        "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+        "podcast": "Odd Lots",
+        "link": "https://omny.fm/shows/odd-lots/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+        "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/446b88aa-c7ac-4a51-bb59-b530012d3d76/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+        "transcript_url": "",
+        "published": "2026-12-31T09:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/0720b20e648150d0/metadata.json",
+        "sha256": "89560ce7dedee5e89018048899601e508956f5c9191015416b78e2b8999263a3"
+      },
+      "original_clip": {
+        "path": "clip_sources/0720b20e648150d0/00_When_supposedly_independent_LIBOR_evidence_shared.mp3",
+        "sha256": "659877997f5a82f15e82cd05c990e21e19e520b1f50091b0367c2eda9dcb9599"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_2",
+      "selection_index": 0,
+      "source_id": "9d8f9674b5e744e84c6ef1149011751f35672cc0954526486b3fae227e75f049",
+      "selector_episode_key": "|John Cochrane: Why AI Could Push Interest Rates Higher | #664|2027-01-01T09:30:00+00:00",
+      "credit": {
+        "title": "John Cochrane: Why AI Could Push Interest Rates Higher | #664",
+        "podcast": "The Meb Faber Show - Better Investing",
+        "link": "",
+        "audio_url": "https://traffic.megaphone.fm/TIFM2122771838.mp3",
+        "transcript_url": "",
+        "published": "2027-01-01T09:30:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/9d8f9674b5e744e8/metadata.json",
+        "sha256": "13740121d230d799ff699c3b0db6b761bece0d3e38b513a172aff7c3cb7367dc"
+      },
+      "original_clip": {
+        "path": "clip_sources/9d8f9674b5e744e8/01_Hedge_your_career_and_business_exposure_not_just_y.mp3",
+        "sha256": "05c72c50853efd173d15115545811327c1ab783be955b4937c5b684899b03937"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_3",
+      "selection_index": 1,
+      "source_id": "aa79f985de155d6cfad253120ad2051339d9734a22e1b20554b82d3a481a088a",
+      "selector_episode_key": "|How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure|2026-12-30T22:38:12+00:00",
+      "credit": {
+        "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "podcast": "Latent Space: The AI Engineer Podcast",
+        "link": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+        "audio_url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3",
+        "transcript_url": "",
+        "published": "2026-12-30T22:38:12+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/aa79f985de155d6c/metadata.json",
+        "sha256": "9cc20b6b5f504185d6d894f5930becdd1e81be1d29e97a9003045b81a052ab0b"
+      },
+      "original_clip": {
+        "path": "clip_sources/aa79f985de155d6c/00_Billing_agents_high_automation_rates_but_preventio.mp3",
+        "sha256": "822e7da2c030177b8d38ab3d28feccb4c13763ad4789a43c5774955bfb9635ac"
+      }
+    },
+    {
+      "editorial_contract": "topic-bridges-v1",
+      "clip_id": "clip_4",
+      "selection_index": 3,
+      "source_id": "4ce32c1f98bac558faef0ae7675e3f010aff8566479a1c01398be0e38b090859",
+      "selector_episode_key": "|Lessons from launching 175 startups, with Bill Gross|2026-12-31T10:00:00+00:00",
+      "credit": {
+        "title": "Lessons from launching 175 startups, with Bill Gross",
+        "podcast": "Masters of Scale",
+        "link": "",
+        "audio_url": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/86ac8294-a7ac-4a5f-9861-194c40766c30.mp3?rss_browser=BAhJIhNQb2RjYXN0TW9uaXRvcgY6BkVU--2525c10adc632ac8804d73af95f80c3dcc556542",
+        "transcript_url": "",
+        "published": "2026-12-31T10:00:00+00:00"
+      },
+      "child_metadata": {
+        "path": "clip_sources/4ce32c1f98bac558/metadata.json",
+        "sha256": "26e7a59aa6c5159b868d304e8ecd3e29f4d1beb23663e931b6fbf5ee9a6a09d5"
+      },
+      "original_clip": {
+        "path": "clip_sources/4ce32c1f98bac558/01_AI_content_attribution_and_the_economics_of_publis.mp3",
+        "sha256": "6746c402d62da5791f07b9b362ae0df29d1ddb65a86cda9334ebdb55e4199b0b"
+      }
+    }
+  ]
+}
